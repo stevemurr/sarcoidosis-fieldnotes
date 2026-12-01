@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "silica-and-inherited-susceptibility",
+    "title": "Why might the same dust exposure affect two workers differently?",
+    "dek": "Workplace records and a study of five families point to a possible interaction between silica exposure and the way cells recycle material.",
+    "sections": [
+      {
+        "heading": "Two clues from different populations",
+        "paragraphs": [
+          {
+            "text": "In a Swedish study of 3,663 men with sarcoidosis and 7,326 matched controls, 13.9% of cases and 11.3% of controls had occupations linked to silica exposure. The odds ratio was 1.27 (95% confidence interval 1.13–1.43). The researchers estimated exposure from job histories. They did not measure dust inhaled by each worker.",
+            "links": [
+              {
+                "label": "Swedish occupational silica study",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7473614/"
+              }
+            ]
+          },
+          {
+            "text": "In episode 92, Stephen Tilley discusses how immune cells in the lung dispose of material they engulf. Separately, a study of five French families with sarcoidosis identified inherited variants in pathways involved in autophagy, the process cells use to break down and recycle material. Neither dataset measures both silica exposure and genetic susceptibility in the same people.",
+            "links": [
+              {
+                "label": "Sarc Fighter episode 92 · 18:24",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=c5b5b8ce74&t=1104"
+              },
+              {
+                "label": "French family study",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31023854/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A test of the interaction",
+        "paragraphs": [
+          {
+            "text": "The hypothesis is that the association between exposure and illness is larger in people with particular inherited variants. A worker cohort could combine pre-illness exposure records with prespecified genetic comparisons, account for smoking and access to imaging, and have experts distinguish sarcoidosis from silicosis. Similar exposure associations across genetic groups would weaken the interaction hypothesis.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "lung-treatment-and-usable-days",
+    "title": "How many days a week does lung treatment give back?",
+    "dek": "Prednisone and methotrexate produced similar average lung-function gains at 24 weeks. Their different side effects raise a question about which activities patients get back.",
+    "sections": [
+      {
+        "heading": "Two patients describe what a difficult day feels like",
+        "paragraphs": [
+          {
+            "text": "John Carlin describes needing a daytime nap while taking methotrexate. Karen Coleman says her cough returned as prednisone was tapered, yet tremor and other side effects made her decline a restart. A change in lung function alone cannot tell us what either treatment meant for a week of teaching or working.",
+            "links": [
+              {
+                "label": "Sarc Fighter episode 7 · 6:52",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=ca797aca9d&t=412"
+              },
+              {
+                "label": "Sarc Fighter episode 129 · 27:53",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=680209344e&t=1673"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What a trial established",
+        "paragraphs": [
+          {
+            "text": "PREDMETH randomized 138 previously untreated people with pulmonary sarcoidosis to prednisone or methotrexate. At 24 weeks, forced vital capacity, the volume exhaled after a full breath, improved by an average of 6.75 and 6.11 percentage points of its predicted value, respectively. Methotrexate met the trial’s prespecified criterion for noninferiority. The drugs had different adverse-effect profiles, including insomnia and increased appetite on prednisone and nausea and fatigue on methotrexate.",
+            "links": [
+              {
+                "label": "PREDMETH randomized trial",
+                "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2501443"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Measuring time a patient can use",
+        "paragraphs": [
+          {
+            "text": "Before randomization, each participant could name one activity they want to preserve and describe the symptoms that interfere with it. A weekly diary could track days they can do it, sleep, fatigue, and treatment changes alongside lung function. The test is whether a patient’s starting priorities and symptoms predict which treatment gives them more usable days.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "blood-marker-without-skin-lesions",
+    "title": "Could a blood marker help diagnose sarcoidosis without skin lesions?",
+    "dek": "An immune-cell finding in people with skin disease points to a diagnostic question for patients who first present with unexplained chest findings.",
+    "sections": [
+      {
+        "heading": "From a skin granuloma to a blood sample",
+        "paragraphs": [
+          {
+            "text": "Thomas Leung describes looking for a less invasive way to recognize sarcoidosis. In his team’s study, one blood comparison included 13 people with sarcoidosis, five with other granulomatous skin diseases and 17 healthy volunteers. The researchers found a higher proportion of type 1 innate lymphoid cells, called ILC1s, in the sarcoidosis group. The small number of patients with conditions that resemble sarcoidosis limits how well this comparison can establish diagnostic accuracy.",
+            "links": [
+              {
+                "label": "Sarc Fighter episode 151 · 42:44",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=b60f781f30&t=2564"
+              },
+              {
+                "label": "Original study and blood comparisons in Figure 5",
+                "url": "https://www.jci.org/articles/view/178711"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The patients a diagnostic test needs to distinguish",
+        "paragraphs": [
+          {
+            "text": "A prospective study could enroll consecutive patients with unexplained chest findings, draw blood before a diagnosis is known and have clinicians establish the final diagnosis independently. It should include infections and occupational lung disease, and measure results separately in people without skin lesions and in those already taking immune-suppressing treatment. The important outcome is how often the test correctly identifies sarcoidosis among people who might actually have it.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "revisiting-persistent-cough",
+    "title": "When should persistent cough trigger a second look?",
+    "dek": "A patient’s three-year path to diagnosis and a large insurance-claims study suggest a way to test whether a second review could shorten delays.",
+    "sections": [
+      {
+        "heading": "When an existing diagnosis fits at first",
+        "paragraphs": [
+          {
+            "text": "Kimberly Cleary recalls coughing, shortness of breath and fatigue beginning in 2017. She had had asthma and seasonal allergies since childhood. She describes receiving a pulmonary sarcoidosis diagnosis in 2020. Her account raises a practical question about what should bring a clinician back to an explanation that initially made sense.",
+            "links": [
+              {
+                "label": "Sarc Fighter episode 169 · 14:58",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=d074725ddd&t=898"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What the billing record can show",
+        "paragraphs": [
+          {
+            "text": "A US study of 87,092 people with sarcoidosis found that 56% had an earlier visit coded for a condition with similar symptoms. That figure covers people ultimately diagnosed with sarcoidosis. It cannot tell us the chance that a person with a persistent cough has the disease. The claims also leave out much of what a clinician knew at the time.",
+            "links": [
+              {
+                "label": "Population study of the diagnostic course",
+                "url": "https://mattioli1885journals.com/index.php/sarcoidosis/onlinefirst/view/18607"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Testing a second review",
+        "paragraphs": [
+          {
+            "text": "Primary care practices could compare usual care with a prompt to revisit persistent respiratory symptoms, particularly when there are unexplained imaging findings or symptoms in another organ. Count time to the correct diagnosis, extra scans, referrals and biopsies across everyone who triggers the prompt. That denominator would capture both earlier recognition and the burden of unnecessary follow-up.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cardiac-pet-and-near-term-risk",
+    "title": "What does a lingering signal on a heart scan predict?",
+    "dek": "Persistent inflammation on PET can precede a later imaging relapse. Its value for predicting an arrhythmia or hospital admission is a separate question.",
+    "sections": [
+      {
+        "heading": "A second scan and a clinical event",
+        "paragraphs": [
+          {
+            "text": "Episode 173 discusses a Toronto study of 50 people with cardiac sarcoidosis whose heart inflammation initially improved on PET. Twenty-three later met the study’s imaging definition of relapse. Residual uptake of the glucose tracer after initial improvement was associated with higher odds of imaging relapse. The estimate was imprecise (adjusted odds ratio 5.30, 95% confidence interval 1.14–29.13).",
+            "links": [
+              {
+                "label": "Sarc Fighter episode 173 · 19:09",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=f71803480b&t=1149"
+              },
+              {
+                "label": "Toronto serial PET study",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/42660489/"
+              }
+            ]
+          },
+          {
+            "text": "In another study, 79 patients had scans at least a year after starting immune suppression. Those with residual uptake had more cardiac events in an unadjusted two-year comparison. Uptake did not independently predict events in the regression analysis. Persistent uptake may identify a period of risk, but a treatment change based on uptake alone has yet to show that it prevents an event.",
+            "links": [
+              {
+                "label": "Follow-up PET and cardiac events",
+                "url": "https://doi.org/10.1371/journal.pone.0347595"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Measure what happens to the patient",
+        "paragraphs": [
+          {
+            "text": "A multicenter study could use consistent scan preparation and follow-up intervals after an initial treatment response. The test would be whether residual uptake improves prediction of serious arrhythmias or heart-failure admissions over the next year after accounting for heart function, scar burden and rhythm history.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rehabilitation-and-valued-activities",
+    "title": "Can pulmonary rehabilitation help someone play with their band again?",
+    "dek": "A patient’s account of giving up live music reveals a gap between exercise capacity and the activities a person can sustain.",
+    "sections": [
+      {
+        "heading": "The distance between a walk test and a rehearsal",
+        "paragraphs": [
+          {
+            "text": "Jeanne Parson describes the pleasure of playing keyboards in a funk and R&B band. The demands included thinking clearly through a performance and getting equipment to and from the venue. She explains how fatigue, brain fog and the effort of moving gear made it hard to continue. She also has cystic fibrosis, so this account cannot isolate the contribution of either illness.",
+            "links": [
+              {
+                "label": "Sarc Fighter episode 172 · 57:41",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=3461"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What rehabilitation changed",
+        "paragraphs": [
+          {
+            "text": "In a randomized trial of 38 people with stage IV sarcoidosis, the rehabilitation group improved exercise tolerance. At 12 months, the groups did not differ significantly on the primary outcome, time spent in daily activities above the study’s intensity threshold. A performance test and a record of what someone actually does at home can give different answers.",
+            "links": [
+              {
+                "label": "Randomized pulmonary rehabilitation trial",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31855785/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Testing support after the program",
+        "paragraphs": [
+          {
+            "text": "After the same rehabilitation program, researchers could compare usual follow-up with support tailored to an activity each person wants back. A rehearsal, grocery trip or afternoon with children would each count on that person’s terms. Track participation, next-day fatigue, and whether gains persist six months later.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "lung-function-and-tnfrsf1a",
+    "title": "Does a genetic variant mark lower lung function or faster decline?",
+    "dek": "Two cohorts link a variant in TNFRSF1A to lung function. The timing of the difference changes what the result can tell a patient.",
+    "sections": [
+      {
+        "heading": "Two ways to have a lower measurement",
+        "paragraphs": [
+          {
+            "text": "Episode 164 discusses a common variant of TNFRSF1A, a gene involved in inflammatory signaling. A low lung-function measurement today could reflect earlier impairment, faster loss since diagnosis, or both. Predicting future loss requires repeated measurements in the same people.",
+            "links": [
+              {
+                "label": "Sarc Fighter episode 164 · 14:47",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=d513fe4022&t=887"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The German and Norwegian results",
+        "paragraphs": [
+          {
+            "text": "The researchers examined people with sarcoidosis without the acute presentation called Löfgren syndrome. They genotyped 108 patients in Germany and 393 in Norway. In Germany, those with two A copies had a larger average decline in forced vital capacity. In Norway, the AA group and people with at least one G copy declined at similar rates, although the AA group had lower lung capacity than the GG group at the beginning and end of follow-up. The prognostic result differed between the cohorts.",
+            "links": [
+              {
+                "label": "German and Norwegian cohort study",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13333820/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A test beginning at diagnosis",
+        "paragraphs": [
+          {
+            "text": "Recruit people when they first enter care and compare their starting measurements and subsequent rates of change separately. Then ask whether genotype improves predictions beyond starting lung function, imaging and treatment history. If the initial difference repeats while the later trajectories remain parallel, the variant may help explain impairment that was already present at diagnosis.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  }
+]

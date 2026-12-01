@@ -1,0 +1,191 @@
+[
+  {
+    "slug": "when-one-organ-improves",
+    "title": "When one organ improves, what happens to the rest of the person?",
+    "dek": "Better breathing, stable bone scans and control of spinal disease each captured only part of what three patients experienced.",
+    "metric": "3",
+    "metric_label": "patients describing outcomes that diverged",
+    "paragraphs": [
+      {
+        "text": "Garrie Farrow credited methotrexate with helping her lungs while sarcoidosis in her bones was worsening. On a later treatment, adalimumab, the bone scans showed no further damage at six months. She still needed a new plan when she lost hearing in one ear. The organ her team followed and the problem that prompted a change were different.",
+        "links": [
+          {
+            "label": "Lungs and bones · episode 62, 35:07",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=2107"
+          },
+          {
+            "label": "Bone scans and hearing · episode 62, 37:00",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=2220"
+          }
+        ]
+      },
+      {
+        "text": "Joel Rosen said his lung capacity improved with a steroid inhaler. Fatigue persisted. He recalled spending a little over an hour helping someone pack boxes before he had to stop. Andrena Johnson described control of spinal disease on infliximab while regaining mobility remained a personal goal.",
+        "links": [
+          {
+            "label": "Joel Rosen · episode 97, 22:51",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=0cdadc5c0a&t=1371"
+          },
+          {
+            "label": "Andrena Johnson · episode 28, 14:11",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=5cd7a7f404&t=851"
+          },
+          {
+            "label": "Spinal disease control · episode 28, 14:50",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=5cd7a7f404&t=890"
+          }
+        ]
+      },
+      {
+        "text": "A randomized trial offers a parallel in a different group. Among 138 people with chronic pulmonary sarcoidosis, percent-predicted forced vital capacity rose by an average 2.5 percentage points with infliximab and did not change on placebo at 24 weeks. The groups showed no significant difference in walking distance, breathlessness or respiratory quality of life at that visit. Those group averages cannot tell us which outcomes improved together for an individual.",
+        "links": [
+          {
+            "label": "Baughman and colleagues · pulmonary infliximab trial",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/16840744/"
+          }
+        ]
+      },
+      {
+        "text": "A question for a prospective study is how often organ measurements improve while a personally important activity remains difficult. It could pair an organ test with one task chosen before treatment, such as teaching a class or walking to a shop, and repeat both at the same visits. These three accounts illustrate the question. They cannot estimate how common the mismatch is.",
+        "links": []
+      }
+    ]
+  },
+  {
+    "slug": "liver-tests-and-treatment-decisions",
+    "title": "Four liver concerns, three different methotrexate decisions",
+    "dek": "Among nine selected speakers describing side effects on methotrexate, four mentioned their liver. Their accounts distinguish stopping promptly, switching amid several problems and continuing with an adjusted schedule.",
+    "metric": "4 of 9",
+    "metric_label": "selected methotrexate side-effect accounts mentioned a liver concern",
+    "paragraphs": [
+      {
+        "text": "Jeanne Parson said methotrexate helped her pulmonary sarcoidosis. About three to three and a half months into treatment her liver enzymes jumped, and she was told to stop. Kevin McDevitt also reported a call to stop after an abnormal blood test, about three weeks into his course. His account gives no comparable evidence of benefit during that interval.",
+        "links": [
+          {
+            "label": "Jeanne on improvement · episode 172, 47:25",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=2845"
+          },
+          {
+            "label": "Jeanne on stopping · episode 172, 34:48",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=2088"
+          },
+          {
+            "label": "Kevin McDevitt · episode 30, 47:56",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=3eaed9c582&t=2876"
+          }
+        ]
+      },
+      {
+        "text": "Lindsay Lawrence described liver concerns alongside brain fog, nausea and hair loss. Her chest findings had yet to improve, and she switched therapies. Kamal Bharucha described an enzyme rise too, but said he continued methotrexate after his dosing schedule changed. The four interviews give no common lab threshold or severity grade that could explain the different decisions.",
+        "links": [
+          {
+            "label": "Lindsay on side effects · episode 122, 22:02",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=a86f03aad7&t=1322"
+          },
+          {
+            "label": "Lindsay on switching · episode 122, 23:50",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=a86f03aad7&t=1430"
+          },
+          {
+            "label": "Kamal Bharucha · episode 120, 61:47",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=61786cc229&t=3707"
+          }
+        ]
+      },
+      {
+        "text": "The denominator here is nine people whose methotrexate side-effect accounts were selected for the chart. Many other people have taken the drug without appearing in that set. Four of nine therefore tells us about the content of these interviews. It cannot estimate the chance of a liver problem or establish which change is safe for someone else.",
+        "links": []
+      },
+      {
+        "text": "This suggests a concrete question for follow-up research. When patients stop methotrexate early, how often has the intended organ benefit already appeared? Tracking the date of the first abnormal test, symptoms at that visit and subsequent organ response would distinguish a useful treatment lost from a treatment stopped before its benefit could be assessed.",
+        "links": []
+      }
+    ]
+  },
+  {
+    "slug": "after-prednisone-is-reduced",
+    "title": "What changed when prednisone was reduced?",
+    "dek": "Two pulmonary accounts describe symptoms returning during a taper. A cardiac cohort followed a similar question using repeat scans.",
+    "metric": "2 of 6",
+    "metric_label": "selected pulmonary steroid accounts explicitly described symptoms returning during tapering",
+    "paragraphs": [
+      {
+        "text": "Bob Gross said he could breathe much better on prednisone and needed five or six taper attempts because breathing trouble returned. Karen Coleman described coughing again after a dose reduction, returning to the prior dose and eventually completing the taper. When the cough came back, she declined to restart because of side effects. These are two of the six pulmonary systemic-steroid accounts in the curated outcome chart.",
+        "links": [
+          {
+            "label": "Bob Gross · episode 8, 26:34",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=a473561b46&t=1594"
+          },
+          {
+            "label": "Karen Coleman · episode 129, 27:53",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=680209344e&t=1673"
+          }
+        ]
+      },
+      {
+        "text": "In a prospective cardiac sarcoidosis cohort, 19 of 21 patients met the initial response criterion on prednisone. After prednisone was stopped, 12 of those 19 met the study’s cardiac relapse criterion on follow-up PET. The other seven did not meet it at that assessment. The starting population, organ and definition of recurrence all differ from the podcast accounts.",
+        "links": [
+          {
+            "label": "Prospective cardiac cohort · PET after stopping prednisone",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10333413/"
+          }
+        ]
+      },
+      {
+        "text": "The connection is the importance of a second observation. A record of improvement on treatment leaves open how long relief lasts and how much the treatment costs the patient in sleep, mood or daily function. Neither a returning cough nor an abnormal scan by itself shows why a particular patient relapsed.",
+        "links": []
+      },
+      {
+        "text": "One study could follow people with pulmonary disease from before a clinician-directed taper through several follow-up visits, recording cough, lung function, side effects and whether they would accept treatment again. Comparing those trajectories could show when a returned symptom, a change in lung function and a decision to restart occur together.",
+        "links": []
+      }
+    ]
+  },
+  {
+    "slug": "when-two-medicines-change",
+    "title": "Which treatment gets the credit when two medicines change?",
+    "dek": "Six combination-treatment accounts came from four people. Reading them as individual drug successes would count the same improvement more than once.",
+    "metric": "6",
+    "metric_label": "explicit combination-regimen accounts from four speakers",
+    "paragraphs": [
+      {
+        "text": "Six of the 50 selected organ-and-treatment accounts explicitly describe combination regimens. Five describe a partial or changing response. One describes clearer improvement. Four speakers supplied all six accounts, so these counts include multiple treatment periods for the same person. They cannot rank combinations or their components.",
+        "links": []
+      },
+      {
+        "text": "Kimberly Cleary felt better and became more active after starting adalimumab around the same time she changed from leflunomide to azathioprine. A COVID infection interrupted treatment early on, and symptoms later returned. Lisa Pflug saw little improvement on oral prednisone with methotrexate. Her spinal symptoms improved quickly after IV steroids and infliximab were given together.",
+        "links": [
+          {
+            "label": "Kimberly on the changes · episode 169, 32:25",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=d074725ddd&t=1945"
+          },
+          {
+            "label": "Kimberly on symptoms returning · episode 169, 33:43",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=d074725ddd&t=2023"
+          },
+          {
+            "label": "Lisa Pflug · episode 46, 28:03",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=49d5efceb6&t=1683"
+          }
+        ]
+      },
+      {
+        "text": "Sarah Bishop described reduced but persistent PET activity while on prednisone and methotrexate. Ryan Norenberg described improvement that remained incomplete on prednisone, methotrexate and infliximab. Scans and symptoms can document a change even when the contribution of each drug remains unknown.",
+        "links": [
+          {
+            "label": "Sarah Bishop · episode 136, 61:28",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=7bf7fbffa0&t=3688"
+          },
+          {
+            "label": "Ryan Norenberg · episode 27, 33:10",
+            "url": "https://stevemurr.github.io/sarc-fighter/#ep=e5df6e9caf&t=1990"
+          }
+        ]
+      },
+      {
+        "text": "A practical research question is whether treatment timelines change the conclusions drawn from interviews. Recording a date for each start, stop, flare and scan would reveal which improvement followed one medication change and which followed several. A controlled comparison would still be needed to determine what each drug added.",
+        "links": []
+      }
+    ]
+  }
+]

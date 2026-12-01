@@ -1,0 +1,1492 @@
+[
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Systemic steroids",
+    "person": "MaryKay Reidenbach",
+    "decision": "Helped or controlled",
+    "note": "Breathing felt markedly better within roughly one to two weeks of prednisone. She described being able to walk miles again.",
+    "links": [
+      {
+        "label": "Episode 88 · 31:10",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=624fb5f822&t=1870"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Systemic steroids",
+    "person": "Leeanne West",
+    "decision": "Helped or controlled",
+    "note": "Described prednisone bringing a cough flare back under control in the setting of multisystem disease.",
+    "links": [
+      {
+        "label": "Episode 76 · 29:07",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=11c9d6d821&t=1747"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Systemic steroids",
+    "person": "Bob Gross",
+    "decision": "Partial or varying benefit",
+    "note": "Could breathe much better on prednisone, but breathing trouble repeatedly returned during tapering. Reported substantial weight gain.",
+    "links": [
+      {
+        "label": "Episode 8 · 26:34",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=a473561b46&t=1594"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Systemic steroids",
+    "person": "Jeanne Parson",
+    "decision": "Partial or varying benefit",
+    "note": "A scan initially improved on prednisone, but a later scan was worse. She also has cystic fibrosis.",
+    "links": [
+      {
+        "label": "Episode 172 · 31:23",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=1883"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Systemic steroids",
+    "person": "Karen Coleman",
+    "decision": "Partial or varying benefit",
+    "note": "Cough returned when prednisone was reduced. Later she reported no clear improvement in breathing and was reluctant to resume it because of side effects.",
+    "links": [
+      {
+        "label": "Episode 129 · 27:53",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=680209344e&t=1673"
+      },
+      {
+        "label": "Episode 129 · 38:07",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=680209344e&t=2287"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Systemic steroids",
+    "person": "Stephanie Mizell",
+    "decision": "Inadequate benefit",
+    "note": "Said oral prednisone did not help her lungs. Her experience with a steroid inhaler was different.",
+    "links": [
+      {
+        "label": "Episode 123 · 30:43",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=dc6bb36df8&t=1843"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Methotrexate",
+    "person": "Brett Wittner",
+    "decision": "Helped or controlled",
+    "note": "Cough and overall well-being improved by six or seven weeks, with fatigue after his weekly dose.",
+    "links": [
+      {
+        "label": "Episode 170 · 38:42",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=04f3e81137&t=2322"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Methotrexate",
+    "person": "Garrie Farrow",
+    "decision": "Helped or controlled",
+    "note": "Specifically credited methotrexate with helping her lungs despite worsening bone involvement.",
+    "links": [
+      {
+        "label": "Episode 62 · 35:07",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=2107"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Methotrexate",
+    "person": "Jeanne Parson",
+    "decision": "Helped or controlled",
+    "note": "Credited methotrexate with substantial pulmonary improvement. It was stopped after liver enzymes rose. Benefit and tolerability are separate here.",
+    "links": [
+      {
+        "label": "Episode 172 · 47:25",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=2845"
+      },
+      {
+        "label": "Episode 172 · 34:48",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=2088"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Methotrexate",
+    "person": "Wade Tomlinson",
+    "decision": "Inadequate benefit",
+    "note": "Said methotrexate did not work for him as his lung disease progressed toward transplant.",
+    "links": [
+      {
+        "label": "Episode 121 · 33:14",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=1b8f2681d9&t=1994"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Inhaled steroids",
+    "person": "Joel Rosen",
+    "decision": "Helped or controlled",
+    "note": "Reported better lung capacity with a steroid inhaler. Fatigue persisted. The specific inhaled drug was not established.",
+    "links": [
+      {
+        "label": "Episode 97 · 22:51",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=0cdadc5c0a&t=1371"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Inhaled steroids",
+    "person": "Stephanie Mizell",
+    "decision": "Helped or controlled",
+    "note": "Described deeper breaths, less wheezing and coughing, and being able to sleep after starting a powdered steroid inhaler.",
+    "links": [
+      {
+        "label": "Episode 123 · 29:57",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=dc6bb36df8&t=1797"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Lung",
+    "drug": "Infliximab",
+    "person": "Wade Tomlinson",
+    "decision": "Partial or varying benefit",
+    "note": "Thought infliximab helped a little, but described no treatment as adequately controlling his advancing lung disease.",
+    "links": [
+      {
+        "label": "Episode 121 · 33:18",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=1b8f2681d9&t=1998"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Heart",
+    "drug": "Systemic steroids",
+    "person": "Susan Smith",
+    "decision": "Helped or controlled",
+    "note": "Described an immediate response to prednisone for cardiac disease. Mycophenolate was added soon afterward.",
+    "links": [
+      {
+        "label": "Episode 168 · 28:19",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=f935df4949&t=1699"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Heart",
+    "drug": "Systemic steroids",
+    "person": "Tony Haskel",
+    "decision": "Helped or controlled",
+    "note": "Credited increased prednisone with reducing cardiac inflammation while also receiving other cardiac and immune treatment.",
+    "links": [
+      {
+        "label": "Episode 94 · 42:01",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=6d1babd0c8&t=2521"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Heart",
+    "drug": "Systemic steroids",
+    "person": "Kevin McDevitt",
+    "decision": "Helped or controlled",
+    "note": "When asked about prednisone, described first an improved and later a clear cardiac PET scan, with arrhythmias gone. Other treatment included a cardiac device and steroid-sparing therapy.",
+    "links": [
+      {
+        "label": "Episode 30 · 39:27",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=3eaed9c582&t=2367"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Heart",
+    "drug": "Methotrexate",
+    "person": "Mariza Löb",
+    "decision": "Inadequate benefit",
+    "note": "Reported a flare when trying to control inflammation with methotrexate alone and subsequently added infliximab.",
+    "links": [
+      {
+        "label": "Episode 127 · 33:40",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c7aa9ba962&t=2020"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Heart",
+    "drug": "Infliximab",
+    "person": "Janet Mockovciak",
+    "decision": "Partial or varying benefit",
+    "note": "Reported a clear initial cardiac benefit. It later stopped working, and she reported developing antibodies.",
+    "links": [
+      {
+        "label": "Episode 156 · 14:05",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=92e1b016db&t=845"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Heart",
+    "drug": "Infliximab",
+    "person": "Mark Steier",
+    "decision": "Partial or varying benefit",
+    "note": "Initial treatment was followed by apparent remission for years. After stopping and later restarting, follow-up scans initially showed no improvement.",
+    "links": [
+      {
+        "label": "Episode 118 · 16:57",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=675ca4a4d8&t=1017"
+      },
+      {
+        "label": "Episode 118 · 19:25",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=675ca4a4d8&t=1165"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Heart",
+    "drug": "Prednisone + methotrexate",
+    "person": "Sarah Bishop",
+    "decision": "Partial or varying benefit",
+    "note": "Follow-up PET showed reduced activity but continuing active granulomas during combination treatment; several sites were involved.",
+    "links": [
+      {
+        "label": "Episode 136 · 61:28",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=7bf7fbffa0&t=3688"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Heart",
+    "drug": "Prednisone + methotrexate + infliximab",
+    "person": "Ryan Norenberg",
+    "decision": "Partial or varying benefit",
+    "note": "Reported improvement that remained incomplete on the three-drug regimen. He also described recurrence when prednisone was reduced.",
+    "links": [
+      {
+        "label": "Episode 27 · 33:10",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=e5df6e9caf&t=1990"
+      },
+      {
+        "label": "Episode 27 · 35:45",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=e5df6e9caf&t=2145"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Systemic steroids",
+    "person": "Brandi Cleaver",
+    "decision": "Helped or controlled",
+    "note": "Reported that neurological symptoms largely resolved within a month after her specialist increased prednisone.",
+    "links": [
+      {
+        "label": "Episode 44 · 19:25",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=07097cf36d&t=1165"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Systemic steroids",
+    "person": "John Carlin",
+    "decision": "Helped or controlled",
+    "note": "The host described regaining enough function to leave hospital after IV corticosteroids for a spinal flare. This passage is his own story before the guest interview.",
+    "links": [
+      {
+        "label": "Episode 102 · 15:22",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=b4592f9245&t=922"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Systemic steroids",
+    "person": "Adam Bernardi",
+    "decision": "Partial or varying benefit",
+    "note": "In suspected neurosarcoidosis, described a near-normal initial MRI after high-dose prednisone, followed by worsening.",
+    "links": [
+      {
+        "label": "Episode 49 · 18:25",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=15bcd0c88d&t=1105"
+      },
+      {
+        "label": "Episode 49 · 19:26",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=15bcd0c88d&t=1166"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Systemic steroids",
+    "person": "Andrena Johnson",
+    "decision": "Partial or varying benefit",
+    "note": "Said prednisone initially reduced nodules before it stopped doing so.",
+    "links": [
+      {
+        "label": "Episode 28 · 14:30",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=5cd7a7f404&t=870"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Infliximab",
+    "person": "Desiree West-McCarty",
+    "decision": "Helped or controlled",
+    "note": "Had no further flare by the interview and was able to discontinue prednisone after starting infliximab.",
+    "links": [
+      {
+        "label": "Episode 19 · 58:42",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=8bdcf004c5&t=3522"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Infliximab",
+    "person": "Andrena Johnson",
+    "decision": "Helped or controlled",
+    "note": "Described control on infusions despite residual mobility limitations from spinal disease.",
+    "links": [
+      {
+        "label": "Episode 28 · 13:27",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=5cd7a7f404&t=807"
+      },
+      {
+        "label": "Episode 28 · 14:50",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=5cd7a7f404&t=890"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Infliximab",
+    "person": "Renwick Brutus",
+    "decision": "Helped or controlled",
+    "note": "Reported four years of stable or improving brain MRI findings while receiving infliximab. His vision remained stable.",
+    "links": [
+      {
+        "label": "Episode 117 · 41:18",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=1efb36f25a&t=2478"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Infliximab",
+    "person": "Adam Bernardi",
+    "decision": "Partial or varying benefit",
+    "note": "Thought the drug kept him fairly stable but described little improvement. His neurological diagnosis was still suspected.",
+    "links": [
+      {
+        "label": "Episode 49 · 19:40",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=15bcd0c88d&t=1180"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Infliximab",
+    "person": "John Carlin",
+    "decision": "Partial or varying benefit",
+    "note": "Initially returned to cycling. Spinal inflammation later worsened, and liver enzyme elevations limited continued treatment.",
+    "links": [
+      {
+        "label": "Episode 1 · 19:21",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c187405859&t=1161"
+      },
+      {
+        "label": "Episode 1 · 21:38",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c187405859&t=1298"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Adalimumab",
+    "person": "John Carlin",
+    "decision": "Helped or controlled",
+    "note": "Credited Humira with keeping his disease controlled. His repeated mentions count once; other immune treatment was part of his history.",
+    "links": [
+      {
+        "label": "Episode 116 · 6:14",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=3a98aeff0f&t=374"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "IV steroids + infliximab",
+    "person": "Lisa Pflug",
+    "decision": "Helped or controlled",
+    "note": "Reported rapid improvement when IV corticosteroids and infliximab were given together, after months of poor control.",
+    "links": [
+      {
+        "label": "Episode 46 · 28:09",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=49d5efceb6&t=1689"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Prednisone + methotrexate",
+    "person": "Lisa Pflug",
+    "decision": "Partial or varying benefit",
+    "note": "Reported only a tiny improvement on oral prednisone and little benefit from the regimen that included methotrexate.",
+    "links": [
+      {
+        "label": "Episode 46 · 28:03",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=49d5efceb6&t=1683"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Mycophenolate",
+    "person": "Desiree West-McCarty",
+    "decision": "Inadequate benefit",
+    "note": "Described a stroke attributed by her team to ongoing inflammation while mycophenolate was her only sarcoidosis treatment.",
+    "links": [
+      {
+        "label": "Episode 19 · 57:51",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=8bdcf004c5&t=3471"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Brain or spinal cord",
+    "drug": "Gabapentin",
+    "person": "John Carlin",
+    "decision": "Partial or varying benefit",
+    "note": "Tingling became more tolerable but did not go away. He was describing relief of nerve symptoms, rather than control of inflammation.",
+    "links": [
+      {
+        "label": "Episode 1 · 26:18",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c187405859&t=1578"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Skin or oral lesions",
+    "drug": "Infliximab",
+    "person": "Calvin Harris",
+    "decision": "Helped or controlled",
+    "note": "Specifically reported a marked skin improvement and lower prednisone requirements after starting infusions. He also used methotrexate. His episode title emphasizes his lungs.",
+    "links": [
+      {
+        "label": "Episode 54 · 24:42",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d2b93f7cba&t=1482"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Skin or oral lesions",
+    "drug": "Local steroid injections",
+    "person": "Janet Mockovciak",
+    "decision": "Partial or varying benefit",
+    "note": "Described temporary relief in lesions around the nose and inside the mouth, lasting about a month or less. She stopped the painful injections.",
+    "links": [
+      {
+        "label": "Episode 156 · 23:12",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=92e1b016db&t=1392"
+      },
+      {
+        "label": "Episode 156 · 23:32",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=92e1b016db&t=1412"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Eye",
+    "drug": "Methotrexate",
+    "person": "Heidi Sedra",
+    "decision": "Helped or controlled",
+    "note": "While also on infliximab, she specifically credited methotrexate with helping eye symptoms and keeping scan findings in check.",
+    "links": [
+      {
+        "label": "Episode 165 · 55:12",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=6f0deeb508&t=3312"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Eye",
+    "drug": "Systemic steroids",
+    "person": "Nadia Silvera",
+    "decision": "Helped or controlled",
+    "note": "Described eye pain resolving while taking prednisone for an episode involving uveitis. She stopped after the pain resolved and reported weight gain.",
+    "links": [
+      {
+        "label": "Episode 35 · 18:43",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=1123"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Bone",
+    "drug": "Adalimumab",
+    "person": "Garrie Farrow",
+    "decision": "Partial or varying benefit",
+    "note": "Bone imaging showed no additional damage initially. She described stabilization as insufficient, and treatment changed after hearing loss.",
+    "links": [
+      {
+        "label": "Episode 62 · 36:28",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=2188"
+      },
+      {
+        "label": "Episode 62 · 37:11",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=2231"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Small-fiber neuropathy",
+    "drug": "IV immunoglobulin",
+    "person": "Janet Mockovciak",
+    "decision": "Helped or controlled",
+    "note": "Described benefit from IVIG prescribed primarily for small-fiber neuropathy, also discussing brain fog. She did not quantify a change in a pain or nerve-function score.",
+    "links": [
+      {
+        "label": "Episode 156 · 16:59",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=92e1b016db&t=1019"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "High blood calcium",
+    "drug": "Systemic steroids",
+    "person": "Chris Cermak",
+    "decision": "Helped or controlled",
+    "note": "Said prednisone repeatedly brought elevated calcium down within days. The problem recurred between courses.",
+    "links": [
+      {
+        "label": "Episode 150 · 36:28",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=2188"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "High blood calcium",
+    "drug": "Hydroxychloroquine",
+    "person": "Chris Cermak",
+    "decision": "Inadequate benefit",
+    "note": "Reported that a follow-up blood test showed no benefit after a one-month course.",
+    "links": [
+      {
+        "label": "Episode 150 · 36:59",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=2219"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "High blood calcium",
+    "drug": "Denosumab",
+    "person": "Chris Cermak",
+    "decision": "Partial or varying benefit",
+    "note": "Reported about five months before calcium rose again following a denosumab injection. This was treatment for calcium elevation.",
+    "links": [
+      {
+        "label": "Episode 150 · 34:49",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=2089"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Multisystem or unspecified site",
+    "drug": "Leflunomide",
+    "person": "Leeanne West",
+    "decision": "Helped or controlled",
+    "note": "Described daily leflunomide as keeping her disease largely at bay. She had lung, liver, spleen and lymph-node involvement and did not isolate a target organ for this benefit.",
+    "links": [
+      {
+        "label": "Episode 76 · 25:42",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=11c9d6d821&t=1542"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Multisystem or unspecified site",
+    "drug": "Methotrexate",
+    "person": "Leeanne West",
+    "decision": "Inadequate benefit",
+    "note": "Reported no discernible change after about a year of methotrexate while taking prednisone. No single target organ was specified.",
+    "links": [
+      {
+        "label": "Episode 76 · 25:24",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=11c9d6d821&t=1524"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Multisystem or unspecified site",
+    "drug": "Infliximab",
+    "person": "Regina Gordon",
+    "decision": "Helped or controlled",
+    "note": "Said infliximab worked well. She described multiple affected sites without attributing the benefit to one of them.",
+    "links": [
+      {
+        "label": "Episode 72 · 26:32",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=0da892e059&t=1592"
+      },
+      {
+        "label": "Episode 72 · 11:27",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=0da892e059&t=687"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Multisystem or unspecified site",
+    "drug": "Infliximab + methotrexate",
+    "person": "Kimberly Cleary",
+    "decision": "Partial or varying benefit",
+    "note": "Felt somewhat better on the combination and needed changes to the infusion regimen. Cough and joint symptoms were both part of her account.",
+    "links": [
+      {
+        "label": "Episode 169 · 34:32",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d074725ddd&t=2072"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Multisystem or unspecified site",
+    "drug": "Adalimumab + azathioprine",
+    "person": "Kimberly Cleary",
+    "decision": "Partial or varying benefit",
+    "note": "Felt better and more active after the two medications were changed together. About a year later, cough and swelling returned.",
+    "links": [
+      {
+        "label": "Episode 169 · 32:25",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d074725ddd&t=1945"
+      },
+      {
+        "label": "Episode 169 · 33:43",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d074725ddd&t=2023"
+      }
+    ]
+  },
+  {
+    "kind": "Response",
+    "organ": "Multisystem or unspecified site",
+    "drug": "Systemic steroids",
+    "person": "Heidi Sedra",
+    "decision": "Helped or controlled",
+    "note": "Reported less unsteadiness, fewer racing-heart spells and improvement in other symptoms on prednisone. The account does not establish which organs caused each symptom.",
+    "links": [
+      {
+        "label": "Episode 165 · 45:08",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=6f0deeb508&t=2708"
+      },
+      {
+        "label": "Episode 165 · 46:13",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=6f0deeb508&t=2773"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "John Carlin",
+    "decision": "Ended course",
+    "note": "He described weight gain and a puffy face while reading the news on air. He later lost weight after coming off most of the prednisone.",
+    "links": [
+      {
+        "label": "Episode 150 · 39:32",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=2372"
+      },
+      {
+        "label": "Episode 1 · 39:24",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c187405859&t=2364"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Nadia Silvera",
+    "decision": "Stopped after improvement",
+    "note": "Her eye pain resolved and she chose to stop. Weight gain after having a baby mattered to her. In discussing her prednisone experience more broadly, she also described facial rounding, irritability, insomnia and reflux.",
+    "links": [
+      {
+        "label": "Episode 35 · 19:15",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=1155"
+      },
+      {
+        "label": "Episode 35 · 24:54",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=1494"
+      },
+      {
+        "label": "Episode 35 · 53:15",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=3195"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Heidi Sedra",
+    "decision": "Reduced dose",
+    "note": "She could barely sleep at the higher dose. At the lower dose she described steadier walking and fewer racing-heart episodes. She also attributed weight gain and diabetes to prednisone.",
+    "links": [
+      {
+        "label": "Episode 165 · 43:48",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=6f0deeb508&t=2628"
+      },
+      {
+        "label": "Episode 165 · 45:00",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=6f0deeb508&t=2700"
+      },
+      {
+        "label": "Episode 165 · 59:03",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=6f0deeb508&t=3543"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Karen Coleman",
+    "decision": "Declined restart",
+    "note": "Her cough returned during tapering and again after she came off. She declined to restart because of tremor, hormonal changes, acne, weight gain and irritability.",
+    "links": [
+      {
+        "label": "Episode 129 · 27:53",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=680209344e&t=1673"
+      },
+      {
+        "label": "Episode 129 · 28:18",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=680209344e&t=1698"
+      },
+      {
+        "label": "Episode 129 · 28:44",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=680209344e&t=1724"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Wade Tomlinson",
+    "decision": "Paused",
+    "note": "He described facial rounding, weight gain and anger that strained his relationships. He stopped for about six months and later had a flare.",
+    "links": [
+      {
+        "label": "Episode 81 · 25:47",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=8c09b9f397&t=1547"
+      },
+      {
+        "label": "Episode 121 · 31:19",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=1b8f2681d9&t=1879"
+      },
+      {
+        "label": "Episode 121 · 32:03",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=1b8f2681d9&t=1923"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Brett Wittner",
+    "decision": "Paused",
+    "note": "Rapid weight gain and difficulty concentrating interfered with his work as an attorney. He and his pulmonologist decided to pause treatment and monitor his lungs.",
+    "links": [
+      {
+        "label": "Episode 170 · 35:52",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=04f3e81137&t=2152"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Rachelle DeMaria",
+    "decision": "Change unclear",
+    "note": "She regained function and her pain eased on prednisone. She also became angry. This passage does not establish a side-effect-driven stop.",
+    "links": [
+      {
+        "label": "Episode 106 · 25:23",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=1061b622e4&t=1523"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Royce Robertson",
+    "decision": "Change unclear",
+    "note": "He singled out irritability and sleeplessness on prednisone and described a different experience on methylprednisolone.",
+    "links": [
+      {
+        "label": "Episode 79a · 29:06",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=54465f551e&t=1746"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Ryan Norenberg",
+    "decision": "Tapered",
+    "note": "He described mood swings and trouble sleeping during treatment. His team was already tapering prednisone after improvement on a combination regimen.",
+    "links": [
+      {
+        "label": "Episode 27 · 34:03",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=e5df6e9caf&t=2043"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Tony Haskel",
+    "decision": "Change unclear",
+    "note": "He described irritability and insomnia. He also credited a prednisone increase with reducing cardiac inflammation.",
+    "links": [
+      {
+        "label": "Episode 94 · 23:29",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=6d1babd0c8&t=1409"
+      },
+      {
+        "label": "Episode 94 · 42:01",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=6d1babd0c8&t=2521"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Bob Gross",
+    "decision": "Eventually tapered off",
+    "note": "His breathing improved, and symptoms returned during several taper attempts. He described weight gain and swelling, and later attributed cataracts and leg ulcers to long-term use.",
+    "links": [
+      {
+        "label": "Episode 8 · 25:57",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=a473561b46&t=1557"
+      },
+      {
+        "label": "Episode 8 · 26:34",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=a473561b46&t=1594"
+      },
+      {
+        "label": "Episode 8 · 27:25",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=a473561b46&t=1645"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Leeanne West",
+    "decision": "Change unclear",
+    "note": "She described facial rounding, cataract surgery and bone loss. She also reported that prednisone helped control her cough during a flare.",
+    "links": [
+      {
+        "label": "Episode 76 · 15:51",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=11c9d6d821&t=951"
+      },
+      {
+        "label": "Episode 76 · 29:07",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=11c9d6d821&t=1747"
+      },
+      {
+        "label": "Episode 76 · 29:40",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=11c9d6d821&t=1780"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Laura Ward",
+    "decision": "Stopped",
+    "note": "She gained weight and developed a facial rash. Her team tapered her off because she felt worse and the granulomas had not changed.",
+    "links": [
+      {
+        "label": "Episode 70 · 22:08",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=49a3d3b12a&t=1328"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Tate Basildon",
+    "decision": "Change unclear",
+    "note": "He attributed osteoporosis, diabetes and spinal stenosis to prednisone. These are his own attributions.",
+    "links": [
+      {
+        "label": "Episode 166 · 37:47",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=4566f121f6&t=2267"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Amy Cobb",
+    "decision": "Tapered",
+    "note": "She described agitation, difficulty staying patient with her children, exhaustion and changes in where she carried weight while tapering prednisone.",
+    "links": [
+      {
+        "label": "Episode 26 · 28:10",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=b3e477a864&t=1690"
+      },
+      {
+        "label": "Episode 26 · 28:43",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=b3e477a864&t=1723"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Jessica Reid",
+    "decision": "Switched",
+    "note": "She described weight gain, facial and upper-back changes, leg swelling, bloating, insomnia, depression, mood swings, bone loss, sweating, thin skin, hair loss, stretch marks and changes in vision. She and her neurologist agreed on a taper and replacement.",
+    "links": [
+      {
+        "label": "Prednisone town hall · 6:47",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=51e5b98276&t=407"
+      },
+      {
+        "label": "Prednisone town hall · 7:15",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=51e5b98276&t=435"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Chasta Posey",
+    "decision": "Change unclear",
+    "note": "She described gaining nearly 150 pounds after starting prednisone.",
+    "links": [
+      {
+        "label": "Episode 5 · 20:05",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=46d15c687b&t=1205"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Scarlette Washlock",
+    "decision": "Change unclear",
+    "note": "She described weight gain, facial swelling and bullying at school.",
+    "links": [
+      {
+        "label": "Episode 145 · 29:33",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=b2512485e5&t=1773"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Laura Runge-Gordon",
+    "decision": "Change unclear",
+    "note": "Her cheeks puffed up and she described gaining 60 pounds in a year.",
+    "links": [
+      {
+        "label": "Episode 109 · 85:51",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=55f558ccd1&t=5151"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methotrexate",
+    "person": "Jeanne Parson",
+    "decision": "Helped then stopped",
+    "note": "She credited methotrexate with substantial improvement in her pulmonary sarcoidosis. About three to three and a half months into treatment her liver enzymes rose sharply, and she was told to stop. She also has cystic fibrosis.",
+    "links": [
+      {
+        "label": "Episode 172 · 47:25",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=2845"
+      },
+      {
+        "label": "Episode 172 · 34:48",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=2088"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methotrexate",
+    "person": "Kevin McDevitt",
+    "decision": "Stopped",
+    "note": "After about three weeks, a blood test showed a marked liver enzyme rise. His rheumatologist called and told him to stop immediately. He did not describe a benefit from that short course.",
+    "links": [
+      {
+        "label": "Episode 30 · 47:56",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=3eaed9c582&t=2876"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methotrexate",
+    "person": "Kamal Bharucha",
+    "decision": "Changed schedule",
+    "note": "He reported a period of elevated liver enzymes. He continued methotrexate and said the issue settled after a change to his dosing schedule.",
+    "links": [
+      {
+        "label": "Episode 120 · 61:47",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=61786cc229&t=3707"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methotrexate",
+    "person": "Lindsay Lawrence",
+    "decision": "Switched",
+    "note": "She described liver problems, brain fog, a metallic taste, nausea and some hair loss. Her chest findings had not improved, and treatment changed to azathioprine.",
+    "links": [
+      {
+        "label": "Episode 122 · 22:02",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=a86f03aad7&t=1322"
+      },
+      {
+        "label": "Episode 122 · 22:49",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=a86f03aad7&t=1369"
+      },
+      {
+        "label": "Episode 122 · 23:50",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=a86f03aad7&t=1430"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methotrexate",
+    "person": "John Carlin",
+    "decision": "Stopped",
+    "note": "He described queasiness and malaise and asked to switch. On a later trial he needed daytime naps. In another episode he said he could not tell whether the drug had helped.",
+    "links": [
+      {
+        "label": "Episode 1 · 18:04",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c187405859&t=1084"
+      },
+      {
+        "label": "Episode 7 · 6:52",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=ca797aca9d&t=412"
+      },
+      {
+        "label": "Episode 127 · 34:45",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c7aa9ba962&t=2085"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methotrexate",
+    "person": "Brett Wittner",
+    "decision": "Continued",
+    "note": "He described fatigue the day after his weekly dose. At six or seven weeks he was still taking it and reported less coughing and better overall well-being.",
+    "links": [
+      {
+        "label": "Episode 170 · 38:42",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=04f3e81137&t=2322"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methotrexate",
+    "person": "Amy Cobb",
+    "decision": "Changed route",
+    "note": "The tablets made her vomit. She continued methotrexate by injection and said attempts to wean it seemed to coincide with symptoms in another organ.",
+    "links": [
+      {
+        "label": "Episode 26 · 29:13",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=b3e477a864&t=1753"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methotrexate",
+    "person": "Leeanne West",
+    "decision": "Switched",
+    "note": "She lost most of her hair and perceived no improvement during about a year on methotrexate with prednisone. She switched to leflunomide.",
+    "links": [
+      {
+        "label": "Episode 76 · 25:24",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=11c9d6d821&t=1524"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methotrexate",
+    "person": "Laura Runge-Gordon",
+    "decision": "Switched",
+    "note": "She described feeling terrible. Even after changing from tablets to injections she could not tolerate methotrexate and felt it had not helped. She switched to leflunomide.",
+    "links": [
+      {
+        "label": "Episode 109 · 59:41",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=55f558ccd1&t=3581"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Systemic steroids, agent unclear",
+    "person": "Jim Kuhn",
+    "decision": "Tapered and switched",
+    "note": "He attributed insomnia, mood changes, weight gain and persistent migraines to steroids. He and his doctor agreed on a taper and started methotrexate.",
+    "links": [
+      {
+        "label": "Episode 85 · 33:58",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=7b98951ff8&t=2038"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Systemic steroids, agent unclear",
+    "person": "Garrie Farrow",
+    "decision": "Switched",
+    "note": "She described weight gain, facial rounding, high blood pressure and prediabetes on a higher dose, and diabetes during a later lower-dose course. She requested a switch when weight gain continued.",
+    "links": [
+      {
+        "label": "Episode 62 · 23:51",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=1431"
+      },
+      {
+        "label": "Episode 62 · 24:57",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=1497"
+      },
+      {
+        "label": "Episode 62 · 25:37",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=1537"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Systemic steroids, agent unclear",
+    "person": "Mathew Hall",
+    "decision": "Continued",
+    "note": "He recalled early symptom relief, followed by blood sugar problems, fluid retention and weight gain during continued steroid treatment.",
+    "links": [
+      {
+        "label": "Episode 111 · 24:31",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=f8ac48aa17&t=1471"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Systemic steroids, agent unclear",
+    "person": "Royce Robertson",
+    "decision": "Change unclear",
+    "note": "He attributed osteoporosis to steroid treatment overall. In separate passages he distinguished symptoms on prednisone and methylprednisolone, without assigning the bone loss to either one.",
+    "links": [
+      {
+        "label": "Episode 79a · 32:15",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=54465f551e&t=1935"
+      },
+      {
+        "label": "Episode 79a · 29:06",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=54465f551e&t=1746"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Systemic steroids, agent unclear",
+    "person": "Mark Steier",
+    "decision": "Change unclear",
+    "note": "He described recovering from osteoporosis that he attributed to steroids.",
+    "links": [
+      {
+        "label": "Episode 118 · 9:06",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=675ca4a4d8&t=546"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methylprednisolone",
+    "person": "Royce Robertson",
+    "decision": "Change unclear",
+    "note": "On Medrol he reported sleeplessness, irritability, facial rounding and acne. He explicitly distinguished these from his experience on prednisone.",
+    "links": [
+      {
+        "label": "Episode 79a · 29:12",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=54465f551e&t=1752"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Methylprednisolone",
+    "person": "Joe McCorry",
+    "decision": "Stopped",
+    "note": "He described stopping maintenance steroid treatment after hip avascular necrosis and eventually needing a hip replacement. He identified methylprednisolone as the maintenance drug and also implicated prior radiation.",
+    "links": [
+      {
+        "label": "Episode 43 · 34:44",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=3e9bdbf28a&t=2084"
+      },
+      {
+        "label": "Episode 43 · 37:00",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=3e9bdbf28a&t=2220"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Local steroid injections",
+    "person": "Janet Mockovciak",
+    "decision": "Helped then stopped",
+    "note": "Injections into lesions inside her mouth and beneath her nose gave temporary relief, for about a month at most. She stopped because the procedures were painful and the relief was short-lived.",
+    "links": [
+      {
+        "label": "Episode 156 · 23:09",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=92e1b016db&t=1389"
+      },
+      {
+        "label": "Episode 156 · 23:32",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=92e1b016db&t=1412"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Infliximab",
+    "person": "John Carlin",
+    "decision": "Helped then stopped",
+    "note": "He returned to cycling after starting infliximab for spinal neurosarcoidosis. Later his spinal inflammation worsened. After the dose increased his liver enzymes rose, and his doctor stopped treatment.",
+    "links": [
+      {
+        "label": "Episode 1 · 19:21",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c187405859&t=1161"
+      },
+      {
+        "label": "Episode 1 · 21:38",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c187405859&t=1298"
+      },
+      {
+        "label": "Episode 114 · 15:26",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=c68b80a345&t=926"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Adalimumab and biosimilars",
+    "person": "Janet Mockovciak",
+    "decision": "Stopped",
+    "note": "She reported stomach problems and mouth sores so painful that she could not eat. The sores resolved after she stopped Humira. She described no clear benefit from Humira in this account.",
+    "links": [
+      {
+        "label": "Episode 156 · 15:17",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=92e1b016db&t=917"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Adalimumab and biosimilars",
+    "person": "Jeanne Parson",
+    "decision": "Paused and restarted",
+    "note": "She attributed fatigue and skin bumps to treatment. Separately, an infection prompted a one-month hold before she restarted. The account does not establish what caused the infection.",
+    "links": [
+      {
+        "label": "Episode 172 · 37:03",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=2223"
+      },
+      {
+        "label": "Episode 172 · 37:26",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=fd021fce1b&t=2246"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Azathioprine",
+    "person": "Matthew Campbell",
+    "decision": "Stopped",
+    "note": "He said Imuran repeatedly lowered his white blood cell count. His team stopped it, and the count took a long time to recover. He had also received prednisone.",
+    "links": [
+      {
+        "label": "Episode 90 · 25:37",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=fba5db2041&t=1537"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Azathioprine",
+    "person": "Nadia Silvera",
+    "decision": "Stopped",
+    "note": "She described bruising, itching and a sensation of her throat closing, which she regarded as an allergic reaction. She stopped and told her care team, who agreed.",
+    "links": [
+      {
+        "label": "Episode 35 · 30:34",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=1834"
+      },
+      {
+        "label": "Episode 35 · 54:19",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=3259"
+      },
+      {
+        "label": "Episode 35 · 54:45",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=3285"
+      },
+      {
+        "label": "Episode 35 · 55:24",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=3324"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Leflunomide",
+    "person": "Kimberly Cleary",
+    "decision": "Switched",
+    "note": "She switched to azathioprine because her hair was falling out. She thought her cough might have eased slightly on leflunomide but was also taking prednisone and still coughing.",
+    "links": [
+      {
+        "label": "Episode 169 · 27:05",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d074725ddd&t=1625"
+      },
+      {
+        "label": "Episode 169 · 33:10",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d074725ddd&t=1990"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Hydroxychloroquine",
+    "person": "Calvin Harris",
+    "decision": "Change unclear",
+    "note": "He said Plaquenil made him feel bad and did not help. He did not identify a more specific symptom.",
+    "links": [
+      {
+        "label": "Episode 54 · 24:59",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=d2b93f7cba&t=1499"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Amiodarone",
+    "person": "Royce Robertson",
+    "decision": "Stopped",
+    "note": "He attributed an overactive thyroid to this heart-rhythm medication after around two years. He stopped it and needed thyroid treatment. Its purpose was arrhythmia control.",
+    "links": [
+      {
+        "label": "Episode 79a · 33:53",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=54465f551e&t=2033"
+      },
+      {
+        "label": "Episode 79a · 34:32",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=54465f551e&t=2072"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Preventive antibiotic, unnamed",
+    "person": "Lisa Pflug",
+    "decision": "Stopped",
+    "note": "She reported hemolytic anemia and shortness of breath. She said her team attributed this to an antibiotic used to prevent lung infection. Her red cell count began recovering after stopping it.",
+    "links": [
+      {
+        "label": "Episode 46 · 24:55",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=49d5efceb6&t=1495"
+      },
+      {
+        "label": "Episode 46 · 25:30",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=49d5efceb6&t=1530"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
+    "person": "Lindsay Lawrence",
+    "decision": "Change unclear",
+    "note": "She described bloating and debilitating pain during high-dose prednisone treatment. She wanted to come off it while other medicines were being tried.",
+    "links": [
+      {
+        "label": "Episode 122 · 21:35",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=a86f03aad7&t=1295"
+      },
+      {
+        "label": "Episode 122 · 23:01",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=a86f03aad7&t=1381"
+      }
+    ]
+  }
+]
