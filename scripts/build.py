@@ -4,6 +4,7 @@ from html import escape
 from pathlib import Path
 import json
 import re
+import patient_stories
 
 from xml.etree import ElementTree as ET
 
@@ -50,13 +51,14 @@ def layout(path, title, desc, body, script=False):
     back = "../" * len(Path(path).parts) if path else "./"
     url = BASE + (path + "/" if path else "")
     nav = (link(back + "?view=treatments#findings", "Treatments") + link(back + "?view=connections#findings", "Connections") +
-           link(back + "?view=hypotheses#findings", "Hypotheses") + link(back + "charts/", "Charts"))
+           link(back + "?view=hypotheses#findings", "Hypotheses") + link(back + patient_stories.PATH + "/", "Patient stories") + link(back + "charts/", "Charts"))
+    graph_css = f'<link rel="stylesheet" href="{back}assets/patient-stories.css">' if path == patient_stories.PATH else ""
     title = title + " | Sarcoidosis Fieldnotes" if path else "Sarcoidosis Fieldnotes"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(desc)}">
 <link rel="canonical" href="{url}"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}assets/lung-granulomas.webp">
-<link rel="stylesheet" href="{back}assets/site.css"></head><body><a class="skip" href="#main">Skip to content</a>
+<link rel="stylesheet" href="{back}assets/site.css">{graph_css}</head><body><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap">{brand(back)}<nav aria-label="Main navigation">{nav}</nav></div></header>
 <main id="main" class="wrap">{body}</main><footer><div class="wrap">{brand(back)}<nav aria-label="Publication">{link(back+"methods/","Methods and credits")}{link(ARCHIVE,"Podcast archive")}{link("https://github.com/stevemurr/sarcoidosis-fieldnotes","GitHub")}</nav></div></footer>
 {('<script src="'+back+'assets/library.js"></script>') if script else ''}</body></html>'''
@@ -71,7 +73,7 @@ def atlas(back):
     for slug, label, dek in CHARTS:
         url = back + "charts/" + slug + "/"
         cards.append(f'<div class="collection"><a href="{url}" aria-label="Open chart: {escape(label)}"><img loading="lazy" alt="" src="{back}assets/{slug}.png"></a><h3>{link(url,label)}</h3><p>{escape(dek)}</p></div>')
-    return '<div class="collection-grid">' + ''.join(cards) + '</div>'
+    return patient_stories.callout(back) + '<div class="collection-grid">' + ''.join(cards) + '</div>'
 
 
 def matches(drug, slug):
@@ -97,7 +99,11 @@ def records_panel(rows):
     result = ['<h2 id="accounts">Patient accounts</h2><p>Open an account to see the observation and its episode timestamps. One person may appear under both response and side effects.</p>']
     for r in rows:
         label = r.get("organ", "Side effect") + " · " + r["decision"]
-        result.append(f'<details><summary>{escape(r["person"])} <small> · {escape(label)}</small></summary><p>{escape(r["note"])}</p>{sources(r["links"])}</details>')
+        story = story_by_name.get(r["person"])
+        links = list(r["links"])
+        if story:
+            links.append({"url": "../../" + patient_stories.PATH + "/?patient=" + story["slug"], "label": "Explore this person’s story"})
+        result.append(f'<details><summary>{escape(r["person"])} <small> · {escape(label)}</small></summary><p>{escape(r["note"])}</p>{sources(links)}</details>')
     return ''.join(result)
 
 
@@ -131,6 +137,12 @@ def article(post):
     collection = ""
     if post.get("series") == "first-signs":
         collection = " · " + link(back + SERIES_PATH + "/", "First signs and exposures")
+        text = " ".join(p["text"] for s in sections for p in s["paragraphs"])
+        people = [s for s in story_by_name.values() if s["name"] in text]
+        if people:
+            paragraphs.append('<h2 id="stories">Explore these patient stories</h2>')
+            paragraphs.append(sources([{"url": back + patient_stories.PATH + "/?patient=" + s["slug"], "label": s["name"]} for s in people]))
+            toc += link("#stories", "Patient stories")
     body = f'<header class="article-head"><p class="label">{link(back+"?view="+kind+"#findings",CATEGORIES[kind])}{collection}</p><h1>{escape(post["title"])}</h1><p class="deck">{escape(post["dek"])}</p></header>'
     body += f'<div class="reading"><aside aria-label="Contents"><p class="label">In this post</p>{toc}</aside><article class="prose">{"".join(paragraphs)}{records_panel(rows)}</article></div>'
     body += '<section class="article-more"><h2>Related reading</h2><div class="next">'+''.join(f'<h3>{link(postlink(o,back),o["title"])}</h3>' for o in related(post))+'</div></section>'
@@ -139,7 +151,7 @@ def article(post):
 
 def first_signs_collection():
     intro = f'<header class="intro-head"><p class="label">Research collection</p><h1 class="page-title">{SERIES_TITLE}</h1><p class="deck">{escape(SERIES_DEK)}</p></header>'
-    blocks = [intro]
+    blocks = [intro, patient_stories.callout("../../")]
     for heading in dict.fromkeys(p["section"] for p in series_posts):
         entries = []
         for post in series_posts:
@@ -185,6 +197,10 @@ series_posts = [{**p, "category":"connections", "series":"first-signs"} for p in
 posts.extend(series_posts)
 assert len({p["slug"] for p in posts}) == len(posts)
 accounts=load("patient-accounts")
+story_data = load("patient-stories")
+story_by_name = {s["name"]: s for s in story_data["stories"]}
+graph = patient_stories.render(story_data)
+write(patient_stories.PATH, layout(patient_stories.PATH, patient_stories.TITLE, patient_stories.DESCRIPTION, graph))
 for post in posts:
     article(post)
 first_signs_collection()
@@ -196,6 +212,7 @@ methods = f'''<header class="intro-head"><p class="label">About the publication<
 <p>The response chart draws on 50 patient–treatment–site accounts from 31 speakers. The side-effect chart draws on 46 patient–medication accounts from 33 speakers. The samples overlap. A returning guest or the host counts once per drug and organ for response, and once per drug and effect group for side effects. Multiple medications introduced together stay together when the speaker could not distinguish their effects.</p>
 <p>Participants chose what to discuss. The number of people who took a medication without mentioning an outcome is unknown. Counts describe the selected interviews. They cannot estimate a response rate or side-effect risk, or establish that a drug caused a change. {link(ARCHIVE,"Search the archive")}</p>
 <h2 id="presentation">How exposure and first-symptom accounts were selected</h2><p>A separate search of the same 181 entries used terms for work and environmental exposures, first symptoms, individual organs, imaging and biopsies. Candidate passages were reviewed in context for who was speaking and in what order events occurred. Repeat interviews and two relatives describing one illness counted as one history. A clinician’s observations from practice are identified separately. Similar words in two transcripts alone were insufficient to establish a connection.</p><p>Posts in this collection pair specific histories with original studies that address the same exposure or clinical finding. Support for an exposure association in workers, a finding in a specialty clinic and an explanation proposed by a guest each answer different questions. These are selected, retrospective accounts. Unknown exposures stay unknown, and a symptom, an imaging finding and a tissue diagnosis are identified separately wherever the source allows. {link("../"+SERIES_PATH+"/","Read the first signs and exposures collection")}</p>
+<h2 id="story-graph">How the patient stories were assembled</h2><p>The archive’s 181 entries were screened for people describing their own illness, family members recounting a patient’s history and attributed personal accounts read on air. Returning guests are grouped under one name. A timestamp accompanies every finding. Family narrators and written accounts are identified where relevant. General examples from clinical practice are outside this collection.</p><p>First signs can include an unexpected test result. Organ findings can include suspected involvement or complications, with the speaker’s level of certainty described in the finding. The diagnosis column records what the speaker recalls, which may be a biopsy, imaging, a clinician’s assessment or only the fact of diagnosis. A reported exposure may precede or follow symptoms. Missing information is left open. {link("../" + patient_stories.PATH + "/", "Explore the patient stories")}</p>
 <h2>How studies were compared</h2><p>Treatment posts identify the population, comparator, outcome and follow-up when these are available. Evidence from randomized trials, uncontrolled cohorts, single cases and sponsor announcements carries different uncertainty. A lung-function measurement and a person’s ability to get through a workday can move differently. A trial comparison belongs to its own patient group and outcome.</p>
 <h2>How to read the research questions</h2><p>Data connections bring together observations from different accounts or studies. Hypothesis posts give a proposed explanation, a way to test it and outcomes that would weaken it. The site offers research context for discussion with a clinician.</p>
 <h2 id="image">Image and publication credits</h2><p>The cover micrograph shows sarcoid-like granulomas in a lung fine-needle aspirate. Nephron made the original photograph. The resized WebP and display crop are offered under the same license. {link(IMAGE_CREDIT,"Original image on Wikimedia Commons")} · {link("https://creativecommons.org/licenses/by-sa/3.0/","CC BY-SA 3.0")}</p>
@@ -208,7 +225,7 @@ for slug, title, desc in CHARTS:
         back='<div id="journal-return" style="padding:12px 5%;font:16px/1.4 system-ui;background:#f3f1eb;color:#282c26"><a style="color:inherit" href="../../">Sarcoidosis Fieldnotes</a> &nbsp; / &nbsp; <a style="color:inherit" href="../">All charts</a></div>'
         text=re.sub(r'<main\b',back+'<main',text,count=1)
         f.write_text(text)
-urls=["","charts/","methods/",SERIES_PATH+"/"]+["charts/"+c[0]+"/" for c in CHARTS]+["posts/"+p["slug"]+"/" for p in posts]
+urls=["","charts/","methods/",SERIES_PATH+"/",patient_stories.PATH+"/"]+["charts/"+c[0]+"/" for c in CHARTS]+["posts/"+p["slug"]+"/" for p in posts]
 sitemap=ET.Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
 for url in urls:
     ET.SubElement(ET.SubElement(sitemap,"url"),"loc").text=BASE+url

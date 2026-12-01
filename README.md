@@ -8,6 +8,8 @@ Fieldnotes links treatment studies to timestamped patient accounts from the [Sar
 
 Edit the articles in `content/`. Keep each article's slug stable for readers who have saved its URL. Each paragraph can carry its own study or episode links. The patient account records supply the expandable evidence lists on treatment pages.
 
+The interactive [patient story explorer](https://stevemurr.github.io/sarcoidosis-fieldnotes/charts/patient-stories/) is generated from `content/patient-stories.json`. Preserve patient slugs and the order of existing findings when adding records so shared links still open the same passage. Each finding cites an archive episode ID and a time in seconds.
+
 Build with Python 3 and no third-party dependencies.
 
 ```sh
