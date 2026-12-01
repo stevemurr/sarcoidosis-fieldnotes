@@ -1,0 +1,791 @@
+[
+  {
+    "slug": "dust-exposure-tasks-and-timing",
+    "title": "What a demolition site and a flight deck can tell us about exposure",
+    "dek": "A former remodeler remembered demolition dust. A Navy veteran remembered exhaust, deck particles and firefighting foam. A cough brought one to care; abnormal blood tests redirected the other’s workup.",
+    "tags": [
+      "Environmental exposures",
+      "Silica",
+      "Occupational history"
+    ],
+    "sections": [
+      {
+        "heading": "The work each person remembered",
+        "paragraphs": [
+          {
+            "text": "Chris Cermak spent about 10 to 12 years remodeling homes. He remembered demolition dust, including what he identified as silica, and said he stopped doing that work around 2013 or 2014. Neither the concentration in the air nor the composition of the dust was measured in his account.",
+            "links": [
+              {
+                "label": "Chris Cermak · episode 150, 44:08",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=2648"
+              }
+            ]
+          },
+          {
+            "text": "Dan Frank described aircraft-carrier exhaust, loose particles from the flight-deck coating and firefighting foam used during training and a deck fire. He specified that the ship had no burn pits. The tasks offer several plausible exposure histories, and the interview cannot isolate any one substance.",
+            "links": [
+              {
+                "label": "Carrier environment · episode 162, 24:38",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=1f7e060f16&t=1478"
+              },
+              {
+                "label": "Training and flight-deck work · episode 162, 25:40",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=1f7e060f16&t=1540"
+              },
+              {
+                "label": "Burn-pit distinction · episode 162, 27:03",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=1f7e060f16&t=1623"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What brought each person to care",
+        "paragraphs": [
+          {
+            "text": "Frank recalled a cough beginning about two years after he left active duty. A specialist later reviewed his chest images and confirmed sarcoidosis, and Frank reported granulomas on a liver biopsy. He also said his arrhythmia was judged unrelated. Cermak took a different route. Restless legs and disrupted sleep brought him to a clinician, high calcium and impaired kidney function prompted further investigation, and enlarged chest lymph nodes helped point his pulmonologist toward sarcoidosis. The interviews connect work histories to clinical timelines. Neither identifies which exposure, if any, explains the illness or its organ pattern.",
+            "links": [
+              {
+                "label": "When the cough began · episode 162 at 19:17",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=1f7e060f16&t=1157"
+              },
+              {
+                "label": "Chest findings, liver biopsy and heart evaluation · episode 162 at 28:38",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=1f7e060f16&t=1718"
+              },
+              {
+                "label": "Symptoms and kidney evaluation · episode 150 at 19:40",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=1180"
+              },
+              {
+                "label": "The chest scan · episode 150 at 28:28",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=1708"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What studies of exposed workers could measure",
+        "paragraphs": [
+          {
+            "text": "Among nearly 298,000 male Swedish construction workers, estimated medium-to-high silica exposure was associated with a higher risk of a hospital diagnosis of sarcoidosis than no estimated exposure (relative risk 1.83, 95% confidence interval 1.14–2.95). Pooling all exposure levels gave a smaller, inconclusive estimate of 1.15 (0.89–1.50). Researchers assigned exposure using job titles. The estimates cannot identify an individual worker’s dose or the cause of either guest’s illness.",
+            "links": [
+              {
+                "label": "Jonsson and colleagues · Swedish construction cohort",
+                "url": "https://academic.oup.com/occmed/article/69/7/482/5554863"
+              }
+            ]
+          },
+          {
+            "text": "A New York firefighter study addressed a different question about organ involvement over time after a documented shared exposure. Researchers followed 59 firefighters diagnosed with sarcoidosis after working at the World Trade Center. They identified more joint and heart involvement at follow-up, on average eight years after diagnosis. That pattern is specific to people who developed sarcoidosis and received follow-up testing. A finding first detected later may have been present earlier.",
+            "links": [
+              {
+                "label": "Mark Mallozzi on the Ground Zero dust mixture · episode 155 at 34:53",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=7b9d2ad7a9&t=2093"
+              },
+              {
+                "label": "Hena and colleagues · follow-up of World Trade Center firefighters",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29066387/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A way to test the link",
+        "paragraphs": [
+          {
+            "text": "Would a task-by-task history improve on job titles alone? A study could compare people doing demolition with coworkers doing lower-dust tasks in the same trade, recording years, ventilation and available industrial hygiene measurements. Service histories would need their own categories for deck coatings, exhaust and fire-response tasks. Tracking newly diagnosed disease and how often each group was examined would help distinguish greater exposure from greater opportunity for detection.",
+            "links": []
+          }
+        ]
+      }
+    ],
+    "section": "Exposure histories"
+  },
+  {
+    "slug": "farm-exposures-need-specifics",
+    "title": "Two farm histories point to different research questions",
+    "dek": "One patient described farm chemicals. Another remembered years around hay dust. The label “farm exposure” conceals what each actually encountered.",
+    "tags": [
+      "Environmental exposures",
+      "Agriculture",
+      "Study design"
+    ],
+    "sections": [
+      {
+        "heading": "What the speakers personally recalled",
+        "paragraphs": [
+          {
+            "text": "Sarah Bishop said she encountered herbicides and pesticides on a farm. She also recalled other exposures and expressed uncertainty about what, if anything, triggered her illness. In a different interview, host John Carlin recalled growing up around horses and spending time in hay dust while baling the family’s hay. These are two independent patient histories, including the host’s own. Neither supplies a dose or establishes a cause.",
+            "links": [
+              {
+                "label": "Sarah Bishop · episode 136, 55:58",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=7bf7fbffa0&t=3358"
+              },
+              {
+                "label": "John Carlin during Matthew Campbell’s interview · episode 90, 23:18",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=fba5db2041&t=1398"
+              }
+            ]
+          },
+          {
+            "text": "The two also described different organ findings. Bishop said chest lymph-node tissue supported the diagnosis during her heart evaluation. Carlin recounted a biopsy of a spinal cord lesion leading to his diagnosis. Their stories illustrate why an exposure survey should preserve the particular farm task and the clinical evidence for each organ. They give no basis for linking a pesticide specifically to the heart or hay dust to the spinal cord.",
+            "links": [
+              {
+                "label": "Bishop on what could be biopsied · episode 136 at 50:17",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=7bf7fbffa0&t=3017"
+              },
+              {
+                "label": "Carlin on the spinal cord lesion · episode 1 at 10:38",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=c187405859&t=638"
+              },
+              {
+                "label": "Carlin on the pathology finding · episode 1 at 12:30",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=c187405859&t=750"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What a comparison group added",
+        "paragraphs": [
+          {
+            "text": "The US ACCESS study enrolled 706 newly diagnosed patients and 706 controls matched on age, race and sex. Agricultural employment was more common among cases (odds ratio 1.46, 95% confidence interval 1.13–1.89). In a multivariable analysis, reported workplace insecticide exposure had an odds ratio of 1.61 (1.13–2.28). Sarah did not specify which pesticides she encountered. John described a childhood task. Neither interview identifies the particular exposure measured by the insecticide result.",
+            "links": [
+              {
+                "label": "Newman and colleagues · ACCESS case-control study",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/15347561/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Separate the tasks before comparing risk",
+        "paragraphs": [
+          {
+            "text": "A study could ask about chemical application, hay handling and other farm work before asking whether patients suspect an environmental cause. Comparing each task with the same histories from people without sarcoidosis would help separate correlated exposures. Product or work records could reduce reliance on recall. The podcast supplies examples of what to ask about, while a comparison population supplies the missing denominator.",
+            "links": []
+          }
+        ]
+      }
+    ],
+    "section": "Exposure histories"
+  },
+  {
+    "slug": "tattoo-swelling-skin-lungs-eyes",
+    "title": "What a raised tattoo can reveal about symptoms elsewhere",
+    "dek": "On Sarc Fighter, a rheumatologist described finding a biopsy site in tattooed skin after patients came in with lung symptoms. An eye clinic found a related clue among people with uveitis.",
+    "tags": [
+      "Exposure",
+      "Tattoo ink",
+      "Skin",
+      "Eye",
+      "Lung",
+      "Uveitis",
+      "Biopsy"
+    ],
+    "sections": [
+      {
+        "heading": "A lung complaint and a skin finding",
+        "paragraphs": [
+          {
+            "text": "Rheumatologist Arthur Yee recalled several patients whose breathing symptoms raised suspicion for pulmonary sarcoidosis. Examining their skin revealed lumps in tattooed areas. Sampling a lump gave his team tissue to examine for granulomas, clusters of inflammatory cells. The first symptom, the visible clue and the biopsy site tell different parts of the story. Yee described patients from his practice; the interview does not give individual timelines or a case count.",
+            "links": [
+              {
+                "label": "Arthur Yee on examining tattoos · episode 132 at 49:17",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=82ea8c0a75&t=2957"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What two clinics counted",
+        "paragraphs": [
+          {
+            "text": "A Copenhagen tattoo clinic examined 92 raised or nodular tattoo reactions. The investigators classified 27 reactions in 19 people as cutaneous or systemic sarcoidosis using tissue findings and clinical assessment. The other 65 reactions had other explanations or lacked evidence of sarcoidosis. Several reactions could belong to one person. The study began with people who already had a tattoo complication.",
+            "links": [
+              {
+                "label": "Sepehri and colleagues · study of 92 tattoo reactions",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/28166524/"
+              }
+            ]
+          },
+          {
+            "text": "An ophthalmology team asked a different question. Among people seen at a referral center for noninfectious uveitis (inflammation inside the eye), 43 reported intermittent tattoo swelling. Of those 43, 15 met the study’s criteria for ocular sarcoidosis. Ten were classified as definite, one as presumed and four as probable. Other patients with the same pair of signs had different diagnoses. The percentage in this selected clinic cannot give the risk to someone getting a tattoo.",
+            "links": [
+              {
+                "label": "Dimitroff and colleagues · uveitis with tattoo swelling",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/41666350/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What came first remains open",
+        "paragraphs": [
+          {
+            "text": "The studies give a reason to take the skin finding seriously. They leave open whether pigment triggered systemic disease, or whether existing inflammation became visible around pigment. A study following newly swollen tattoos could record when the ink was placed, when swelling began and when eye or lung findings appeared, including people whose evaluation ultimately identified another cause.",
+            "links": [
+              {
+                "label": "Yee discusses the question of cause · episode 132 at 50:04",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=82ea8c0a75&t=3004"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "section": "Exposure histories"
+  },
+  {
+    "slug": "ankle-swelling-skin-lesions-and-chest-findings",
+    "title": "What swollen ankles and a ring-finger lump had in common",
+    "dek": "Four guests described early changes in their limbs or skin. A chest X-ray and tissue sampling later helped explain what they had noticed.",
+    "tags": [
+      "Skin",
+      "Joints",
+      "Lung",
+      "Diagnosis"
+    ],
+    "sections": [
+      {
+        "heading": "Two routes from a limb to a chest biopsy",
+        "paragraphs": [
+          {
+            "text": "Garrie Farrow could no longer fit her feet into her shoes. Swelling in her feet and ankles persisted even after she lost weight. She recalls that she could exercise and had no shortness of breath. A chest X-ray showed visible lymph nodes and suspicious lung findings. She says sampling a lymph node in her chest confirmed sarcoidosis.",
+            "links": [
+              {
+                "label": "Episode 62 · 15:54",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=954"
+              },
+              {
+                "label": "Episode 62 · 16:51",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=40b1519679&t=1011"
+              }
+            ]
+          },
+          {
+            "text": "Kevin McDevitt noticed a lump that kept him from closing his ring finger around a golf club. A surgeon sampled the tissue around the tendon. The lab suggested sarcoidosis, and gave the same answer when the surgeon asked it to look again. A chest X-ray led to bronchoscopy, and Kevin says the tissue sampled there confirmed the diagnosis.",
+            "links": [
+              {
+                "label": "Episode 30 · 20:48",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=3eaed9c582&t=1248"
+              },
+              {
+                "label": "Episode 30 · 21:31",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=3eaed9c582&t=1291"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Two visible changes with different timelines",
+        "paragraphs": [
+          {
+            "text": "Kristi Hedge describes a neck lesion that predated her diagnosis by about two years. Only later, after she developed cough and a persistently sore, swollen lymph node, did a chest X-ray show numerous lung nodules. She says her lung biopsy showed a noncaseating granuloma. When her pulmonologist saw her neck, he recognized the earlier lesion as another clue.",
+            "links": [
+              {
+                "label": "Episode 67 · 12:20",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=85caf74afa&t=740"
+              },
+              {
+                "label": "Episode 67 · 12:56",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=85caf74afa&t=776"
+              }
+            ]
+          },
+          {
+            "text": "Scarlette Washlock recalls fevers and exhaustion followed by raised welts on her shins at age 12. Chest imaging then showed lung lesions and enlarged nodes. Her mother recalls the doctor describing granulomas in the airways after the lung biopsy. The child and parent describe one course of illness.",
+            "links": [
+              {
+                "label": "Episode 145 · 13:41",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=b2512485e5&t=821"
+              },
+              {
+                "label": "Episode 145 · 15:55",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=b2512485e5&t=955"
+              },
+              {
+                "label": "Episode 145 · 27:55",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=b2512485e5&t=1675"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which connection has been measured?",
+        "paragraphs": [
+          {
+            "text": "In a prospective series of 186 people with Löfgren syndrome, researchers specifically studied the combination of inflamed tissue around the ankles or tender skin nodules called erythema nodosum with enlarged nodes in the chest. At diagnosis, 161 of the 186 had no respiratory symptoms. The cohort selected people who already had this clinical pattern. Its results cannot assign this syndrome to the podcast guests or estimate the chance of sarcoidosis in someone with swollen ankles.",
+            "links": [
+              {
+                "label": "Löfgren syndrome cohort",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/10492317/"
+              }
+            ]
+          },
+          {
+            "text": "The order in which skin and internal disease are recognized also varies. In a separate dermatology cohort of 37 people with cutaneous sarcoidosis, skin findings preceded recognition of systemic disease in nine, coincided in 12 and followed it in two. A study of the diagnostic pathway could record when each sign first appeared, when it was recognized and which finding prompted tissue sampling. Those dates could distinguish an overlooked clue from an organ problem that emerged later.",
+            "links": [
+              {
+                "label": "Cutaneous sarcoidosis cohort",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589039/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "section": "Early clues outside the chest"
+  },
+  {
+    "slug": "eye-symptoms-and-lung-findings",
+    "title": "When a change in vision led to a finding in the chest",
+    "dek": "Two guests describe eye examinations that prompted chest imaging. A third had a similar sequence of symptoms, but her chest findings came to light by chance.",
+    "tags": [
+      "Eye",
+      "Lung",
+      "Diagnosis"
+    ],
+    "sections": [
+      {
+        "heading": "Two eye examinations opened the question",
+        "paragraphs": [
+          {
+            "text": "Nadia Silvera recalls severe light-sensitive pain that shifted from one eye to the other. Her eye doctor ordered a CT and referred her to a pulmonologist. She recalls being told that the scan showed disease in her chest, even though the pain had brought her to an eye appointment. A later biopsy attempt produced too little tissue for confirmation.",
+            "links": [
+              {
+                "label": "Episode 35 · 17:33",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=1053"
+              },
+              {
+                "label": "Episode 35 · 21:59",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=1319"
+              },
+              {
+                "label": "Episode 35 · 23:23",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=d6077ad974&t=1403"
+              }
+            ]
+          },
+          {
+            "text": "John Martin noticed worsening vision, floaters and bright spots while waiting to have cataracts evaluated. A retinal specialist found a lesion near the optic nerve and considered cancer and sarcoidosis. Further CT imaging showed lung abnormalities. His pulmonary team thought they were consistent with sarcoidosis, and he reports that a biopsy attempt was unsuccessful. His account describes a clinical diagnosis supported by imaging.",
+            "links": [
+              {
+                "label": "Episode 104 · 16:08",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=27f71189aa&t=968"
+              },
+              {
+                "label": "Episode 104 · 18:42",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=27f71189aa&t=1122"
+              },
+              {
+                "label": "Episode 104 · 20:31",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=27f71189aa&t=1231"
+              },
+              {
+                "label": "Episode 104 · 45:56",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=27f71189aa&t=2756"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A similar timeline can conceal a different route",
+        "paragraphs": [
+          {
+            "text": "Katie Pantea also experienced blurry vision before pulmonary sarcoidosis was recognized. In her account, a head-and-neck CT ordered during a neurological evaluation happened to include the tops of her lungs. Nodules on that scan prompted a chest CT, and a lymph-node biopsy showed granulomas. Coding only the order of “vision change” and “lung findings” would miss what actually triggered that investigation.",
+            "links": [
+              {
+                "label": "Episode 138 · 30:02",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=39532acd4a&t=1802"
+              },
+              {
+                "label": "Episode 138 · 34:52",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=39532acd4a&t=2092"
+              },
+              {
+                "label": "Episode 138 · 38:27",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=39532acd4a&t=2307"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Who was already being investigated?",
+        "paragraphs": [
+          {
+            "text": "A prospective Japanese study evaluated 42 people with uveitis whose physicians already suspected ocular sarcoidosis and who completed the study examinations. None reported respiratory symptoms. Transbronchial lung biopsy supported a sarcoidosis diagnosis in 27. This was a highly selected group. A proportion calculated from it cannot estimate risk for people with ordinary floaters, eye pain or blurred vision.",
+            "links": [
+              {
+                "label": "Prospective study of suspected ocular sarcoidosis",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3621943/"
+              }
+            ]
+          },
+          {
+            "text": "One research question is whether recording the reason for each referral improves estimates of how often an eye examination leads to recognition of previously unsuspected chest involvement. A study could enroll consecutive patients with newly diagnosed eye inflammation, document who already had respiratory symptoms, and distinguish planned chest investigations from incidental discoveries.",
+            "links": []
+          }
+        ]
+      }
+    ],
+    "section": "Early clues outside the chest"
+  },
+  {
+    "slug": "calcium-kidneys-and-the-order-of-symptoms",
+    "title": "When calcium and kidney problems enter the sarcoidosis story",
+    "dek": "For one guest, abnormal blood tests led to a chest biopsy. For another, high calcium and kidney stones appeared years after a chest X-ray had already led to a diagnosis.",
+    "tags": [
+      "Calcium",
+      "Kidney",
+      "Kidney stones",
+      "Lung",
+      "Chest lymph nodes",
+      "Initial symptoms",
+      "Hypercalcemia"
+    ],
+    "sections": [
+      {
+        "heading": "The same two findings appeared in a different order",
+        "paragraphs": [
+          {
+            "text": "Chris Cermak recalled restless legs and severe sleep disruption before blood work took his evaluation in an unexpected direction. His nephrologist told him his blood calcium was high and his kidney function was reduced. A pulmonologist then noticed enlarged lymph nodes in his chest. Cermak said a biopsy confirmed sarcoidosis. His account documents how the diagnosis came about; the restless legs alone could have had several explanations.",
+            "links": [
+              {
+                "label": "Symptoms and blood tests · episode 150 at 19:40",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=1180"
+              },
+              {
+                "label": "What the nephrologist found · episode 150 at 20:25",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=1225"
+              },
+              {
+                "label": "Chest lymph nodes · episode 150 at 28:28",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=1708"
+              },
+              {
+                "label": "Biopsy result · episode 150 at 31:42",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=8cb51cf85a&t=1902"
+              }
+            ]
+          },
+          {
+            "text": "MaryKay Reidenbach told the sequence in reverse. A surveillance chest X-ray after melanoma showed an abnormality in 1996. She said a biopsy showed sarcoidosis while she still felt well. In 2009, after a period of lung symptoms and treatment, blood work showed high calcium and she began developing kidney stones. She also recalled a decline in kidney function. The stones were a later complication in her story.",
+            "links": [
+              {
+                "label": "Surveillance X-ray and biopsy · episode 88 at 11:04",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=624fb5f822&t=664"
+              },
+              {
+                "label": "No symptoms at diagnosis · episode 88 at 12:21",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=624fb5f822&t=741"
+              },
+              {
+                "label": "Calcium, stones and kidney function · episode 88 at 14:38",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=624fb5f822&t=878"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How often did a stone lead to diagnosis?",
+        "paragraphs": [
+          {
+            "text": "In a chart review of 618 people with biopsy-proven sarcoidosis, Rizzato and colleagues found six whose stones brought them to diagnosis. Eight others had earlier episodes of stones, making 14 in whom the researchers identified stones as a first manifestation. Counting the first event a person remembers answers a different question from counting the event that prompted a diagnosis.",
+            "links": [
+              {
+                "label": "Rizzato and colleagues · presenting kidney stones",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/7597671/"
+              }
+            ]
+          },
+          {
+            "text": "In a separate clinic cohort, Baughman and colleagues identified sarcoidosis-associated high blood calcium in 97 of 1,606 patients. Of those 97, 41 met the study’s definition of impaired kidney function. Sarcoidosis can disrupt calcium metabolism and thereby affect the kidneys. A high calcium result or a stone does not itself establish granulomas in kidney tissue.",
+            "links": [
+              {
+                "label": "Baughman and colleagues · calcium and kidney function",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24071882/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "An earlier event can stay uncertain",
+        "paragraphs": [
+          {
+            "text": "Kamal Bharucha recalled muscle pain and a kidney stone before his cardiac diagnosis. Looking back, he wondered whether they were connected, but said they had been nonspecific. His stone belongs in the history as a possible clue. Counting it as proven early kidney sarcoidosis would turn his uncertainty into a diagnosis he did not report.",
+            "links": [
+              {
+                "label": "Bharucha reflects on earlier symptoms · episode 120 at 51:16",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=61786cc229&t=3076"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "section": "Early clues outside the chest"
+  },
+  {
+    "slug": "heart-block-three-presentations",
+    "title": "A routine checkup, a harder bike ride and a collapse",
+    "dek": "Three guests later diagnosed with cardiac sarcoidosis described heart block. What they felt before clinicians found it ranged from very little to a sudden loss of consciousness.",
+    "tags": [
+      "Heart",
+      "Early symptoms",
+      "Heart block"
+    ],
+    "sections": [
+      {
+        "heading": "The same electrical problem could feel very different",
+        "paragraphs": [
+          {
+            "text": "Kamal Bharucha was working and active. At a routine visit, his doctor had trouble detecting his heartbeat. His pulse was in the 30s, yet he recalled feeling well even while an emergency ECG showed complete heart block. He said his team diagnosed cardiac sarcoidosis from his history and cardiac MRI.",
+            "links": [
+              {
+                "label": "Episode 120 at 19:43",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=61786cc229&t=1183"
+              },
+              {
+                "label": "Episode 120 at 21:30",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=61786cc229&t=1290"
+              },
+              {
+                "label": "Episode 120 at 24:47",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=61786cc229&t=1487"
+              }
+            ]
+          },
+          {
+            "text": "Tony Haskel had a cycling baseline to compare against. Familiar rides became harder, his watch repeatedly recorded a low pulse, and dizziness and fatigue forced him to stop every few minutes. He later described a stress test identifying heart block and an MRI that led his team to diagnose sarcoidosis. The watch had recorded a change in rate. It took clinical testing to identify the rhythm and its cause.",
+            "links": [
+              {
+                "label": "Episode 83 at 17:30",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=a116549ddc&t=1050"
+              },
+              {
+                "label": "Episode 83 at 19:01",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=a116549ddc&t=1141"
+              },
+              {
+                "label": "Episode 167 at 16:38",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=c1c4c699fb&t=998"
+              },
+              {
+                "label": "Episode 167 at 17:19",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=c1c4c699fb&t=1039"
+              }
+            ]
+          },
+          {
+            "text": "Mary Morlino had been active with her family the day she collapsed. A fitness instructor accustomed to long treadmill sessions, she recalled nearly collapsing within the first minute of a hospital stress test. She was told she had complete heart block. It took further evaluation and a lung biopsy to connect her illness to sarcoidosis.",
+            "links": [
+              {
+                "label": "Episode 16 at 15:47",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=9a131f631b&t=947"
+              },
+              {
+                "label": "Episode 16 at 16:43",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=9a131f631b&t=1003"
+              },
+              {
+                "label": "Episode 16 at 25:49",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=9a131f631b&t=1549"
+              },
+              {
+                "label": "Episode 16 at 26:57",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=9a131f631b&t=1617"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Two studies start from opposite ends of the question",
+        "paragraphs": [
+          {
+            "text": "Heart block means that electrical signals from the upper chambers fail to reach the lower chambers normally. A Finnish registry started with 351 people who had cardiac sarcoidosis, including cases found at autopsy. High-grade heart block was the first sign in 147 (42%). A prospective Ottawa study instead started with 32 adults aged 18–60 who already had unexplained second- or third-degree heart block and no previous sarcoidosis diagnosis. Eleven were diagnosed with cardiac sarcoidosis. Neither population estimates risk for people with fatigue, dizziness or a low watch reading alone.",
+            "links": [
+              {
+                "label": "Finnish nationwide cardiac sarcoidosis registry",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31230070/"
+              },
+              {
+                "label": "Ottawa prospective study of unexplained heart block",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24602015/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A research question about recognition",
+        "paragraphs": [
+          {
+            "text": "Among people with newly documented high-grade heart block, does the route to discovery predict how long it takes clinicians to identify the cause? A prospective study could record whether the first clue was an incidental exam finding, a change from usual activity or a collapse, then compare time from the first abnormal ECG to diagnosis. People without cardiac sarcoidosis belong in that comparison. These three interviews identify possible routes to recognition, without establishing their frequency.",
+            "links": [
+              {
+                "label": "Episode 120 at 19:43",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=61786cc229&t=1183"
+              },
+              {
+                "label": "Episode 83 at 19:01",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=a116549ddc&t=1141"
+              },
+              {
+                "label": "Episode 16 at 15:47",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=9a131f631b&t=947"
+              },
+              {
+                "label": "Ottawa prospective study of unexplained heart block",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24602015/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "section": "Recognizing heart involvement"
+  },
+  {
+    "slug": "heart-symptoms-biopsy-elsewhere",
+    "title": "When the heart raised the question and another organ supplied the tissue",
+    "dek": "A racing heartbeat prompted evaluation in two interviews, but the tissue evidence came from skin or lung. Other guests already had biopsy-supported sarcoidosis years before their heart diagnosis.",
+    "tags": [
+      "Heart",
+      "Skin",
+      "Lung",
+      "Diagnosis"
+    ],
+    "sections": [
+      {
+        "heading": "When heart symptoms came first",
+        "paragraphs": [
+          {
+            "text": "Mark Simbrowsky recalled recurrent racing-heart episodes, including one at dinner. Bumps on his back provided an unexpected lead. He said a dermatologist sampled them and reported sarcoidosis. Subsequent evaluation found involvement that he described as predominantly cardiac, with changes in his lungs and spleen. The skin biopsy established disease in the skin. The later evaluation connected it to his heart.",
+            "links": [
+              {
+                "label": "Episode 107 at 21:47",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=1e13973d81&t=1307"
+              },
+              {
+                "label": "Episode 107 at 24:23",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=1e13973d81&t=1463"
+              },
+              {
+                "label": "Episode 107 at 24:57",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=1e13973d81&t=1497"
+              }
+            ]
+          },
+          {
+            "text": "Andy Lacher was found to have atrial flutter after an unusually high heart rate on a bike ride. Later tests for persistent chest tightness revealed lung lesions, and a bronchoscopic biopsy established pulmonary sarcoidosis. Andy explicitly called his cardiac diagnosis probable. Even with tissue confirmation in the lung, the level of certainty about his heart remained different.",
+            "links": [
+              {
+                "label": "Episode 101 at 12:34",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=f1a01d1799&t=754"
+              },
+              {
+                "label": "Episode 101 at 13:33",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=f1a01d1799&t=813"
+              },
+              {
+                "label": "Episode 101 at 22:19",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=f1a01d1799&t=1339"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "When the tissue diagnosis came first",
+        "paragraphs": [
+          {
+            "text": "Kevin McDevitt had a lump removed from a finger in 2010. Pathology raised the possibility of sarcoidosis, and lung sampling subsequently confirmed it. Years later he reported receiving a cardiac sarcoidosis diagnosis within two months of presenting with atrial fibrillation. Matthew Campbell also had biopsy-confirmed pulmonary disease before an irregular heartbeat was identified during a visit for recurrent pneumonia. He said cardiac imaging later led his clinicians to diagnose heart involvement. These timelines give the order of recognition. They cannot date when heart inflammation began.",
+            "links": [
+              {
+                "label": "Episode 30 at 20:48",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=3eaed9c582&t=1248"
+              },
+              {
+                "label": "Episode 30 at 21:31",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=3eaed9c582&t=1291"
+              },
+              {
+                "label": "Episode 30 at 40:52",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=3eaed9c582&t=2452"
+              },
+              {
+                "label": "Episode 90 at 21:15",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=fba5db2041&t=1275"
+              },
+              {
+                "label": "Episode 90 at 33:32",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=fba5db2041&t=2012"
+              },
+              {
+                "label": "Episode 90 at 34:32",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=fba5db2041&t=2072"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What testing outside the heart can establish",
+        "paragraphs": [
+          {
+            "text": "One study selected 36 patients with suggestive clinical findings and abnormal cardiac uptake on PET. Fourteen had lesions outside the heart, and biopsies established sarcoidosis in six of the eight patients who underwent sampling at those sites. A different study reviewed 88 people undergoing PET for suspected cardiac sarcoidosis. Only one obtained a diagnosis through biopsy of a finding outside the chest discovered by whole-body imaging. These studies counted different sites and started with different patients. A lung or chest lymph-node biopsy is outside the heart but still inside the chest.",
+            "links": [
+              {
+                "label": "PET-guided biopsy study",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/32743044/"
+              },
+              {
+                "label": "Whole-body PET diagnostic-yield study",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36829085/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A question for a diagnostic registry",
+        "paragraphs": [
+          {
+            "text": "Does recording the site and date of an existing tissue diagnosis shorten the interval from a new rhythm abnormality to evaluation for cardiac involvement? A registry could compare patients with prior tissue evidence, those with a biopsy during the cardiac workup, and those without tissue confirmation. Reporting the rhythm diagnosis and the certainty of cardiac involvement separately would preserve the distinction Andy made.",
+            "links": [
+              {
+                "label": "Episode 101 at 22:19",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=f1a01d1799&t=1339"
+              },
+              {
+                "label": "Episode 30 at 40:52",
+                "url": "https://stevemurr.github.io/sarc-fighter/#ep=3eaed9c582&t=2452"
+              },
+              {
+                "label": "Ottawa prospective study of unexplained heart block",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24602015/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "section": "Recognizing heart involvement"
+  }
+]
