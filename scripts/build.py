@@ -52,7 +52,7 @@ def layout(path, title, desc, body, script=False):
     url = BASE + (path + "/" if path else "")
     nav = (link(back + "?view=treatments#findings", "Treatments") + link(back + "?view=connections#findings", "Connections") +
            link(back + "?view=hypotheses#findings", "Hypotheses") + link(back + patient_stories.PATH + "/", "Patient stories") + link(back + "charts/", "Charts"))
-    graph_css = f'<link rel="stylesheet" href="{back}assets/patient-stories.css?v=2">' if path == patient_stories.PATH else ""
+    graph_css = f'<link rel="stylesheet" href="{back}assets/patient-stories.css?v=3">' if path == patient_stories.PATH else ""
     title = title + " | Sarcoidosis Fieldnotes" if path else "Sarcoidosis Fieldnotes"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -199,7 +199,7 @@ assert len({p["slug"] for p in posts}) == len(posts)
 accounts=load("patient-accounts")
 story_data = load("patient-stories")
 story_by_name = {s["name"]: s for s in story_data["stories"]}
-graph = patient_stories.render(story_data)
+graph = patient_stories.render(story_data, load("patient-connections"), {p["slug"]: p["title"] for p in posts})
 write(patient_stories.PATH, layout(patient_stories.PATH, patient_stories.TITLE, patient_stories.DESCRIPTION, graph))
 for post in posts:
     article(post)

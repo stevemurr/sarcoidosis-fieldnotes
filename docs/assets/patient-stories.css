@@ -109,3 +109,26 @@
 }
 .course-person { margin:0 0 .35rem; font-size:.9rem; color:var(--muted) }
 .course[data-stop="paused-side-effect"] .course-status { color:#813749; font-weight:600 }
+.story-checks { display:flex; flex-wrap:wrap; gap:.2rem 1.4rem; flex-basis:100% }
+.story-checks .context-only { padding:0; flex-basis:auto }
+.story-sharing .connection-jump { color:var(--berry); font-size:.9rem; margin-right:.4rem }
+.finding-connections { margin:.8rem 0; display:grid; gap:.45rem; color:#315551; font-size:.91rem }
+.story-connections { border-top:1px solid #b8c6b9; padding:1.3rem 0; scroll-margin-top:1.2rem }
+.story-connections h3 { margin:0 0 1rem; font:400 clamp(1.8rem,2.6vw,2.4rem)/1.15 var(--serif) }
+.connection-card { padding:clamp(.9rem,2vw,1.5rem); background:#fcfcf6; border:1px solid #bdc9bf; border-left:4px solid #617c69; border-radius:3px; scroll-margin-top:1.1rem }
+.connection-card + .connection-card { margin-top:.9rem }
+.connection-card h4 { font:400 clamp(1.45rem,2.1vw,1.9rem)/1.2 var(--serif); margin:0 0 1rem; max-width:54ch }
+.connection-sides { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.3rem }
+.connection-side + .connection-side { border-left:1px solid var(--rule); padding-left:1.3rem }
+.connection-side h5 { margin:0 0 .4rem; color:#355246; font:600 1rem/1.35 var(--sans) }
+.connection-side p { font-size:1rem; line-height:1.5; max-width:58ch }
+.connection-side .recordings { margin:.45rem 0 .55rem }
+.connection-finding, .connection-reading, .comparison-return { font-size:.9rem }
+.connection-finding { color:#315551 }
+.connection-reading { margin:.9rem 0 0; border-top:1px solid var(--rule); padding-top:.7rem; color:var(--muted) }
+.comparison-return { margin:.2rem .75rem .7rem; padding:.25rem 0; color:#315551; border:0; background:none; font-family:inherit; text-decoration:underline; cursor:pointer }
+@media(max-width:650px){
+  .connection-sides { grid-template-columns:1fr; gap:.8rem }
+  .connection-side + .connection-side { border-left:0; border-top:1px solid var(--rule); padding:.8rem 0 0 }
+  .story-checks { flex-direction:column; gap:.45rem }
+}

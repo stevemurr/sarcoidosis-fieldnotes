@@ -5,6 +5,7 @@
   const picker = document.querySelector('#story-picker');
   const search = document.querySelector('#story-search');
   const contextOnly = document.querySelector('#context-only');
+  const connectionsOnly = document.querySelector('#connections-only');
   const treatmentFilter = document.querySelector('#treatment-filter');
   const previous = document.querySelector('#story-prev');
   const next = document.querySelector('#story-next');
@@ -22,13 +23,13 @@
     restasis rinvoq rivaroxaban sacubitril sotalol symbicort tessalon tofacitinib upadacitinib
     valsartan venlafaxine ventolin wellbutrin xarelto xeljanz`));
   const index = new Map(cards.map(card => {
-    const passages = [...card.querySelectorAll('.pathway .event, .narrator')].map(item => item.textContent);
+    const passages = [...card.querySelectorAll('.pathway summary, .pathway .evidence > p, .pathway .recordings, .narrator')].map(item => item.textContent);
     const courses = [...card.querySelectorAll('.course')].map(node => {
       const evidence = [...node.querySelectorAll('summary, .course-claim')].map(item => item.textContent);
       const drugs = new Set(wordsIn(node.querySelector('.course-drug').textContent));
       return { step: node.dataset.step, stop: node.dataset.stop, drugs, text: normalize(evidence.join(' ')) };
     });
-    return [card, { story: normalize([card.dataset.name, ...passages].join(' ')), courses }];
+    return [card, { story: normalize([card.dataset.name, ...passages].join(' ')), courses, connected: !!card.querySelector('.story-connections') }];
   }));
   let matches = cards;
   let suggestedSteps = new Map();
@@ -39,6 +40,10 @@
   const copyStatus = document.createElement('span');
   copyStatus.setAttribute('role', 'status');
   copyStatus.className = 'copy-status';
+  const returnLink = document.createElement('button');
+  returnLink.className = 'comparison-return';
+  returnLink.type = 'button';
+  returnLink.addEventListener('click', () => history.back());
 
   function urlFor(card, step) {
     const url = new URL(location.href);
@@ -46,24 +51,29 @@
     url.hash = '';
     url.searchParams.set('patient', card.id);
     if (step) url.searchParams.set('step', step);
-    if (step?.startsWith('med-')) url.hash = card.id + '-' + step;
+    if (step && document.getElementById(card.id + '-' + step)) url.hash = card.id + '-' + step;
     return url;
   }
 
-  function shareLink(step) {
+  function shareLink(step, section) {
     const permalink = active.querySelector('.permalink');
-    permalink.href = urlFor(active, step);
-    permalink.textContent = step ? 'Link to this finding' : 'Link to this story';
+    const url = urlFor(active, step);
+    if (section) url.hash = section.id;
+    const plural = section?.classList.contains('story-connections');
+    const label = plural ? 'connections' : (section ? 'comparison' : (step ? 'finding' : 'story'));
+    permalink.href = url;
+    permalink.textContent = 'Link to ' + (plural ? 'these ' : 'this ') + label;
     permalink.hidden = false;
     if (navigator.clipboard?.writeText) {
       permalink.after(copy, copyStatus);
-      copy.textContent = step ? 'Copy finding link' : 'Copy story link';
+      copy.textContent = 'Copy ' + label + ' link';
       copyStatus.textContent = '';
       permalink.hidden = true;
     }
   }
 
   function showCard(card, step) {
+    returnLink.remove();
     for (const item of cards) {
       item.hidden = item !== card;
       item.open = item === card;
@@ -76,20 +86,30 @@
       for (const node of nodes) node.open = node === selected;
       shareLink(selected?.dataset.step);
     }
-    const index = matches.indexOf(card);
-    previous.disabled = index <= 0;
-    next.disabled = index < 0 || index >= matches.length - 1;
+    const position = matches.indexOf(card);
+    previous.disabled = position <= 0;
+    next.disabled = position < 0 || position >= matches.length - 1;
     document.querySelector('#no-stories').hidden = matches.length > 0;
     document.querySelector('#story-count').textContent =
-      matches.length ? 'Story ' + (index + 1) + ' of ' + matches.length : '0 stories';
+      matches.length ? 'Story ' + (position + 1) + ' of ' + matches.length : '0 stories';
+  }
+
+  function currentFilters() {
+    return { search: search.value, contextOnly: contextOnly.checked, treatment: treatmentFilter?.value || 'all', connected: connectionsOnly?.checked || false };
+  }
+
+  function restoreFilters(state) {
+    search.value = state?.search || '';
+    contextOnly.checked = state?.contextOnly === true;
+    if (connectionsOnly) connectionsOnly.checked = state?.connected === true;
+    if (treatmentFilter) treatmentFilter.value = state?.treatment || 'all';
   }
 
   function select(card, step, mode) {
     showCard(card, step);
     if (!mode) return;
     const url = card ? urlFor(card, step) : new URL(location.pathname, location.href);
-    const filters = { search: search.value, contextOnly: contextOnly.checked, treatment: treatmentFilter?.value || 'all' };
-    if (url.href !== location.href || mode === 'replace') history[mode + 'State'](filters, '', url);
+    if (url.href !== location.href || mode === 'replace') history[mode + 'State'](currentFilters(), '', url);
   }
 
   function filter(requested, step, mode) {
@@ -100,6 +120,7 @@
     matches = cards.filter(card => {
       if (contextOnly.checked && card.dataset.context !== 'true') return false;
       const data = index.get(card);
+      if (connectionsOnly?.checked && !data.connected) return false;
       const context = treatment === 'all' ? data.story : normalize(card.dataset.name);
       const remaining = words.filter(word => drugNames.has(word) || !context.includes(word));
       if (!remaining.length && treatment === 'all') return true;
@@ -120,10 +141,53 @@
     const url = new URL(location.href);
     const requested = byId.get(url.searchParams.get('patient')) || byId.get(url.hash.slice(1)) || byId.get('dan-frank');
     const step = url.searchParams.get('step');
-    search.value = history.state?.search || '';
-    contextOnly.checked = history.state?.contextOnly === true;
-    if (treatmentFilter) treatmentFilter.value = history.state?.treatment || 'all';
+    restoreFilters(history.state);
     filter(requested, step);
+    revealTarget(url);
+  }
+
+  function revealTarget(url) {
+    if (!active) return;
+    const event = active.querySelector('.event[open]');
+    const anchor = document.getElementById(url.hash.slice(1));
+    let target;
+    if (anchor && active.contains(anchor) && anchor.matches('.story-connections, .connection-card')) {
+      shareLink(event?.dataset.step, anchor);
+      target = anchor;
+    } else if (event && (url.searchParams.has('step') && (!url.hash || event.contains(anchor)))) {
+      target = event.querySelector('summary');
+      if (history.state?.returnFrom) {
+        returnLink.textContent = 'Return to ' + history.state.returnFrom + '’s comparison';
+        target.after(returnLink);
+      }
+    }
+    if (target) {
+      target.focus({preventScroll: true});
+      target.scrollIntoView({block: 'start', behavior: 'instant'});
+    }
+  }
+
+  function followConnection(link) {
+    const url = new URL(link.href);
+    const openStep = active.querySelector('.event[open]')?.dataset.step;
+    if (link.classList.contains('connection-jump')) {
+      if (openStep) url.searchParams.set('step', openStep);
+      if (url.href !== location.href) history.pushState(currentFilters(), '', url);
+      returnLink.remove();
+      revealTarget(url);
+      return;
+    }
+    const origin = urlFor(active, openStep);
+    origin.hash = link.closest('.connection-card').id;
+    const returnFrom = active.dataset.name;
+    // A comparison can also be reached by scrolling. Save that exact return point.
+    history.replaceState(currentFilters(), '', origin);
+    const peer = byId.get(url.searchParams.get('patient'));
+    const step = url.searchParams.get('step');
+    if (!matches.includes(peer)) restoreFilters(null);
+    filter(peer, step);
+    history.pushState({ ...currentFilters(), returnFrom }, '', url);
+    revealTarget(url);
   }
 
   function selectMatch(card) {
@@ -134,11 +198,10 @@
   next.addEventListener('click', () => selectMatch(matches[matches.indexOf(active) + 1]));
   search.addEventListener('input', () => filter(active, null, 'replace'));
   contextOnly.addEventListener('change', () => filter(active, null, 'replace'));
+  connectionsOnly?.addEventListener('change', () => filter(active, null, 'replace'));
   treatmentFilter?.addEventListener('change', () => filter(active, null, 'replace'));
   document.querySelector('#reset-stories').addEventListener('click', () => {
-    search.value = '';
-    contextOnly.checked = false;
-    if (treatmentFilter) treatmentFilter.value = 'all';
+    restoreFilters(null);
     filter(byId.get('dan-frank'), null, 'replace');
     search.focus();
   });
@@ -157,6 +220,13 @@
   });
 
   browser.addEventListener('click', event => {
+    const connection = event.target.closest('a.connection-jump, a.connection-finding');
+    if (connection && active && !event.defaultPrevented && event.button === 0 &&
+        !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+      event.preventDefault();
+      followConnection(connection);
+      return;
+    }
     const jump = event.target.closest('.treatment-jump');
     if (jump && active) {
       event.preventDefault();
@@ -175,11 +245,17 @@
     select(active, step, 'push');
   });
   window.addEventListener('popstate', fromLocation);
-  fromLocation();
   browser.classList.add('enhanced');
   document.querySelector('#story-controls').hidden = false;
   document.querySelector('#results-bar').hidden = false;
-  if (new URL(location.href).searchParams.get('step')?.startsWith('med-')) {
-    active?.querySelector('.course[open] > summary')?.scrollIntoView({block: 'start', behavior: 'instant'});
+  fromLocation();
+  // Font swaps can shift a deep-linked comparison below a long medication history.
+  const initialTarget = document.activeElement;
+  if (initialTarget?.matches('.connection-card, .story-connections') && document.fonts) {
+    document.fonts.ready.then(() => requestAnimationFrame(() => {
+      if (document.activeElement === initialTarget && initialTarget.getBoundingClientRect().top < 0) {
+        initialTarget.scrollIntoView({block: 'start', behavior: 'instant'});
+      }
+    }));
   }
 })();

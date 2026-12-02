@@ -1,0 +1,427 @@
+[
+  {
+    "id": "prednisone-mood-and-stopping",
+    "title": "How did mood changes affect the decision to stay on prednisone?",
+    "ends": [
+      {
+        "patient": "cathleen-terrano",
+        "step": "med-prednisone",
+        "text": "Cathleen felt energetic at first. After two or three days she became irritable enough that she said she had to stop taking prednisone.",
+        "refs": [
+          {
+            "id": "cc960affb8",
+            "t": 3184
+          },
+          {
+            "id": "cc960affb8",
+            "t": 3211
+          }
+        ]
+      },
+      {
+        "patient": "wade-tomlinson",
+        "step": "med-prednisone",
+        "text": "Wade said persistent anger strained his relationships. He stopped prednisone for about six months, then restarted after a flare left him struggling to climb the stairs.",
+        "refs": [
+          {
+            "id": "1b8f2681d9",
+            "t": 1879
+          },
+          {
+            "id": "1b8f2681d9",
+            "t": 1923
+          },
+          {
+            "id": "1b8f2681d9",
+            "t": 1945
+          },
+          {
+            "id": "1b8f2681d9",
+            "t": 1994
+          }
+        ]
+      }
+    ],
+    "reading": "prednisone"
+  },
+  {
+    "id": "methotrexate-liver-tests",
+    "title": "What changed when liver enzymes rose on methotrexate?",
+    "ends": [
+      {
+        "patient": "jeanne-parson",
+        "step": "med-methotrexate",
+        "text": "Jeanne credited methotrexate with improving her pulmonary sarcoidosis. About three months into treatment, her liver enzymes jumped and her care team told her to stop.",
+        "refs": [
+          {
+            "id": "fd021fce1b",
+            "t": 2092
+          },
+          {
+            "id": "fd021fce1b",
+            "t": 2105
+          },
+          {
+            "id": "fd021fce1b",
+            "t": 2856
+          }
+        ]
+      },
+      {
+        "patient": "kamal-bharucha",
+        "step": "med-methotrexate",
+        "text": "Kamal recalled elevated liver enzymes. He continued methotrexate on a revised dosing schedule and said the liver issue settled.",
+        "refs": [
+          {
+            "id": "61786cc229",
+            "t": 3547
+          },
+          {
+            "id": "61786cc229",
+            "t": 3707
+          }
+        ]
+      }
+    ],
+    "reading": "liver-tests-and-treatment-decisions"
+  },
+  {
+    "id": "after-lung-improvement",
+    "title": "What still needed attention after the lungs improved?",
+    "ends": [
+      {
+        "patient": "garrie-farrow",
+        "step": "med-methotrexate",
+        "text": "Garrie said methotrexate helped her lungs. When bone involvement emerged, her doctor tried adalimumab to address it.",
+        "refs": [
+          {
+            "id": "40b1519679",
+            "t": 1564
+          },
+          {
+            "id": "40b1519679",
+            "t": 2107
+          }
+        ]
+      },
+      {
+        "patient": "joel-rosen",
+        "step": "med-inhaled-corticosteroid-agent-unspecified",
+        "text": "Joel recalled better lung capacity on a steroid inhaler. Fatigue persisted. When he went to help someone pack for a move, he had to stop after about an hour.",
+        "refs": [
+          {
+            "id": "0cdadc5c0a",
+            "t": 1379
+          },
+          {
+            "id": "0cdadc5c0a",
+            "t": 1397
+          }
+        ]
+      }
+    ],
+    "reading": "when-one-organ-improves"
+  },
+  {
+    "id": "amiodarone-and-daily-life",
+    "title": "What led two people to change heart rhythm medication?",
+    "ends": [
+      {
+        "patient": "royce-robertson",
+        "step": "med-amiodarone",
+        "text": "Royce felt more confident in his heart rhythm on amiodarone. He said he had to stop after about two years because he developed an overactive thyroid.",
+        "refs": [
+          {
+            "id": "54465f551e",
+            "t": 2796
+          },
+          {
+            "id": "54465f551e",
+            "t": 2072
+          }
+        ]
+      },
+      {
+        "patient": "jack-boepple",
+        "step": "med-amiodarone",
+        "text": "Jack described turning bright red even on a short walk in the sun while taking amiodarone. He asked about coming off his heart medicines and later switched to sotalol.",
+        "refs": [
+          {
+            "id": "0cfc7fcf38",
+            "t": 1255
+          },
+          {
+            "id": "0cfc7fcf38",
+            "t": 1345
+          }
+        ]
+      }
+    ],
+    "reading": "amiodarone"
+  },
+  {
+    "id": "gabapentin-and-nerve-pain",
+    "title": "How did two people judge whether treatment for nerve pain was helping?",
+    "ends": [
+      {
+        "patient": "cathleen-terrano",
+        "step": "med-gabapentin",
+        "text": "Cathleen was still taking gabapentin. She was unsure how much it helped and wanted to speak with her clinician because she was in severe pain every day.",
+        "refs": [
+          {
+            "id": "cc960affb8",
+            "t": 3217
+          },
+          {
+            "id": "cc960affb8",
+            "t": 3233
+          }
+        ]
+      },
+      {
+        "patient": "jessica-soules",
+        "step": "med-gabapentin-and-duloxetine-cymbalta",
+        "text": "Jessica felt angry and tired after increasing gabapentin. After lowering it and increasing duloxetine, she said her foot pain eased enough that she could walk again.",
+        "refs": [
+          {
+            "id": "65f89b81e6",
+            "t": 1684
+          },
+          {
+            "id": "65f89b81e6",
+            "t": 1733
+          },
+          {
+            "id": "65f89b81e6",
+            "t": 1805
+          }
+        ]
+      }
+    ],
+    "reading": "gabapentin"
+  },
+  {
+    "id": "eye-symptoms-chest-findings",
+    "title": "How did eye symptoms lead to a finding in the chest?",
+    "ends": [
+      {
+        "patient": "nadia-silvera",
+        "step": "diagnosis-1",
+        "text": "Nadia’s eye pain shifted from one eye to the other. Her eye doctor ordered a CT scan and referred her to a lung specialist after seeing abnormalities in her chest.",
+        "refs": [
+          {
+            "id": "d6077ad974",
+            "t": 1053
+          },
+          {
+            "id": "d6077ad974",
+            "t": 1083
+          },
+          {
+            "id": "d6077ad974",
+            "t": 1325
+          }
+        ]
+      },
+      {
+        "patient": "katie-pantea",
+        "step": "diagnosis-1",
+        "text": "Katie described hazy vision during a neurological workup. A scan of her head and neck happened to catch nodules at the tops of her lungs. Chest imaging and a lymph-node biopsy followed.",
+        "refs": [
+          {
+            "id": "39532acd4a",
+            "t": 1802
+          },
+          {
+            "id": "39532acd4a",
+            "t": 2092
+          },
+          {
+            "id": "39532acd4a",
+            "t": 2307
+          }
+        ]
+      }
+    ],
+    "reading": "eye-symptoms-and-lung-findings"
+  },
+  {
+    "id": "skin-lesions-and-tissue-diagnosis",
+    "title": "When a spot on the skin was the first clue, where did the diagnosis come from?",
+    "ends": [
+      {
+        "patient": "cathleen-terrano",
+        "step": "diagnosis-1",
+        "text": "Cathleen noticed a red, scaly spot on her calf. After chest imaging and skin sampling, she underwent a surgical lung biopsy. She recalled the surgeon telling her family it was sarcoidosis.",
+        "refs": [
+          {
+            "id": "cc960affb8",
+            "t": 968
+          },
+          {
+            "id": "cc960affb8",
+            "t": 1003
+          },
+          {
+            "id": "cc960affb8",
+            "t": 1069
+          },
+          {
+            "id": "cc960affb8",
+            "t": 1355
+          }
+        ]
+      },
+      {
+        "patient": "calvin-harris",
+        "step": "diagnosis-1",
+        "text": "Calvin saw a dermatologist about a persistent bump on his nose. He confirmed that the skin biopsy showed granulomas. A chest X-ray then showed lung abnormalities, prompting a pulmonary referral.",
+        "refs": [
+          {
+            "id": "d2b93f7cba",
+            "t": 875
+          },
+          {
+            "id": "d2b93f7cba",
+            "t": 929
+          },
+          {
+            "id": "d2b93f7cba",
+            "t": 955
+          },
+          {
+            "id": "d2b93f7cba",
+            "t": 1014
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "different-first-signs-of-heart-block",
+    "title": "How was complete heart block first discovered?",
+    "ends": [
+      {
+        "patient": "kamal-bharucha",
+        "step": "symptoms-1",
+        "text": "Kamal went in for a routine checkup. His doctor had difficulty detecting his heartbeat. He recalled a heart rate in the 30s and an ECG showing complete heart block.",
+        "refs": [
+          {
+            "id": "61786cc229",
+            "t": 1183
+          },
+          {
+            "id": "61786cc229",
+            "t": 1290
+          },
+          {
+            "id": "61786cc229",
+            "t": 1312
+          }
+        ]
+      },
+      {
+        "patient": "mary-morlino",
+        "step": "symptoms-1",
+        "text": "Mary collapsed at her sister’s home. In the hospital she nearly collapsed again within a minute on the treadmill. She recalled learning she had complete heart block during the testing that followed.",
+        "refs": [
+          {
+            "id": "9a131f631b",
+            "t": 947
+          },
+          {
+            "id": "9a131f631b",
+            "t": 1003
+          },
+          {
+            "id": "9a131f631b",
+            "t": 1031
+          }
+        ]
+      }
+    ],
+    "reading": "heart-block-three-presentations"
+  },
+  {
+    "id": "timing-of-high-calcium",
+    "title": "Did high calcium show up before or after the sarcoidosis diagnosis?",
+    "ends": [
+      {
+        "patient": "chris-cermak",
+        "step": "organs-2",
+        "text": "During Chris’s search for a diagnosis, a kidney specialist told him his blood calcium was high and his kidney function had declined. Chris recalled feeling well despite those results.",
+        "refs": [
+          {
+            "id": "8cb51cf85a",
+            "t": 1231
+          },
+          {
+            "id": "8cb51cf85a",
+            "t": 1253
+          },
+          {
+            "id": "8cb51cf85a",
+            "t": 1902
+          }
+        ]
+      },
+      {
+        "patient": "marykay-reidenbach",
+        "step": "organs-2",
+        "text": "MaryKay’s sarcoidosis was diagnosed by biopsy after a surveillance chest X-ray in 1996. She dated her high blood calcium and the start of kidney stones to 2009.",
+        "refs": [
+          {
+            "id": "624fb5f822",
+            "t": 690
+          },
+          {
+            "id": "624fb5f822",
+            "t": 708
+          },
+          {
+            "id": "624fb5f822",
+            "t": 878
+          }
+        ]
+      }
+    ],
+    "reading": "calcium-kidneys-and-the-order-of-symptoms"
+  },
+  {
+    "id": "dust-and-first-symptoms",
+    "title": "What first brought two people who recalled working around dust to a doctor?",
+    "ends": [
+      {
+        "patient": "dan-frank",
+        "step": "exposure-1",
+        "text": "Dan recalled fumes and airborne particles on an aircraft carrier. About two years after leaving naval service, he developed a cough. When it persisted, he sought care.",
+        "refs": [
+          {
+            "id": "1f7e060f16",
+            "t": 1478
+          },
+          {
+            "id": "1f7e060f16",
+            "t": 1169
+          }
+        ]
+      },
+      {
+        "patient": "chris-cermak",
+        "step": "exposure-1",
+        "text": "Chris recalled demolition dust from years of remodeling homes. Restless legs were keeping him awake when he sought care. A blood test led to a kidney specialist.",
+        "refs": [
+          {
+            "id": "8cb51cf85a",
+            "t": 2648
+          },
+          {
+            "id": "8cb51cf85a",
+            "t": 1180
+          }
+        ]
+      }
+    ],
+    "reading": "dust-exposure-tasks-and-timing"
+  }
+]

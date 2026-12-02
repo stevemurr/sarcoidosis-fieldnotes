@@ -10,6 +10,8 @@ Edit the articles in `content/`. Keep each article's slug stable for readers who
 
 The interactive [patient story explorer](https://stevemurr.github.io/sarcoidosis-fieldnotes/charts/patient-stories/) is generated from `content/patient-stories.json`. Preserve patient slugs, medication IDs and the order of existing diagnostic findings so shared links still open the same passage. Medication entries record the trial, response, harms and decision separately. Each observation cites an archive episode ID and a time in seconds.
 
+Each record in `content/patient-connections.json` links two specific findings and cites the episode passages supporting the comparison. The builder checks the patient, finding, episode and related post, then adds the comparison to both charts. Keep comparison IDs stable for shared links.
+
 Build with Python 3 and no third-party dependencies.
 
 ```sh
