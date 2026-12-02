@@ -27,7 +27,8 @@
     if (index.has(card)) return index.get(card);
     const passages = [...card.querySelectorAll('.pathway summary, .pathway .evidence > p, .pathway .evidence > .recordings, .narrator')].map(item => item.textContent);
     const courses = [...card.querySelectorAll('.course')].map(node => {
-      const evidence = [...node.querySelectorAll('summary, .course-claim')].map(item => item.textContent);
+      const evidence = [...node.querySelectorAll('.course-drug, .course-response, .course-status, .course-claim')].map(item => item.textContent);
+      evidence.push(node.dataset.statusLabel || '');
       const drugs = new Set(wordsIn(node.querySelector('.course-drug').textContent));
       return { step: node.dataset.step, stop: node.dataset.stop, drugs, text: normalize(evidence.join(' ')) };
     });
@@ -39,6 +40,7 @@
   let suggestedSteps = new Map();
   let active = null;
   let activePattern = null;
+  const reading = new WeakMap();
   const patternPages = new Map();
   const copy = document.createElement('button');
   copy.type = 'button';
@@ -77,12 +79,19 @@
     return url;
   }
 
+  function readingUrl(card, step) {
+    const url = urlFor(card, step);
+    if (!step && reading.get(card)?.view === 'meds') url.searchParams.set('view', 'meds');
+    return url;
+  }
+
   function shareLink(step, section) {
     const permalink = active.querySelector('.permalink');
-    const url = urlFor(active, step);
+    const url = readingUrl(active, step);
     if (section) url.hash = section.id;
     const plural = section?.classList.contains('story-connections');
     let label = step ? 'finding' : 'story';
+    if (!step && url.searchParams.has('view')) label = 'medication history';
     if (plural) label = 'connections';
     else if (section) label = section.matches('.pattern-card') ? 'shared pattern' : 'comparison';
     permalink.href = url;
@@ -153,9 +162,12 @@
       const meta = element('div', 'panel-meta');
       close = element('button', 'panel-close pattern-close');
       close.type = 'button';
-      meta.append(element('span', 'label', 'Shared pattern · ' + panel.dataset.count + ' stories'), close);
-      panel.prepend(meta, element('h4', 'preview-title', panel.getAttribute('aria-label')),
+      const heading = element('h4', 'preview-title', panel.getAttribute('aria-label'));
+      heading.tabIndex = -1;
+      meta.append(element('span', 'label', 'Shared pattern · ' + panel.dataset.count + ' stories'));
+      panel.prepend(meta, heading,
         element('p', 'preview-origin', 'From ' + owner.dataset.name + '’s story · ' + panel.dataset.stage));
+      page.after(close);
     }
     close.textContent = history.state?.patternEntry === 'menu' ? 'Back to pattern list' : 'Back to finding';
     if (panel.querySelector('.pattern-content') || panel.getAttribute('aria-busy') === 'true') return;
@@ -174,7 +186,7 @@
       list.append(...others.slice(0, 2).map(previewRow));
       content.append(element('h5', 'preview-heading', label), list);
       notice.replaceWith(content);
-      if (activePattern === panel && document.activeElement === panel) {
+      if (activePattern === panel && document.activeElement === panel.querySelector('.preview-title')) {
         restorePreviewFocus(panel)?.scrollIntoView({block: 'nearest', behavior: 'instant'});
       }
     } catch {
@@ -199,6 +211,7 @@
   function showPattern(pattern, open) {
     pattern.hidden = !open;
     pattern.closest('.pattern-collection').hidden = !open;
+    pattern.closest('.event').classList.toggle('pattern-current', open);
     const owner = pattern.closest('.story-card');
     for (const link of owner.querySelectorAll('.pattern-jump')) {
       if (link.getAttribute('aria-controls') === pattern.id) link.setAttribute('aria-expanded', String(open));
@@ -207,21 +220,53 @@
     if (open) loadPattern(pattern);
   }
 
-  function showCard(card, step) {
+  function showView(card, view, step) {
+    const state = reading.get(card);
+    state.view = view;
+    const tablist = card.querySelector('.story-tabs');
+    tablist.hidden = false;
+    for (const tab of tablist.querySelectorAll('[role="tab"]')) {
+      const selected = tab.dataset.view === view;
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = !selected;
+    }
+    const panel = card.querySelector('.story-panel[data-view="' + view + '"]');
+    const rows = [...panel.querySelectorAll('.event')];
+    let selected = rows.find(row => row.dataset.step === step);
+    if (!selected && !state.visited.has(view)) {
+      selected = rows.find(row => row.dataset.step === card.dataset.defaultStep) || rows[0];
+    }
+    state.visited.add(view);
+    if (selected) {
+      selected.open = true;
+      state.last[view] = selected.dataset.step;
+    }
+  }
+
+  function showCard(card, step, saved, requestedView) {
     returnLink.remove();
     readerReturn.remove();
     if (activePattern) showPattern(activePattern, false);
-    for (const item of cards) {
-      item.hidden = item !== card;
-      item.open = item === card;
+    if (active !== card) {
+      if (active) { active.hidden = true; active.open = false; }
+      if (card) { card.hidden = false; card.open = true; }
     }
     active = card;
     if (card) {
       picker.value = card.id;
-      const nodes = [...card.querySelectorAll('.event')];
-      const selected = nodes.find(node => node.dataset.step === step);
-      for (const node of nodes) node.open = node === selected;
-      shareLink(selected?.dataset.step);
+      if (!reading.has(card)) reading.set(card, {view: 'story', last: {}, visited: new Set()});
+      const state = reading.get(card);
+      if (saved?.patient === card.id) {
+        state.view = saved.view;
+        state.last = {...saved.last};
+        state.visited = new Set(saved.visited);
+        for (const row of card.querySelectorAll('.event')) row.open = saved.open.includes(row.dataset.step);
+      }
+      const target = step && [...card.querySelectorAll('.event')].find(row => row.dataset.step === step);
+      const view = target?.closest('.story-panel').dataset.view || requestedView || state.view;
+      showView(card, view, target?.dataset.step);
+      shareLink(target?.dataset.step);
     }
     const position = matches.indexOf(card);
     previous.disabled = position <= 0;
@@ -232,7 +277,10 @@
   }
 
   function currentFilters() {
-    return { search: search.value, contextOnly: contextOnly.checked, treatment: treatmentFilter?.value || 'all', connected: connectionsOnly?.checked || false };
+    const state = reading.get(active);
+    const chart = state && {patient: active.id, view: state.view, last: {...state.last},
+      visited: [...state.visited], open: [...active.querySelectorAll('.event[open]')].map(row => row.dataset.step)};
+    return { search: search.value, contextOnly: contextOnly.checked, treatment: treatmentFilter?.value || 'all', connected: connectionsOnly?.checked || false, chart };
   }
 
   function restoreFilters(state) {
@@ -242,14 +290,14 @@
     if (treatmentFilter) treatmentFilter.value = state?.treatment || 'all';
   }
 
-  function select(card, step, mode) {
-    showCard(card, step);
+  function select(card, step, mode, saved, view) {
+    showCard(card, step, saved, view);
     if (!mode) return;
-    const url = card ? urlFor(card, step) : new URL(location.pathname, location.href);
+    const url = card ? readingUrl(card, step) : new URL(location.pathname, location.href);
     if (url.href !== location.href || mode === 'replace') history[mode + 'State'](currentFilters(), '', url);
   }
 
-  function filter(requested, step, mode) {
+  function filter(requested, step, mode, saved, view) {
     const words = wordsIn(search.value);
     const requestedDrugs = words.filter(word => drugNames.has(word));
     suggestedSteps = new Map();
@@ -272,19 +320,22 @@
     picker.replaceChildren(...matches.map(card => new Option(card.dataset.name, card.id)));
     picker.disabled = !matches.length;
     const selected = matches.includes(requested) ? requested : matches[0];
-    select(selected, step || suggestedSteps.get(selected), mode);
+    select(selected, step || suggestedSteps.get(selected), mode, saved, view);
   }
 
   function fromLocation() {
     const url = new URL(location.href);
     const anchor = document.getElementById(url.hash.slice(1));
     const requested = byId.get(url.searchParams.get('patient')) || anchor?.closest('.story-card') || byId.get('dan-frank');
-    const step = anchor?.matches('.pattern-card') && requested.contains(anchor) ? anchor.dataset.step : url.searchParams.get('step');
+    const local = requested.contains(anchor) ? anchor : null;
+    const step = local?.closest('.event')?.dataset.step || url.searchParams.get('step');
+    const view = local?.closest('.story-panel')?.dataset.view || (url.searchParams.get('view') === 'meds' ? 'meds' : undefined);
     restoreFilters(history.state);
-    filter(requested, step);
+    filter(requested, step, null, history.state?.chart, view);
     revealTarget(url);
     const opener = history.state?.patternOpener;
     if (opener) focusOpener(opener.id, opener.menu);
+    if (!history.state?.chart && active) history.replaceState({...history.state, ...currentFilters()}, '', url);
   }
 
   function focusOpener(id, menu) {
@@ -321,33 +372,20 @@
     summary.after(readerReturn);
   }
 
-  function scrollToPreview(panel) {
-    const finding = panel.closest('.event');
-    const top = panel.getBoundingClientRect().top;
-    const entry = [...finding.querySelectorAll('.pattern-entry')].find(link => link.getAttribute('aria-controls') === panel.id);
-    const source = [finding.querySelector('summary'), entry].find(node =>
-      node && top - node.getBoundingClientRect().top < window.innerHeight * 0.48);
-    const space = source ? top - source.getBoundingClientRect().top : Math.min(100, window.innerHeight * 0.16);
-    // A shared fragment can receive one more native scroll after the chart opens.
-    panel.style.scrollMarginTop = space + 'px';
-    if (source) {
-      source.scrollIntoView({block: 'start', behavior: 'instant'});
-    } else {
-      // Long medication accounts or multiple patterns can separate the source and preview.
-      window.scrollBy({top: top - space, behavior: 'instant'});
-    }
-  }
-
   function revealTarget(url) {
     if (!active) return;
-    const event = active.querySelector('.event[open]');
     const anchor = document.getElementById(url.hash.slice(1));
+    const state = reading.get(active);
+    const step = anchor?.closest('.event')?.dataset.step || url.searchParams.get('step') || state.last[state.view];
+    const event = [...active.querySelectorAll('.event[open]')].find(row => row.dataset.step === step);
     let target;
     if (anchor && active.contains(anchor) && anchor.matches('.story-connections, .connection-card, .pattern-card')) {
       if (anchor.matches('.pattern-card')) showPattern(anchor, true);
       shareLink(event?.dataset.step, anchor);
-      target = anchor.matches('.pattern-card') ? restorePreviewFocus(anchor) || anchor : anchor;
-    } else if (event && (url.searchParams.has('step') && (!url.hash || event.contains(anchor)))) {
+      target = anchor.matches('.pattern-card') ? restorePreviewFocus(anchor) || anchor.querySelector('.preview-title') : anchor;
+    } else if (anchor && active.contains(anchor) && anchor.matches('.treatment-path, .story-panel')) {
+      target = anchor.closest('.story-panel');
+    } else if (event && (!anchor || event.contains(anchor)) && (url.searchParams.has('step') || anchor)) {
       target = event.querySelector('summary');
       if (history.state?.returnFrom) {
         const label = history.state.returnToPattern ? 'shared pattern' : 'comparison';
@@ -359,14 +397,14 @@
     }
     if (target) {
       target.focus({preventScroll: true});
-      if (target === activePattern) scrollToPreview(target);
-      else target.scrollIntoView({block: activePattern?.contains(target) ? 'nearest' : 'start', behavior: 'instant'});
+      target.scrollIntoView({block: 'start', behavior: 'instant'});
     }
   }
 
   function followConnection(link) {
     const url = new URL(link.href);
-    const openStep = active.querySelector('.event[open]')?.dataset.step;
+    const state = reading.get(active);
+    const openStep = link.closest('.event')?.dataset.step || state.last[state.view];
     if (link.matches('.pattern-jump')) {
       const pattern = document.getElementById(link.getAttribute('aria-controls'));
       if (!pattern || !active.contains(pattern)) return;
@@ -394,7 +432,7 @@
       revealTarget(url);
       return;
     }
-    const origin = urlFor(active, openStep);
+    const origin = readingUrl(active, openStep);
     const source = link.closest('.pattern-card, .connection-card');
     origin.hash = source.id;
     const returnFrom = active.dataset.name;
@@ -439,7 +477,72 @@
     }
   });
 
+  function activateTab(tab) {
+    const view = tab.dataset.view;
+    if (reading.get(active).view !== view) {
+      if (activePattern) showPattern(activePattern, false);
+      returnLink.remove();
+      readerReturn.remove();
+      showView(active, view);
+      shareLink();
+      history.pushState(currentFilters(), '', readingUrl(active));
+    }
+    tab.focus({preventScroll: true});
+    const bar = tab.closest('.story-tabs');
+    const bounds = bar.getBoundingClientRect();
+    if (bounds.top < 0 || bounds.bottom > window.innerHeight / 2) {
+      bar.scrollIntoView({block: 'start', behavior: 'instant'});
+    }
+  }
+
+  browser.addEventListener('keydown', event => {
+    const tab = event.target.closest('.story-tab');
+    if (!tab) return;
+    const tabs = [...tab.closest('.story-tabs').querySelectorAll('.story-tab')];
+    const index = tabs.indexOf(tab);
+    let nextIndex;
+    switch (event.key) {
+      case 'ArrowRight': nextIndex = (index + 1) % tabs.length; break;
+      case 'ArrowLeft': nextIndex = (index - 1 + tabs.length) % tabs.length; break;
+      case 'Home': nextIndex = 0; break;
+      case 'End': nextIndex = tabs.length - 1; break;
+      default: return;
+    }
+    event.preventDefault();
+    activateTab(tabs[nextIndex]);
+  });
+
+  let related = [];
+  function highlightLinks(target) {
+    for (const node of related) node.classList.remove('pattern-related');
+    related = [];
+    const jump = target?.closest?.('.pattern-jump');
+    const summary = target?.closest?.('.event > summary');
+    if ((!jump && !summary) || !active?.contains(target)) return;
+    const panelId = jump?.getAttribute('aria-controls');
+    const row = summary?.parentElement || document.getElementById(panelId)?.closest('.event');
+    if (!row) return;
+    const links = [...active.querySelectorAll('.pattern-jump')].filter(link => panelId
+      ? link.getAttribute('aria-controls') === panelId
+      : link.dataset.step === row.dataset.step);
+    if (links.length) {
+      related = [row, ...links];
+      for (const node of related) node.classList.add('pattern-related');
+    }
+  }
+  browser.addEventListener('pointerover', event => {
+    if (event.pointerType === 'mouse') highlightLinks(event.target);
+  });
+  browser.addEventListener('pointerleave', () => highlightLinks(document.activeElement));
+  browser.addEventListener('focusin', event => highlightLinks(event.target));
+  browser.addEventListener('focusout', event => highlightLinks(event.relatedTarget));
+
   browser.addEventListener('click', event => {
+    const tab = event.target.closest('.story-tab');
+    if (tab && active) {
+      activateTab(tab);
+      return;
+    }
     if (event.target.closest('.pattern-close') && activePattern) {
       closePattern();
       return;
@@ -455,25 +558,25 @@
       followConnection(connection);
       return;
     }
-    const jump = event.target.closest('.treatment-jump');
-    if (jump && active) {
-      event.preventDefault();
-      const section = active.querySelector('.treatment-path');
-      section.tabIndex = -1;
-      section.focus({preventScroll: true});
-      section.scrollIntoView({block: 'start'});
-      return;
-    }
     const summary = event.target.closest('.event > summary');
     if (!summary || !active) return;
-    // Keep native summary keyboard activation while showing one finding at a time.
     event.preventDefault();
+    if (activePattern) showPattern(activePattern, false);
+    returnLink.remove();
+    readerReturn.remove();
     const node = summary.parentElement;
-    const step = node.open ? null : node.dataset.step;
-    select(active, step, 'push');
+    node.open = !node.open;
+    const state = reading.get(active);
+    const panel = node.closest('.story-panel');
+    const last = node.open ? node : panel.querySelector('.event[open]');
+    const step = last?.dataset.step;
+    state.last[state.view] = step;
+    shareLink(step);
+    history.pushState(currentFilters(), '', readingUrl(active, step));
   });
   // Native fragment traversal can focus its anchor after popstate dispatch.
   window.addEventListener('popstate', () => setTimeout(fromLocation, 0));
+  for (const card of cards) { card.hidden = true; card.open = false; }
   browser.querySelectorAll('.pattern-card, .pattern-collection').forEach(node => node.hidden = true);
   browser.querySelectorAll('.pattern-jump').forEach(link => link.setAttribute('aria-expanded', 'false'));
   browser.classList.add('enhanced');
@@ -482,13 +585,12 @@
   fromLocation();
   // Native fragment scrolling and font swaps can move the source above the viewport.
   const initialTarget = document.activeElement;
-  if (initialTarget?.matches('.connection-card, .story-connections, .pattern-card') && document.fonts) {
+  if (initialTarget?.matches('.connection-card, .story-connections, .preview-title') && document.fonts) {
     const loaded = document.readyState === 'complete' || new Promise(done => window.addEventListener('load', done, {once: true}));
     Promise.all([loaded, document.fonts.ready]).then(() => requestAnimationFrame(() => {
       if (document.activeElement !== initialTarget) return;
       const bounds = initialTarget.getBoundingClientRect();
-      if (initialTarget === activePattern && bounds.bottom > 0 && bounds.top < window.innerHeight) scrollToPreview(initialTarget);
-      else if (bounds.top < 0) initialTarget.scrollIntoView({block: 'start', behavior: 'instant'});
+      if (bounds.top < 0 || bounds.bottom > window.innerHeight) initialTarget.scrollIntoView({block: 'start', behavior: 'instant'});
     }));
   }
 })();

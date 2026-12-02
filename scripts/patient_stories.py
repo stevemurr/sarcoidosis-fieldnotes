@@ -8,10 +8,10 @@ PATH = "charts/patient-stories"
 TITLE = "Patient story explorer"
 DESCRIPTION = "Follow a Sarc Fighter patient’s story from early symptoms through diagnosis and treatment. Hear which medications they tried, what changed and why they continued or stopped."
 STAGES = (
-    ("exposure", "Exposures & prior events", "No exposure or prior event described here."),
     ("symptoms", "First signs", "The first sign is unclear in this account."),
-    ("organs", "Organ findings", "The affected organs are unspecified here."),
     ("diagnosis", "Path to diagnosis", "The diagnostic workup is unspecified here."),
+    ("organs", "Organ findings", "The affected organs are unspecified here."),
+    ("exposure", "Exposures & prior events", "No exposure or prior event described here."),
 )
 PATTERN_STAGE_NAMES = {stage: label for stage, label, _ in STAGES}
 PATTERN_STAGE_NAMES["med"] = "Medication history"
@@ -63,6 +63,11 @@ def validate(data):
             for node in nodes:
                 assert node["label"] and node["detail"], slug
                 claims.append(node)
+        if overview := story.get("overview"):
+            steps = {f"{stage}-{i}" for stage, nodes in story["stages"].items() for i in range(1, len(nodes) + 1)}
+            assert overview["step"] in steps and overview["text"].strip(), slug
+            assert all(overview["text"] != node["detail"] for node in claims), slug
+            claims.append(overview)
         courses = story["medications"]
         if story.get("medication_note"):
             assert not courses and story["medication_note"]["text"], slug
@@ -143,6 +148,24 @@ def finding_links(links):
     return '<div class="finding-connections">' + ''.join(links) + '</div>' if links else ''
 
 
+def course_glance(course):
+    status = course["stop"]
+    side_effect_stop = status in {"side-effect", "paused-side-effect"}
+    changes = course["benefits"]
+    if not changes and not side_effect_stop:
+        changes = course["harms"]
+    response = " ".join(claim.get("short", claim["text"]) for claim in changes)
+    decisions = course["disposition"]
+    if decisions and (side_effect_stop or status == "not-reported" or any("short" in claim for claim in decisions)):
+        decision = " ".join(claim.get("short", claim["text"]) for claim in decisions)
+    else:
+        decision = TREATMENT_STATUS[status]
+    parts = [f'<span class="{kind}">{escape(text)}</span>'
+             for kind, text in (("course-response", response), ("course-status", decision)) if text]
+    content = " ".join(parts) or "Outcome not described"
+    return f'<span class="course-at-a-glance">{content}</span>'
+
+
 def treatment_path(story, episodes, jumps, pattern_jumps, panels):
     courses = story["medications"]
     slug = story["slug"]
@@ -157,8 +180,10 @@ def treatment_path(story, episodes, jumps, pattern_jumps, panels):
             step = "med-" + course["id"]
             anchor = f'{slug}-{step}'
             status = course["stop"]
-            badge = f'<span class="course-status">{TREATMENT_STATUS[status]}</span>' if TREATMENT_STATUS[status] else ""
-            parts.append(f'<details class="event course" data-step="{step}" data-stop="{status}"><summary><span class="course-drug">{escape(course["drug"])}</span>{badge}</summary><div class="course-detail" id="{anchor}">')
+            has_pattern = bool(pattern_jumps.get(step))
+            marker = '<span class="detail-marker" aria-hidden="true"></span>' if has_pattern else ''
+            classes = "event course has-pattern" if has_pattern else "event course"
+            parts.append(f'<details class="{classes}" data-stage="med" data-step="{step}" data-stop="{status}" data-status-label="{escape(TREATMENT_STATUS[status])}"><summary><span class="course-drug">{marker}{escape(course["drug"])}</span> {course_glance(course)}</summary><div class="course-detail" id="{anchor}">')
             parts.append(f'<p class="course-person"><a href="#story-{slug}">{escape(story["name"])}</a></p>')
             parts.append(treatment_evidence(course["trial"], episodes))
             parts.append('<div class="course-outcomes">')
@@ -179,7 +204,17 @@ def treatment_path(story, episodes, jumps, pattern_jumps, panels):
 def story_card(story, episodes, comparisons, jumps, memberships):
     slug = story["slug"]
     name = escape(story["name"])
-    directory, pattern_jumps, panels = patient_patterns.chart_parts(slug, memberships, PATTERN_STAGE_NAMES)
+    step_labels = {f"{stage}-{i}": node["label"]
+                   for stage, nodes in story["stages"].items() for i, node in enumerate(nodes, 1)}
+    step_labels.update({"med-" + course["id"]: course["drug"] for course in story["medications"]})
+    directory, pattern_jumps, panels = patient_patterns.chart_parts(slug, memberships, PATTERN_STAGE_NAMES, step_labels)
+    overview = story.get("overview")
+    synopsis = ""
+    if overview:
+        synopsis = (f'<div class="story-overview"><p>{escape(overview["text"])}</p><div class="recordings">'
+                    + " ".join(recording(r["id"], episodes, r["t"], True) for r in overview["refs"]) + '</div></div>')
+    default_step = overview["step"] if overview else next(
+        (stage + "-1" for stage, _, _ in STAGES if story["stages"][stage]), "")
     columns = []
     for stage, heading, missing in STAGES:
         blocks = []
@@ -188,9 +223,10 @@ def story_card(story, episodes, comparisons, jumps, memberships):
             context = f'<small class="context-type">{escape(node["context"])}</small>' if node.get("context") else ""
             step = f"{stage}-{i}"
             comparisons_here = finding_links([*jumps.get((slug, step), ()), *pattern_jumps.get(step, ())])
-            anchor = f' id="{slug}-{step}"' if comparisons_here else ""
-            blocks.append(f'''<details class="event" data-step="{step}">
-<summary>{context}{escape(node["label"])}</summary><div class="evidence"{anchor}><p>{escape(node["detail"])}</p>
+            has_pattern = bool(pattern_jumps.get(step))
+            marker = '<span class="detail-marker" aria-hidden="true"></span>' if has_pattern else ""
+            blocks.append(f'''<details class="event{' has-pattern' if has_pattern else ''}" data-stage="{stage}" data-step="{step}">
+<summary>{context}{marker}{escape(node["label"])}</summary><div class="evidence" id="{slug}-{step}"><p>{escape(node["detail"])}</p>
 <div class="recordings" aria-label="Passages in the podcast">{refs}</div>{comparisons_here}{patient_patterns.collection(panels.get(step))}</div></details>''')
         empty = "" if blocks else " gap"
         contents = "".join(blocks) or f'<p class="missing">{missing}</p>'
@@ -204,13 +240,19 @@ def story_card(story, episodes, comparisons, jumps, memberships):
         section = "connections-" + slug
         count_link = f'<a class="connection-jump" href="?patient={slug}#{section}">Connections ({len(comparisons)})</a>'
         connections = f'<section class="story-connections" id="{section}" tabindex="-1" aria-labelledby="title-{section}"><h3 id="title-{section}">Connections in {name}’s story</h3>{"".join(comparisons)}</section>'
-    return f'''<details class="story-card" id="{slug}" data-context="{reported}" data-name="{name}"{' open' if slug == 'dan-frank' else ''}>
+    return f'''<details class="story-card" id="{slug}" data-context="{reported}" data-name="{name}" data-default-step="{default_step}"{' open' if slug == 'dan-frank' else ''}>
 <summary class="person-summary">{name}</summary><div class="story-body">
 <header class="story-head"><div><h2 id="story-{slug}">{name}</h2>{narrator}</div>
-<div class="story-sharing"><a class="treatment-jump" href="#treatment-{slug}">Medication history</a>{count_link}<a class="permalink" href="?patient={slug}#story-{slug}">Link to this story</a></div></header>
-{directory}<p class="path-caption">Findings are grouped by topic. Their order in the interview and in the person’s life may differ.</p>
-<ol class="pathway" aria-label="Findings in {name}’s account">{"".join(columns)}</ol>
-{treatment_path(story, episodes, jumps, pattern_jumps, panels)}
+<div class="story-sharing"><noscript><a class="treatment-jump" href="#treatment-{slug}">Medication history</a></noscript>{count_link}<a class="permalink" href="?patient={slug}#story-{slug}">Link to this story</a></div></header>
+{directory}{synopsis}
+<div class="chart-tabs story-tabs" role="tablist" aria-label="Sections of {name}’s story" hidden>
+<button type="button" id="story-tab-{slug}" class="story-tab" role="tab" data-view="story" aria-selected="true" aria-controls="story-details-{slug}" tabindex="0">Story details</button>
+<button type="button" id="meds-tab-{slug}" class="story-tab" role="tab" data-view="meds" aria-selected="false" aria-controls="medications-{slug}" tabindex="-1">Medications ({len(story["medications"])})</button></div>
+<section class="story-panel" role="tabpanel" data-view="story" id="story-details-{slug}" aria-labelledby="story-tab-{slug}" tabindex="0">
+<noscript><h3>Story details</h3></noscript>
+<ol class="pathway" aria-label="Details in {name}’s account">{"".join(columns)}</ol></section>
+<div class="story-panel" role="tabpanel" data-view="meds" id="medications-{slug}" aria-labelledby="meds-tab-{slug}" tabindex="0">
+{treatment_path(story, episodes, jumps, pattern_jumps, panels)}</div>
 {connections}
 <div class="recording-foot"><span>Full episodes</span><div class="recordings">{episode_links}</div></div>
 </div></details>'''
@@ -242,7 +284,7 @@ def render(data, pairs, post_titles, by_patient):
 <p id="no-stories" hidden>No stories match these filters. <button type="button" id="reset-stories">Show all stories</button></p>
 <noscript><p>Open a name to explore that person’s story. Each finding expands to show the account and its sources.</p></noscript>
 <div id="story-cards">{cards}</div></div>
-<section class="graph-method"><h2>Reading the graph</h2><p>The line connects parts of one person’s story. It does not establish a cause or a fixed sequence. Some organ findings came after diagnosis. An incidental test finding may be the first sign someone recalls. A gap means the cited account leaves a question open.</p>
+<section class="graph-method"><h2>Reading the chart</h2><p>Details are grouped by topic. Their order in the interview and in the person’s life may differ. Some organ findings came after diagnosis. An incidental test finding may be the first sign someone recalls. A gap means the cited account leaves a question open.</p>
 <p>The explorer includes {total_courses} medication accounts from {people_with_medications} of the {len(stories)} patient stories. Some describe combinations or drugs used to manage symptoms or complications. When drugs changed together, the account explains which effects are uncertain. A missing side-effect report leaves tolerability unknown. These selected stories cannot establish response rates. <a href="../../methods/#medication-histories">How medication histories were traced</a></p>
 <p>Connections pair specific moments from two accounts. Each comparison links to both speakers’ passages. The interviews describe what happened to those people and can leave the reason for a difference open.</p></section>
-<script defer src="../../assets/patient-stories.js?v=6"></script>'''
+<script defer src="../../assets/patient-stories.js?v=7"></script>'''

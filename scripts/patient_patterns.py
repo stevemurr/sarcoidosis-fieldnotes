@@ -35,7 +35,7 @@ def index(groups, data, post_titles):
     return by_patient, by_post
 
 
-def chart_parts(slug, memberships, stage_names):
+def chart_parts(slug, memberships, stage_names, step_labels):
     """Keep the evidence on the group page until the reader opens a preview."""
     stage_links, jumps, panels = defaultdict(list), defaultdict(list), defaultdict(list)
     if not memberships:
@@ -47,13 +47,13 @@ def chart_parts(slug, memberships, stage_names):
         page = f"../../{PATH}/{key}/?from={slug}#member-{slug}"
         label = escape(g["short"])
         count = len(g["people"])
-        attrs = f'href="{page}" aria-controls="{anchor}" data-pattern="{key}"'
+        attrs = f'href="{page}" aria-controls="{anchor}" data-pattern="{key}" data-step="{step}" data-kind="{stage}"'
         stage_links[stage].append(
             f'<li><a class="pattern-jump pattern-group" {attrs}>'
-            f'<span class="pattern-group-name">{escape(g["title"])}</span>'
-            f'<span class="pattern-group-meta"><span class="pattern-group-stage">{escape(stage_names[stage])}</span>'
-            f' · <span class="pattern-group-count">{count} stories</span></span>'
-            f'<span class="pattern-group-arrow" aria-hidden="true">→</span></a></li>'
+            f'<span class="pattern-group-name">{label}</span>'
+            f'<span class="pattern-group-count">{count} stories <span aria-hidden="true">›</span></span>'
+            f'<span class="pattern-group-meta"><span class="detail-marker" aria-hidden="true"></span>'
+            f'{escape(stage_names[stage])} · {escape(step_labels[step])}</span></a></li>'
         )
         jumps[step].append(
             f'<a class="pattern-jump pattern-entry" {attrs}><span><span class="pattern-entry-label">Shared pattern</span>'

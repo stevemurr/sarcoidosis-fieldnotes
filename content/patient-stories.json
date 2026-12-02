@@ -495,7 +495,8 @@
                   "id": "15bcd0c88d",
                   "t": 1180
                 }
-              ]
+              ],
+              "short": "MRI initially improved. Inflammation later worsened."
             }
           ],
           "harms": [],
@@ -536,7 +537,8 @@
                   "id": "15bcd0c88d",
                   "t": 1184
                 }
-              ]
+              ],
+              "short": "He felt stable, with little further improvement."
             }
           ],
           "harms": [],
@@ -682,7 +684,8 @@
                   "id": "b3e477a864",
                   "t": 1737
                 }
-              ]
+              ],
+              "short": "She reported agitation, exhaustion and weight gain."
             }
           ],
           "disposition": [
@@ -722,7 +725,8 @@
                   "id": "b3e477a864",
                   "t": 1219
                 }
-              ]
+              ],
+              "short": "She reported smaller spleen lesions. Their cause was unconfirmed."
             }
           ],
           "harms": [
@@ -850,7 +854,8 @@
                   "id": "509f8ed9f7",
                   "t": 2630
                 }
-              ]
+              ],
+              "short": "She felt agitated on prednisone."
             }
           ],
           "disposition": [
@@ -979,7 +984,8 @@
                   "id": "b8097425a9",
                   "t": 922
                 }
-              ]
+              ],
+              "short": "Her husband recalled side effects on several treatments. The cause was unclear."
             }
           ],
           "disposition": [],
@@ -1098,7 +1104,8 @@
                   "id": "5cd7a7f404",
                   "t": 1167
                 }
-              ]
+              ],
+              "short": "Nodules shrank at first, then stopped responding."
             }
           ],
           "harms": [
@@ -1128,7 +1135,8 @@
                   "id": "5cd7a7f404",
                   "t": 890
                 }
-              ]
+              ],
+              "short": "Tried other treatments once the nodules stopped responding."
             }
           ],
           "stop": "other",
@@ -1165,7 +1173,8 @@
                   "id": "5cd7a7f404",
                   "t": 898
                 }
-              ]
+              ],
+              "short": "She felt her disease was controlled. Mobility remained difficult."
             }
           ],
           "harms": [],
@@ -1289,7 +1298,8 @@
                   "id": "b3f7e464b9",
                   "t": 1862
                 }
-              ]
+              ],
+              "short": "He felt on edge and struggled to sleep."
             }
           ],
           "disposition": [],
@@ -1403,7 +1413,8 @@
                   "id": "f1a01d1799",
                   "t": 941
                 }
-              ]
+              ],
+              "short": "He thought prednisone might explain a negative heart scan. Its effect was uncertain."
             }
           ],
           "harms": [
@@ -1571,7 +1582,8 @@
                   "id": "b563f4879e",
                   "t": 803
                 }
-              ]
+              ],
+              "short": "She felt a little relief. Flares and chest pain continued."
             }
           ],
           "harms": [],
@@ -1650,7 +1662,8 @@
                   "id": "b563f4879e",
                   "t": 2851
                 }
-              ]
+              ],
+              "short": "Stopped when well and restarted for flares."
             }
           ],
           "stop": "other",
@@ -1685,7 +1698,8 @@
                   "id": "b563f4879e",
                   "t": 2786
                 }
-              ]
+              ],
+              "short": "Switched to sotalol after a serious cardiac episode."
             }
           ],
           "stop": "other",
@@ -1854,7 +1868,8 @@
                   "id": "e5909141cd",
                   "t": 1386
                 }
-              ]
+              ],
+              "short": "Cough and breathlessness had yet to improve."
             }
           ],
           "harms": [
@@ -2100,7 +2115,8 @@
                   "id": "a473561b46",
                   "t": 1621
                 }
-              ]
+              ],
+              "short": "Breathing improved and worsened again during tapers."
             }
           ],
           "harms": [
@@ -2262,7 +2278,8 @@
                   "id": "b275775a79",
                   "t": 1448
                 }
-              ]
+              ],
+              "short": "High calcium was managed alongside other care. The steroid effect was unclear."
             }
           ],
           "harms": [
@@ -2296,7 +2313,8 @@
                   "id": "b275775a79",
                   "t": 1812
                 }
-              ]
+              ],
+              "short": "Stopped prednisone after blood sugar problems."
             }
           ],
           "stop": "side-effect",
@@ -2330,7 +2348,8 @@
                   "id": "b275775a79",
                   "t": 2056
                 }
-              ]
+              ],
+              "short": "His wife said mycophenolate upset his stomach."
             }
           ],
           "disposition": [
@@ -2382,7 +2401,8 @@
                   "id": "b275775a79",
                   "t": 2145
                 }
-              ]
+              ],
+              "short": "Switched to pregabalin because of sleepiness."
             }
           ],
           "stop": "side-effect",
@@ -2502,7 +2522,8 @@
                   "id": "07097cf36d",
                   "t": 1182
                 }
-              ]
+              ],
+              "short": "She said most neurological symptoms eased within a month."
             }
           ],
           "harms": [
@@ -2540,7 +2561,8 @@
                   "id": "07097cf36d",
                   "t": 1292
                 }
-              ]
+              ],
+              "short": "Weaned off after starting infliximab."
             }
           ],
           "stop": "other",
@@ -2577,7 +2599,8 @@
                   "id": "07097cf36d",
                   "t": 2234
                 }
-              ]
+              ],
+              "short": "Numbness and hiccups eased. Brain disease still progressed."
             }
           ],
           "harms": [],
@@ -2768,7 +2791,8 @@
                   "id": "04f3e81137",
                   "t": 2253
                 }
-              ]
+              ],
+              "short": "Paused after rapid weight gain and trouble concentrating."
             }
           ],
           "stop": "paused-side-effect",
@@ -2801,7 +2825,8 @@
                   "id": "04f3e81137",
                   "t": 2350
                 }
-              ]
+              ],
+              "short": "He reported less cough and felt better after several weeks."
             }
           ],
           "harms": [
@@ -2962,7 +2987,8 @@
                   "id": "6681329208",
                   "t": 1881
                 }
-              ]
+              ],
+              "short": "Pain and weakness persisted after injections and a nerve block."
             }
           ],
           "harms": [],
@@ -3147,7 +3173,8 @@
                   "id": "d2b93f7cba",
                   "t": 1556
                 }
-              ]
+              ],
+              "short": "He reported clearer skin and needed fewer local injections."
             }
           ],
           "harms": [],
@@ -3276,7 +3303,8 @@
                   "id": "d2b93f7cba",
                   "t": 1564
                 }
-              ]
+              ],
+              "short": "He felt the skin injections helped."
             }
           ],
           "harms": [],
@@ -3464,7 +3492,8 @@
                   "id": "cc960affb8",
                   "t": 3184
                 }
-              ]
+              ],
+              "short": "She felt energetic at first. A specific symptom benefit was unclear."
             }
           ],
           "harms": [
@@ -3494,7 +3523,8 @@
                   "id": "cc960affb8",
                   "t": 3211
                 }
-              ]
+              ],
+              "short": "Stopped because of severe irritability and mood changes."
             }
           ],
           "stop": "side-effect",
@@ -3531,7 +3561,8 @@
                   "id": "cc960affb8",
                   "t": 3241
                 }
-              ]
+              ],
+              "short": "Benefit was unclear to her. Severe daily pain persisted."
             }
           ],
           "harms": [],
@@ -3650,7 +3681,8 @@
                   "id": "0c8c82171d",
                   "t": 1751
                 }
-              ]
+              ],
+              "short": "He felt well after the course. No specific organ change was described."
             }
           ],
           "harms": [],
@@ -3849,7 +3881,8 @@
                   "id": "46d15c687b",
                   "t": 1304
                 }
-              ]
+              ],
+              "short": "She reported stability and remission while on infliximab alone."
             }
           ],
           "harms": [],
@@ -3957,7 +3990,8 @@
                   "id": "ca797aca9d",
                   "t": 1570
                 }
-              ]
+              ],
+              "short": "She felt it helped, without naming a symptom or organ."
             }
           ],
           "harms": [
@@ -3991,7 +4025,8 @@
                   "id": "ca797aca9d",
                   "t": 1569
                 }
-              ]
+              ],
+              "short": "Asked to come off treatment. The decision was unclear."
             }
           ],
           "stop": "not-reported",
@@ -4098,7 +4133,8 @@
                   "id": "8cb51cf85a",
                   "t": 2123
                 }
-              ]
+              ],
+              "short": "He said calcium rose again after about five months."
             }
           ],
           "harms": [],
@@ -4137,7 +4173,8 @@
                   "id": "8cb51cf85a",
                   "t": 2206
                 }
-              ]
+              ],
+              "short": "He said his calcium repeatedly fell within days."
             }
           ],
           "harms": [
@@ -4204,7 +4241,8 @@
                   "id": "8cb51cf85a",
                   "t": 2232
                 }
-              ]
+              ],
+              "short": "He said repeat blood testing showed no response."
             }
           ],
           "harms": [],
@@ -4220,7 +4258,8 @@
                   "id": "8cb51cf85a",
                   "t": 2241
                 }
-              ]
+              ],
+              "short": "Returned to prednisone and started methotrexate."
             }
           ],
           "stop": "other",
@@ -4253,7 +4292,8 @@
                   "id": "8cb51cf85a",
                   "t": 2255
                 }
-              ]
+              ],
+              "short": "At five to six weeks, control of calcium was still unclear."
             }
           ],
           "harms": [],
@@ -4374,7 +4414,8 @@
                   "id": "51c79ec949",
                   "t": 1589
                 }
-              ]
+              ],
+              "short": "He felt the illness was under control, with some flares."
             }
           ],
           "harms": [],
@@ -4509,13 +4550,28 @@
                   "id": "1f7e060f16",
                   "t": 1433
                 }
-              ]
+              ],
+              "short": "Stopped at his doctor’s suggestion."
             }
           ],
           "stop": "other",
           "id": "albuterol-ventolin-and-possibly-another-inhaler"
         }
-      ]
+      ],
+      "overview": {
+        "text": "Dan described a lingering cough after leaving the Navy. He said a specialist later recognized sarcoidosis on his earlier chest films.",
+        "refs": [
+          {
+            "id": "1f7e060f16",
+            "t": 1169
+          },
+          {
+            "id": "1f7e060f16",
+            "t": 1718
+          }
+        ],
+        "step": "symptoms-1"
+      }
     },
     {
       "name": "Dan Keota",
@@ -4618,7 +4674,8 @@
                   "id": "4eb9f63791",
                   "t": 2596
                 }
-              ]
+              ],
+              "short": "He reported stable tests on the combination after earlier worsening."
             }
           ],
           "harms": [
@@ -4809,7 +4866,8 @@
                   "id": "8bdcf004c5",
                   "t": 2010
                 }
-              ]
+              ],
+              "short": "She recalled regaining awareness during hospital treatment."
             }
           ],
           "harms": [],
@@ -4825,7 +4883,8 @@
                   "id": "8bdcf004c5",
                   "t": 3553
                 }
-              ]
+              ],
+              "short": "Came off prednisone after starting infliximab."
             }
           ],
           "stop": "other",
@@ -4866,7 +4925,8 @@
                   "id": "8bdcf004c5",
                   "t": 3490
                 }
-              ]
+              ],
+              "short": "Her clinicians felt brain inflammation persisted on mycophenolate alone."
             }
           ],
           "harms": [],
@@ -4903,7 +4963,8 @@
                   "id": "8bdcf004c5",
                   "t": 3372
                 }
-              ]
+              ],
+              "short": "Stopped when insurance coverage ended."
             }
           ],
           "stop": "other",
@@ -4940,7 +5001,8 @@
                   "id": "8bdcf004c5",
                   "t": 3553
                 }
-              ]
+              ],
+              "short": "She reported no further flare and came off prednisone."
             }
           ],
           "harms": [],
@@ -5112,7 +5174,8 @@
                   "id": "ca5e8b0bea",
                   "t": 2332
                 }
-              ]
+              ],
+              "short": "She felt her disease settled, without naming an organ change."
             }
           ],
           "harms": [],
@@ -5313,7 +5376,8 @@
                   "id": "cc0c6ed0d2",
                   "t": 2287
                 }
-              ]
+              ],
+              "short": "Paused because of side effects. Later restarted at a low dose."
             }
           ],
           "stop": "paused-side-effect",
@@ -5350,7 +5414,8 @@
                   "id": "cc0c6ed0d2",
                   "t": 2332
                 }
-              ]
+              ],
+              "short": "Pain and breathlessness partly leveled off during other treatment and COVID recovery."
             }
           ],
           "harms": [],
@@ -5540,7 +5605,8 @@
                   "id": "40b1519679",
                   "t": 1558
                 }
-              ]
+              ],
+              "short": "Ended a higher-dose course and later switched as weight gain continued."
             }
           ],
           "stop": "side-effect",
@@ -5598,7 +5664,8 @@
                   "id": "40b1519679",
                   "t": 2011
                 }
-              ]
+              ],
+              "short": "She said eye disease was controlled after about a year."
             }
           ],
           "harms": [],
@@ -5629,7 +5696,8 @@
                   "id": "40b1519679",
                   "t": 2115
                 }
-              ]
+              ],
+              "short": "She felt her lungs improved while bone involvement emerged."
             }
           ],
           "harms": [],
@@ -5653,7 +5721,8 @@
                   "id": "40b1519679",
                   "t": 2115
                 }
-              ]
+              ],
+              "short": "Switched to adalimumab to address bone disease."
             }
           ],
           "stop": "other",
@@ -5690,7 +5759,8 @@
                   "id": "40b1519679",
                   "t": 2248
                 }
-              ]
+              ],
+              "short": "She reported no new bone damage but felt the improvement was insufficient."
             }
           ],
           "harms": [],
@@ -5710,7 +5780,8 @@
                   "id": "40b1519679",
                   "t": 2248
                 }
-              ]
+              ],
+              "short": "Switched after limited improvement and new hearing loss of uncertain cause."
             }
           ],
           "stop": "other",
@@ -5747,7 +5818,8 @@
                   "id": "40b1519679",
                   "t": 1594
                 }
-              ]
+              ],
+              "short": "Finger X-rays showed no further damage on the combination."
             }
           ],
           "harms": [],
@@ -5960,7 +6032,8 @@
                   "id": "6f0deeb508",
                   "t": 2773
                 }
-              ]
+              ],
+              "short": "Walking steadied and racing-heart episodes eased on a lower dose."
             }
           ],
           "harms": [
@@ -6035,7 +6108,8 @@
                   "id": "6f0deeb508",
                   "t": 3377
                 }
-              ]
+              ],
+              "short": "She reported clearer vision and improved eye scans after dose increases."
             }
           ],
           "harms": [
@@ -6098,7 +6172,8 @@
                   "id": "6f0deeb508",
                   "t": 3439
                 }
-              ]
+              ],
+              "short": "She reported feeling better on the combination and reduced prednisone."
             }
           ],
           "harms": [],
@@ -6208,7 +6283,8 @@
                   "id": "0cfc7fcf38",
                   "t": 1238
                 }
-              ]
+              ],
+              "short": "He felt he tolerated both medicines relatively well."
             }
           ],
           "disposition": [
@@ -6256,7 +6332,8 @@
                   "id": "0cfc7fcf38",
                   "t": 915
                 }
-              ]
+              ],
+              "short": "His heart rate stayed high despite IV drugs. He needed an electrical shock."
             }
           ],
           "harms": [
@@ -6290,7 +6367,8 @@
                   "id": "0cfc7fcf38",
                   "t": 1353
                 }
-              ]
+              ],
+              "short": "Sought a change because of the burden of his cardiac drugs. Switched to sotalol."
             }
           ],
           "stop": "side-effect",
@@ -6316,7 +6394,8 @@
                   "id": "0cfc7fcf38",
                   "t": 1362
                 }
-              ]
+              ],
+              "short": "He reported lethargy."
             }
           ],
           "disposition": [
@@ -6343,7 +6422,8 @@
                   "id": "0cfc7fcf38",
                   "t": 1590
                 }
-              ]
+              ],
+              "short": "Pursued ablation because of lethargy and stayed off the cardiac drugs afterward."
             }
           ],
           "stop": "other",
@@ -6369,7 +6449,8 @@
                   "id": "0cfc7fcf38",
                   "t": 1334
                 }
-              ]
+              ],
+              "short": "He felt lethargic while taking several cardiac drugs."
             }
           ],
           "disposition": [
@@ -6384,7 +6465,8 @@
                   "id": "0cfc7fcf38",
                   "t": 1590
                 }
-              ]
+              ],
+              "short": "Reported being off his cardiac drugs after ablation."
             }
           ],
           "stop": "other",
@@ -6544,7 +6626,8 @@
                   "id": "131b4e09d3",
                   "t": 2956
                 }
-              ]
+              ],
+              "short": "She linked weight gain, lipomas, bone loss and adrenal insufficiency to prednisone."
             }
           ],
           "disposition": [
@@ -6648,7 +6731,8 @@
                   "id": "92e1b016db",
                   "t": 876
                 }
-              ]
+              ],
+              "short": "She reported cardiac improvement that later wore off."
             }
           ],
           "harms": [
@@ -6674,7 +6758,8 @@
                   "id": "92e1b016db",
                   "t": 910
                 }
-              ]
+              ],
+              "short": "Stopped after loss of effect and development of antibodies."
             }
           ],
           "stop": "other",
@@ -6715,7 +6800,8 @@
                   "id": "92e1b016db",
                   "t": 940
                 }
-              ]
+              ],
+              "short": "Stopped after severe mouth sores. The sores cleared."
             }
           ],
           "stop": "side-effect",
@@ -6744,7 +6830,8 @@
                   "id": "92e1b016db",
                   "t": 1054
                 }
-              ]
+              ],
+              "short": "She reported a substantial overall benefit."
             }
           ],
           "harms": [],
@@ -6806,7 +6893,8 @@
                   "id": "92e1b016db",
                   "t": 1430
                 }
-              ]
+              ],
+              "short": "Relief lasted a month or less."
             }
           ],
           "harms": [
@@ -6836,7 +6924,8 @@
                   "id": "92e1b016db",
                   "t": 1430
                 }
-              ]
+              ],
+              "short": "Stopped because injections were painful and relief was brief."
             }
           ],
           "stop": "side-effect",
@@ -6869,7 +6958,8 @@
                   "id": "92e1b016db",
                   "t": 1827
                 }
-              ]
+              ],
+              "short": "She felt well for six weeks before pneumonia. The cause was unclear."
             }
           ],
           "harms": [],
@@ -6913,7 +7003,8 @@
                   "id": "131b4e09d3",
                   "t": 2493
                 }
-              ]
+              ],
+              "short": "Heart rate fell while blood pressure held steady."
             }
           ],
           "harms": [],
@@ -6980,7 +7071,25 @@
           "stop": "not-reported",
           "id": "alendronate-fosamax"
         }
-      ]
+      ],
+      "overview": {
+        "text": "Janet recalled struggling to keep up on an uphill hike. After a prolonged workup, she said a bronchoscopy established her diagnosis.",
+        "refs": [
+          {
+            "id": "131b4e09d3",
+            "t": 1044
+          },
+          {
+            "id": "131b4e09d3",
+            "t": 1537
+          },
+          {
+            "id": "131b4e09d3",
+            "t": 1565
+          }
+        ],
+        "step": "symptoms-2"
+      }
     },
     {
       "name": "Jeanne Parson",
@@ -7075,7 +7184,8 @@
                   "id": "fd021fce1b",
                   "t": 1909
                 }
-              ]
+              ],
+              "short": "An early scan improved. A later scan looked worse than before treatment."
             }
           ],
           "harms": [],
@@ -7091,7 +7201,8 @@
                   "id": "fd021fce1b",
                   "t": 1922
                 }
-              ]
+              ],
+              "short": "Her doctor stopped treatment after the later scan."
             }
           ],
           "stop": "other",
@@ -7120,7 +7231,8 @@
                   "id": "fd021fce1b",
                   "t": 2856
                 }
-              ]
+              ],
+              "short": "She reported substantial lung improvement."
             }
           ],
           "harms": [
@@ -7154,7 +7266,8 @@
                   "id": "fd021fce1b",
                   "t": 2856
                 }
-              ]
+              ],
+              "short": "Stopped after liver enzymes rose."
             }
           ],
           "stop": "side-effect",
@@ -7195,7 +7308,8 @@
                   "id": "fd021fce1b",
                   "t": 3216
                 }
-              ]
+              ],
+              "short": "She felt better briefly, then worse. Scan changes were unclear to her."
             }
           ],
           "harms": [
@@ -7225,13 +7339,32 @@
                   "id": "fd021fce1b",
                   "t": 2227
                 }
-              ]
+              ],
+              "short": "Held for a month during an infection, then restarted."
             }
           ],
           "stop": "paused",
           "id": "adalimumab-biosimilar"
         }
-      ]
+      ],
+      "overview": {
+        "text": "Jeanne recalled feeling unusually tired after walking familiar hills. An X-ray for back trouble prompted a chest CT, and she said bronchoscopy established her diagnosis.",
+        "refs": [
+          {
+            "id": "fd021fce1b",
+            "t": 1286
+          },
+          {
+            "id": "fd021fce1b",
+            "t": 1332
+          },
+          {
+            "id": "fd021fce1b",
+            "t": 2014
+          }
+        ],
+        "step": "symptoms-1"
+      }
     },
     {
       "name": "Jeff (Louise Perkins’s husband)",
@@ -7393,7 +7526,8 @@
                   "id": "7f3a27fe50",
                   "t": 4049
                 }
-              ]
+              ],
+              "short": "She became critically ill around a change in route. The cause was unclear."
             }
           ],
           "disposition": [],
@@ -7473,7 +7607,8 @@
                   "id": "51e5b98276",
                   "t": 435
                 }
-              ]
+              ],
+              "short": "She reported weight gain, insomnia, bone loss and other changes on high doses."
             }
           ],
           "disposition": [
@@ -7652,7 +7787,8 @@
                   "id": "65f89b81e6",
                   "t": 1366
                 }
-              ]
+              ],
+              "short": "She recalled intense fatigue in hospital."
             }
           ],
           "disposition": [
@@ -7671,7 +7807,8 @@
                   "id": "65f89b81e6",
                   "t": 1857
                 }
-              ]
+              ],
+              "short": "Held for testing. She later came off steroids."
             }
           ],
           "stop": "course-ended",
@@ -7700,7 +7837,8 @@
                   "id": "65f89b81e6",
                   "t": 1727
                 }
-              ]
+              ],
+              "short": "She reported doing well on tablets, without naming an organ change."
             }
           ],
           "harms": [],
@@ -7749,7 +7887,8 @@
                   "id": "65f89b81e6",
                   "t": 1816
                 }
-              ]
+              ],
+              "short": "Foot pain eased enough to walk as the two doses changed."
             }
           ],
           "harms": [
@@ -7884,7 +8023,8 @@
                   "id": "7b98951ff8",
                   "t": 2070
                 }
-              ]
+              ],
+              "short": "Tapered and started methotrexate after side effects."
             }
           ],
           "stop": "side-effect",
@@ -7913,7 +8053,8 @@
                   "id": "7b98951ff8",
                   "t": 2079
                 }
-              ]
+              ],
+              "short": "He described an unsatisfactory result without naming an organ change."
             }
           ],
           "harms": [],
@@ -7944,7 +8085,8 @@
                   "id": "df7c81bb30",
                   "t": 1155
                 }
-              ]
+              ],
+              "short": "He felt his illness was in check. The specific benefit was unclear."
             }
           ],
           "harms": [],
@@ -7992,7 +8134,8 @@
                   "id": "df7c81bb30",
                   "t": 1217
                 }
-              ]
+              ],
+              "short": "He reported pain relief that lasted until late in the day."
             }
           ],
           "harms": [],
@@ -8139,7 +8282,8 @@
                   "id": "3e9bdbf28a",
                   "t": 2266
                 }
-              ]
+              ],
+              "short": "Stopped after hip damage. Prior radiation was another possible contributor."
             }
           ],
           "stop": "side-effect",
@@ -8257,7 +8401,8 @@
                   "id": "0cdadc5c0a",
                   "t": 1384
                 }
-              ]
+              ],
+              "short": "He reported better lung capacity, with ongoing fatigue."
             }
           ],
           "harms": [],
@@ -8379,7 +8524,8 @@
                   "id": "c7aa9ba962",
                   "t": 2085
                 }
-              ]
+              ],
+              "short": "He could not tell whether it helped."
             }
           ],
           "harms": [
@@ -8421,7 +8567,8 @@
                   "id": "c187405859",
                   "t": 1126
                 }
-              ]
+              ],
+              "short": "Asked to switch after queasiness on the first course."
             },
             {
               "text": "On a later trial with adalimumab, sleepiness and nausea prompted him to ask for a change. His doctor agreed to switch him to azathioprine, and he said he would take no more methotrexate.",
@@ -8446,7 +8593,8 @@
                   "id": "a473561b46",
                   "t": 886
                 }
-              ]
+              ],
+              "short": "Switched again after sleepiness and nausea on a later trial."
             }
           ],
           "stop": "side-effect",
@@ -8479,7 +8627,8 @@
                   "id": "c187405859",
                   "t": 1298
                 }
-              ]
+              ],
+              "short": "He returned to cycling. Spinal inflammation later increased."
             }
           ],
           "harms": [
@@ -8509,7 +8658,8 @@
                   "id": "c187405859",
                   "t": 1341
                 }
-              ]
+              ],
+              "short": "Stopped after liver enzymes rose."
             }
           ],
           "stop": "side-effect",
@@ -8550,7 +8700,8 @@
                   "id": "c187405859",
                   "t": 1520
                 }
-              ]
+              ],
+              "short": "Pain, balance and bowel and bladder function improved. Numbness worsened."
             }
           ],
           "harms": [
@@ -8613,7 +8764,8 @@
                   "id": "c187405859",
                   "t": 2243
                 }
-              ]
+              ],
+              "short": "Spinal inflammation partly improved on MRI during the combination."
             }
           ],
           "harms": [
@@ -8647,7 +8799,8 @@
                   "id": "c187405859",
                   "t": 2260
                 }
-              ]
+              ],
+              "short": "Switched after improvement and difficulty tolerating the regimen."
             }
           ],
           "stop": "side-effect",
@@ -8688,7 +8841,8 @@
                   "id": "a86f03aad7",
                   "t": 473
                 }
-              ]
+              ],
+              "short": "He reported avoiding flares while also taking other immunosuppressants."
             }
           ],
           "harms": [],
@@ -8712,7 +8866,8 @@
                   "id": "82ea8c0a75",
                   "t": 871
                 }
-              ]
+              ],
+              "short": "Insurance delayed treatment. He later resumed on the biosimilar."
             }
           ],
           "stop": "paused",
@@ -8745,7 +8900,8 @@
                   "id": "8cb51cf85a",
                   "t": 2431
                 }
-              ]
+              ],
+              "short": "He felt the combination with adalimumab controlled his disease."
             }
           ],
           "harms": [],
@@ -8790,7 +8946,8 @@
                   "id": "c187405859",
                   "t": 1590
                 }
-              ]
+              ],
+              "short": "Tingling persisted but felt more tolerable."
             }
           ],
           "harms": [],
@@ -8919,7 +9076,8 @@
                   "id": "27f71189aa",
                   "t": 1618
                 }
-              ]
+              ],
+              "short": "He said the higher dose controlled his eye disease."
             }
           ],
           "harms": [
@@ -8986,7 +9144,8 @@
                   "id": "27f71189aa",
                   "t": 1671
                 }
-              ]
+              ],
+              "short": "He felt the benefit was too small to justify side effects."
             }
           ],
           "harms": [
@@ -9012,7 +9171,8 @@
                   "id": "27f71189aa",
                   "t": 1677
                 }
-              ]
+              ],
+              "short": "Returned to prednisone because side effects outweighed the benefit."
             }
           ],
           "stop": "side-effect",
@@ -9041,7 +9201,8 @@
                   "id": "27f71189aa",
                   "t": 1671
                 }
-              ]
+              ],
+              "short": "He felt the benefit was too small to justify side effects."
             }
           ],
           "harms": [
@@ -9067,7 +9228,8 @@
                   "id": "27f71189aa",
                   "t": 1677
                 }
-              ]
+              ],
+              "short": "Returned to prednisone because side effects outweighed the benefit."
             }
           ],
           "stop": "side-effect",
@@ -9184,7 +9346,8 @@
                   "id": "9272c13fdb",
                   "t": 2964
                 }
-              ]
+              ],
+              "short": "She worsened on an early course and felt somewhat better after a later one."
             }
           ],
           "harms": [
@@ -9336,7 +9499,8 @@
                   "id": "61786cc229",
                   "t": 1790
                 }
-              ]
+              ],
+              "short": "He described prednisone as a course and methotrexate as maintenance."
             }
           ],
           "stop": "not-reported",
@@ -9373,7 +9537,8 @@
                   "id": "61786cc229",
                   "t": 3227
                 }
-              ]
+              ],
+              "short": "He described cardiac disease as controlled. The cause of skin changes was uncertain."
             }
           ],
           "harms": [
@@ -9525,7 +9690,8 @@
                   "id": "680209344e",
                   "t": 2302
                 }
-              ]
+              ],
+              "short": "Cough recurred during tapering. Overall breathing benefit was unclear."
             }
           ],
           "harms": [
@@ -9567,7 +9733,8 @@
                   "id": "680209344e",
                   "t": 1690
                 }
-              ]
+              ],
+              "short": "Completed a taper and declined to restart because of side effects."
             }
           ],
           "stop": "declined-restart",
@@ -9827,7 +9994,8 @@
                   "id": "39532acd4a",
                   "t": 3407
                 }
-              ]
+              ],
+              "short": "Stopped in July 2022 while continuing other treatment."
             }
           ],
           "stop": "course-ended",
@@ -9872,7 +10040,8 @@
                   "id": "39532acd4a",
                   "t": 3276
                 }
-              ]
+              ],
+              "short": "She felt better on the combination. Foot numbness and hand difficulties remained."
             }
           ],
           "harms": [
@@ -10095,7 +10264,8 @@
                   "id": "3eaed9c582",
                   "t": 2400
                 }
-              ]
+              ],
+              "short": "Heart scans cleared and arrhythmias resolved alongside other cardiac treatment."
             }
           ],
           "harms": [
@@ -10182,7 +10352,8 @@
                   "id": "3eaed9c582",
                   "t": 2903
                 }
-              ]
+              ],
+              "short": "Stopped after liver enzymes rose."
             }
           ],
           "stop": "side-effect",
@@ -10262,7 +10433,8 @@
                   "id": "3eaed9c582",
                   "t": 2352
                 }
-              ]
+              ],
+              "short": "He reported less mania on divalproex and some improvement after adding venlafaxine for depression."
             }
           ],
           "harms": [],
@@ -10413,7 +10585,8 @@
                   "id": "d074725ddd",
                   "t": 1090
                 }
-              ]
+              ],
+              "short": "She reported some early cough relief."
             }
           ],
           "harms": [
@@ -10470,7 +10643,8 @@
                   "id": "d074725ddd",
                   "t": 1636
                 }
-              ]
+              ],
+              "short": "Cough may have eased slightly while she also took prednisone."
             }
           ],
           "harms": [
@@ -10496,7 +10670,8 @@
                   "id": "d074725ddd",
                   "t": 2010
                 }
-              ]
+              ],
+              "short": "Switched because of hair loss."
             }
           ],
           "stop": "side-effect",
@@ -10537,7 +10712,8 @@
                   "id": "d074725ddd",
                   "t": 2038
                 }
-              ]
+              ],
+              "short": "She felt better and more active at first. Cough and swelling returned."
             }
           ],
           "harms": [],
@@ -10561,7 +10737,8 @@
                   "id": "d074725ddd",
                   "t": 2370
                 }
-              ]
+              ],
+              "short": "Switched regimens after symptoms returned."
             }
           ],
           "stop": "other",
@@ -10610,7 +10787,8 @@
                   "id": "d074725ddd",
                   "t": 2296
                 }
-              ]
+              ],
+              "short": "Foot and Achilles pain eased and energy improved. Fatigue persisted."
             }
           ],
           "harms": [],
@@ -10751,7 +10929,8 @@
                   "id": "85caf74afa",
                   "t": 1093
                 }
-              ]
+              ],
+              "short": "Her scan was pending at the interview."
             }
           ],
           "harms": [
@@ -10896,7 +11075,8 @@
                   "id": "55f558ccd1",
                   "t": 2541
                 }
-              ]
+              ],
+              "short": "She felt better and described her bone symptoms as controlled for a time."
             }
           ],
           "harms": [],
@@ -10916,7 +11096,8 @@
                   "id": "55f558ccd1",
                   "t": 3216
                 }
-              ]
+              ],
+              "short": "Stopped when her team suspected multiple sclerosis."
             }
           ],
           "stop": "other",
@@ -10953,7 +11134,8 @@
                   "id": "55f558ccd1",
                   "t": 3453
                 }
-              ]
+              ],
+              "short": "Inflammation progressed despite increased treatment."
             }
           ],
           "harms": [],
@@ -11000,7 +11182,8 @@
                   "id": "55f558ccd1",
                   "t": 3599
                 }
-              ]
+              ],
+              "short": "Scans improved on several medicines. She still felt unwell."
             }
           ],
           "harms": [
@@ -11105,7 +11288,8 @@
                   "id": "55f558ccd1",
                   "t": 3623
                 }
-              ]
+              ],
+              "short": "Switched after feeling too unwell to continue."
             }
           ],
           "stop": "side-effect",
@@ -11142,7 +11326,8 @@
                   "id": "55f558ccd1",
                   "t": 3658
                 }
-              ]
+              ],
+              "short": "She noticed no benefit and scans still showed inflammation."
             }
           ],
           "harms": [],
@@ -11230,7 +11415,8 @@
                   "id": "55f558ccd1",
                   "t": 3758
                 }
-              ]
+              ],
+              "short": "She thought it helped her taper prednisone. MRI inflammation was unchanged."
             }
           ],
           "harms": [],
@@ -11357,7 +11543,8 @@
                   "id": "49a3d3b12a",
                   "t": 1367
                 }
-              ]
+              ],
+              "short": "Granulomas stayed unchanged and she felt worse."
             }
           ],
           "harms": [
@@ -11399,7 +11586,8 @@
                   "id": "49a3d3b12a",
                   "t": 1720
                 }
-              ]
+              ],
+              "short": "Tapered off after a reaction and lack of improvement."
             }
           ],
           "stop": "side-effect",
@@ -11488,7 +11676,8 @@
                   "id": "11c9d6d821",
                   "t": 1753
                 }
-              ]
+              ],
+              "short": "She reported getting a cough flare under control."
             }
           ],
           "harms": [
@@ -11597,7 +11786,8 @@
                   "id": "11c9d6d821",
                   "t": 1551
                 }
-              ]
+              ],
+              "short": "Switched after hair loss and lack of symptom relief."
             }
           ],
           "stop": "side-effect",
@@ -11638,7 +11828,8 @@
                   "id": "11c9d6d821",
                   "t": 1622
                 }
-              ]
+              ],
+              "short": "She felt better controlled and needed prednisone mainly for flares."
             }
           ],
           "harms": [],
@@ -11763,7 +11954,8 @@
                   "id": "a86f03aad7",
                   "t": 1430
                 }
-              ]
+              ],
+              "short": "Chest findings persisted on prednisone and methotrexate."
             }
           ],
           "harms": [
@@ -11834,7 +12026,8 @@
                   "id": "a86f03aad7",
                   "t": 1430
                 }
-              ]
+              ],
+              "short": "She recalled no clear improvement in chest findings."
             }
           ],
           "harms": [
@@ -11880,7 +12073,8 @@
                   "id": "a86f03aad7",
                   "t": 1436
                 }
-              ]
+              ],
+              "short": "Switched after tolerability problems and insufficient response."
             }
           ],
           "stop": "side-effect",
@@ -11918,7 +12112,8 @@
                   "id": "a86f03aad7",
                   "t": 1589
                 }
-              ]
+              ],
+              "short": "Brain fog and mood swings returned. Their cause was unclear."
             }
           ],
           "disposition": [
@@ -11933,7 +12128,8 @@
                   "id": "a86f03aad7",
                   "t": 1589
                 }
-              ]
+              ],
+              "short": "Held in hospital to investigate the cause of symptoms."
             }
           ],
           "stop": "paused",
@@ -12122,7 +12318,8 @@
                   "id": "49d5efceb6",
                   "t": 1700
                 }
-              ]
+              ],
+              "short": "She reported little change in neurological symptoms on the combination."
             }
           ],
           "harms": [
@@ -12205,7 +12402,8 @@
                   "id": "49d5efceb6",
                   "t": 1715
                 }
-              ]
+              ],
+              "short": "She reported rapid improvement on the IV combination."
             }
           ],
           "harms": [],
@@ -12278,7 +12476,8 @@
                   "id": "49d5efceb6",
                   "t": 1550
                 }
-              ]
+              ],
+              "short": "Stopped after hemolytic anemia, which she said her team attributed to the antibiotic."
             }
           ],
           "stop": "side-effect",
@@ -12393,7 +12592,8 @@
                   "id": "e9e68ebe9e",
                   "t": 1155
                 }
-              ]
+              ],
+              "short": "Her granddaughter recalled bruising after a dose increase. The cause was unclear."
             }
           ],
           "disposition": [
@@ -12501,7 +12701,8 @@
                   "id": "c7aa9ba962",
                   "t": 2035
                 }
-              ]
+              ],
+              "short": "She needed more treatment to control inflammation."
             }
           ],
           "harms": [],
@@ -12558,7 +12759,8 @@
                   "id": "c7aa9ba962",
                   "t": 2038
                 }
-              ]
+              ],
+              "short": "She reported a flare on methotrexate alone."
             }
           ],
           "harms": [],
@@ -12710,7 +12912,8 @@
                   "id": "0b3b13192d",
                   "t": 1582
                 }
-              ]
+              ],
+              "short": "He felt better at first but thought it masked the problem."
             }
           ],
           "harms": [],
@@ -12897,7 +13100,8 @@
                   "id": "1e13973d81",
                   "t": 2200
                 }
-              ]
+              ],
+              "short": "He improved gradually on the combination and later returned to running."
             }
           ],
           "harms": [
@@ -12939,7 +13143,8 @@
                   "id": "1e13973d81",
                   "t": 2200
                 }
-              ]
+              ],
+              "short": "Came off prednisone and continued azathioprine."
             }
           ],
           "stop": "regimen-change",
@@ -13056,7 +13261,8 @@
                   "id": "afaf49d73f",
                   "t": 2254
                 }
-              ]
+              ],
+              "short": "He linked substantial weight gain to prednisone."
             }
           ],
           "disposition": [
@@ -13100,7 +13306,8 @@
                   "id": "675ca4a4d8",
                   "t": 1017
                 }
-              ]
+              ],
+              "short": "He reported no reduction in cardiac inflammation."
             }
           ],
           "harms": [],
@@ -13116,7 +13323,8 @@
                   "id": "675ca4a4d8",
                   "t": 1022
                 }
-              ]
+              ],
+              "short": "Switched to infliximab after insufficient response."
             }
           ],
           "stop": "other",
@@ -13157,7 +13365,8 @@
                   "id": "675ca4a4d8",
                   "t": 1193
                 }
-              ]
+              ],
+              "short": "He recalled apparent remission. Scans initially failed to improve on restarting."
             }
           ],
           "harms": [],
@@ -13181,7 +13390,8 @@
                   "id": "675ca4a4d8",
                   "t": 1197
                 }
-              ]
+              ],
+              "short": "Stopped during apparent remission and restarted after recurrence."
             }
           ],
           "stop": "paused",
@@ -13445,7 +13655,8 @@
                   "id": "624fb5f822",
                   "t": 866
                 }
-              ]
+              ],
+              "short": "She felt things settled down at that point."
             }
           ],
           "harms": [],
@@ -13509,7 +13720,8 @@
                   "id": "624fb5f822",
                   "t": 1915
                 }
-              ]
+              ],
+              "short": "Breathing eased within weeks and she could walk miles again."
             }
           ],
           "harms": [
@@ -13576,7 +13788,8 @@
                   "id": "624fb5f822",
                   "t": 1409
                 }
-              ]
+              ],
+              "short": "Her eyes were quiet. The effect of hydroxychloroquine alone was unclear."
             }
           ],
           "harms": [],
@@ -13699,7 +13912,8 @@
                   "id": "f8ac48aa17",
                   "t": 1487
                 }
-              ]
+              ],
+              "short": "He felt better during the first month."
             }
           ],
           "harms": [
@@ -13729,7 +13943,8 @@
                   "id": "f8ac48aa17",
                   "t": 2133
                 }
-              ]
+              ],
+              "short": "His team planned to take him off steroids after improvement on CellCept."
             }
           ],
           "stop": "not-reported",
@@ -13824,7 +14039,8 @@
                   "id": "f8ac48aa17",
                   "t": 2127
                 }
-              ]
+              ],
+              "short": "He felt well enough for an exercise challenge. No separate lung measurement was reported."
             }
           ],
           "harms": [],
@@ -13944,7 +14160,8 @@
                   "id": "fba5db2041",
                   "t": 2751
                 }
-              ]
+              ],
+              "short": "He felt negative emotions intensified."
             }
           ],
           "disposition": [
@@ -13963,7 +14180,8 @@
                   "id": "fba5db2041",
                   "t": 2121
                 }
-              ]
+              ],
+              "short": "Stopped after an earlier course and restarted during his heart workup."
             }
           ],
           "stop": "paused",
@@ -14016,7 +14234,8 @@
                   "id": "fba5db2041",
                   "t": 1561
                 }
-              ]
+              ],
+              "short": "Stopped after his white blood cell count fell."
             }
           ],
           "stop": "side-effect",
@@ -14150,7 +14369,8 @@
                   "id": "d6077ad974",
                   "t": 1155
                 }
-              ]
+              ],
+              "short": "Her eye pain resolved during the first course."
             }
           ],
           "harms": [
@@ -14192,7 +14412,8 @@
                   "id": "d6077ad974",
                   "t": 3570
                 }
-              ]
+              ],
+              "short": "Paused because of weight gain. Later resumed at a lower dose."
             }
           ],
           "stop": "paused-side-effect",
@@ -14264,7 +14485,8 @@
                   "id": "d6077ad974",
                   "t": 3324
                 }
-              ]
+              ],
+              "short": "Stopped after itching, throat tightness and bruising."
             }
           ],
           "stop": "side-effect",
@@ -14369,7 +14591,8 @@
                   "id": "ccef6aceb7",
                   "t": 2048
                 }
-              ]
+              ],
+              "short": "He was unsure whether his illness improved on its own."
             }
           ],
           "harms": [
@@ -14395,7 +14618,8 @@
                   "id": "ccef6aceb7",
                   "t": 2048
                 }
-              ]
+              ],
+              "short": "Tapered off so doctors could reassess him."
             }
           ],
           "stop": "other",
@@ -14541,7 +14765,8 @@
                   "id": "1061b622e4",
                   "t": 2026
                 }
-              ]
+              ],
+              "short": "Tapered for repeat imaging and later took another course."
             }
           ],
           "stop": "other",
@@ -14601,7 +14826,8 @@
                   "id": "1061b622e4",
                   "t": 1936
                 }
-              ]
+              ],
+              "short": "She felt it was not helping."
             }
           ],
           "harms": [],
@@ -14744,7 +14970,8 @@
                   "id": "5b7ad5a601",
                   "t": 974
                 }
-              ]
+              ],
+              "short": "She reported weight gain while taking prednisone and being bedridden."
             }
           ],
           "disposition": [
@@ -14788,7 +15015,8 @@
                   "id": "5b7ad5a601",
                   "t": 784
                 }
-              ]
+              ],
+              "short": "Neurological symptoms eased. She was unsure how much the drug contributed."
             }
           ],
           "harms": [
@@ -14860,7 +15088,8 @@
                   "id": "0fced406d8",
                   "t": 2341
                 }
-              ]
+              ],
+              "short": "She felt the infusions helped nerve symptoms."
             }
           ],
           "harms": [],
@@ -14905,7 +15134,8 @@
                   "id": "0fced406d8",
                   "t": 1560
                 }
-              ]
+              ],
+              "short": "She found the patches helpful. Severe pain still sometimes meant hospital care."
             }
           ],
           "harms": [],
@@ -14925,7 +15155,8 @@
                   "id": "0fced406d8",
                   "t": 2095
                 }
-              ]
+              ],
+              "short": "Tapered off after the worst pain eased."
             }
           ],
           "stop": "other",
@@ -15058,7 +15289,8 @@
                   "id": "0da892e059",
                   "t": 1590
                 }
-              ]
+              ],
+              "short": "Stopped after hospitalization for diabetic ketoacidosis."
             }
           ],
           "stop": "side-effect",
@@ -15083,7 +15315,8 @@
                   "id": "0da892e059",
                   "t": 1603
                 }
-              ]
+              ],
+              "short": "She felt it helped, without naming an organ change."
             }
           ],
           "harms": [],
@@ -15196,7 +15429,8 @@
                   "id": "e945be5837",
                   "t": 1943
                 }
-              ]
+              ],
+              "short": "Fatigue and breathlessness worsened on his overall regimen before transplant."
             }
           ],
           "harms": [
@@ -15351,7 +15585,8 @@
                   "id": "1efb36f25a",
                   "t": 1275
                 }
-              ]
+              ],
+              "short": "He recalled weight gain and agitation on high doses."
             }
           ],
           "disposition": [
@@ -15451,7 +15686,8 @@
                   "id": "1efb36f25a",
                   "t": 2529
                 }
-              ]
+              ],
+              "short": "Brain involvement was stable or smaller on MRI. He reported stable vision."
             }
           ],
           "harms": [],
@@ -15564,7 +15800,8 @@
                   "id": "829d62089a",
                   "t": 1178
                 }
-              ]
+              ],
+              "short": "She recalled much less inflammation on combined treatment. Fatigue persisted."
             }
           ],
           "harms": [
@@ -15729,7 +15966,8 @@
                   "id": "54465f551e",
                   "t": 1691
                 }
-              ]
+              ],
+              "short": "Scans initially improved, followed by a setback on the maintenance dose."
             }
           ],
           "harms": [
@@ -15763,7 +16001,8 @@
                   "id": "54465f551e",
                   "t": 1709
                 }
-              ]
+              ],
+              "short": "Changed regimens after renewed disease activity."
             }
           ],
           "stop": "regimen-change",
@@ -15788,7 +16027,8 @@
                   "id": "54465f551e",
                   "t": 2090
                 }
-              ]
+              ],
+              "short": "He felt the combination controlled his disease."
             }
           ],
           "harms": [
@@ -15829,7 +16069,8 @@
                   "id": "54465f551e",
                   "t": 2796
                 }
-              ]
+              ],
+              "short": "He felt his heartbeat stayed steady."
             }
           ],
           "harms": [
@@ -15851,7 +16092,8 @@
                   "id": "54465f551e",
                   "t": 2079
                 }
-              ]
+              ],
+              "short": "Stopped after an overactive thyroid."
             }
           ],
           "stop": "side-effect",
@@ -15987,7 +16229,8 @@
                   "id": "e5df6e9caf",
                   "t": 3780
                 }
-              ]
+              ],
+              "short": "Disease activity improved on the regimen but recurred with prednisone reduction."
             }
           ],
           "harms": [
@@ -16081,7 +16324,8 @@
                   "id": "e5df6e9caf",
                   "t": 4039
                 }
-              ]
+              ],
+              "short": "Later scans were clear. He could not tell what explained the change."
             }
           ],
           "harms": [],
@@ -16194,7 +16438,8 @@
                   "id": "09a257106b",
                   "t": 2434
                 }
-              ]
+              ],
+              "short": "She reported symptoms returning with each attempt to stop."
             }
           ],
           "harms": [],
@@ -16392,7 +16637,8 @@
                   "id": "38fa69da12",
                   "t": 2375
                 }
-              ]
+              ],
+              "short": "PET activity fell at first, then inflammation increased again."
             }
           ],
           "harms": [
@@ -16455,7 +16701,8 @@
                   "id": "38fa69da12",
                   "t": 2407
                 }
-              ]
+              ],
+              "short": "Her latest PET still showed more inflammation than her team wanted."
             }
           ],
           "harms": [],
@@ -16591,7 +16838,8 @@
                   "id": "b2512485e5",
                   "t": 1823
                 }
-              ]
+              ],
+              "short": "She recalled needing it again, without naming the returning symptom."
             }
           ],
           "harms": [
@@ -16621,7 +16869,8 @@
                   "id": "b2512485e5",
                   "t": 1833
                 }
-              ]
+              ],
+              "short": "Restarted after a trial off prednisone."
             }
           ],
           "stop": "paused",
@@ -16668,7 +16917,8 @@
                   "id": "b2512485e5",
                   "t": 2354
                 }
-              ]
+              ],
+              "short": "She felt ill for about two days after each dose."
             }
           ],
           "disposition": [
@@ -16683,7 +16933,8 @@
                   "id": "b2512485e5",
                   "t": 1847
                 }
-              ]
+              ],
+              "short": "Stopped and restarted. The reason was unclear."
             }
           ],
           "stop": "paused",
@@ -16709,7 +16960,8 @@
                   "id": "b2512485e5",
                   "t": 2359
                 }
-              ]
+              ],
+              "short": "She usually spent the next day in bed."
             }
           ],
           "disposition": [
@@ -16788,7 +17040,8 @@
                   "id": "40b1519679",
                   "t": 2771
                 }
-              ]
+              ],
+              "short": "Her sister recalled lung disease progressing despite steroids."
             }
           ],
           "harms": [],
@@ -16900,7 +17153,8 @@
                   "id": "b4592f9245",
                   "t": 2421
                 }
-              ]
+              ],
+              "short": "She reported lasting weight gain after repeated steroid courses."
             }
           ],
           "disposition": [
@@ -17074,7 +17328,8 @@
                   "id": "dc6bb36df8",
                   "t": 1850
                 }
-              ]
+              ],
+              "short": "She said it did not help her lungs."
             }
           ],
           "harms": [
@@ -17104,7 +17359,8 @@
                   "id": "dc6bb36df8",
                   "t": 1790
                 }
-              ]
+              ],
+              "short": "Switched to an inhaled steroid after poor response and side effects."
             }
           ],
           "stop": "other",
@@ -17133,7 +17389,8 @@
                   "id": "dc6bb36df8",
                   "t": 1831
                 }
-              ]
+              ],
+              "short": "She breathed more deeply and slept again as wheezing and cough eased."
             }
           ],
           "harms": [],
@@ -17234,7 +17491,8 @@
                   "id": "0005f5b36c",
                   "t": 2041
                 }
-              ]
+              ],
+              "short": "She reported relief of joint symptoms."
             }
           ],
           "harms": [
@@ -17264,7 +17522,8 @@
                   "id": "0005f5b36c",
                   "t": 2104
                 }
-              ]
+              ],
+              "short": "Took a break after improvement and concern about prolonged use."
             }
           ],
           "stop": "other",
@@ -17302,7 +17561,8 @@
                   "id": "0005f5b36c",
                   "t": 2023
                 }
-              ]
+              ],
+              "short": "Tablets worsened bowel symptoms. Injections left her ill for several days."
             }
           ],
           "disposition": [
@@ -17358,7 +17618,8 @@
                   "id": "0005f5b36c",
                   "t": 2258
                 }
-              ]
+              ],
+              "short": "Stopped when respiratory infections developed."
             }
           ],
           "stop": "side-effect",
@@ -17383,7 +17644,8 @@
                   "id": "0005f5b36c",
                   "t": 2300
                 }
-              ]
+              ],
+              "short": "Breathlessness persisted."
             }
           ],
           "harms": [],
@@ -17521,7 +17783,8 @@
                   "id": "f935df4949",
                   "t": 1726
                 }
-              ]
+              ],
+              "short": "She reported a rapid response but did not name a rhythm or scan change."
             }
           ],
           "harms": [],
@@ -17567,7 +17830,8 @@
                   "id": "f935df4949",
                   "t": 1748
                 }
-              ]
+              ],
+              "short": "She reported gastrointestinal symptoms on the initial formulation."
             }
           ],
           "disposition": [
@@ -17691,7 +17955,8 @@
                   "id": "11fe8f2c38",
                   "t": 1696
                 }
-              ]
+              ],
+              "short": "Felt too sick to continue. Her doctors also had infection concerns."
             }
           ],
           "stop": "side-effect",
@@ -17718,7 +17983,8 @@
                   "id": "11fe8f2c38",
                   "t": 1700
                 }
-              ]
+              ],
+              "short": "Stopped when insurance coverage ended."
             }
           ],
           "stop": "other",
@@ -17825,7 +18091,8 @@
                   "id": "4566f121f6",
                   "t": 2174
                 }
-              ]
+              ],
+              "short": "He repeatedly felt worse while trying to stop."
             }
           ],
           "harms": [
@@ -17884,7 +18151,8 @@
                   "id": "4566f121f6",
                   "t": 2202
                 }
-              ]
+              ],
+              "short": "He reduced prednisone, with no separate methotrexate benefit identified."
             }
           ],
           "harms": [],
@@ -18046,7 +18314,8 @@
                   "id": "c8ae056cb4",
                   "t": 1643
                 }
-              ]
+              ],
+              "short": "Heart failure developed. He wondered if damage predated treatment."
             }
           ],
           "harms": [],
@@ -18073,7 +18342,8 @@
                   "id": "c8ae056cb4",
                   "t": 3120
                 }
-              ]
+              ],
+              "short": "He felt it helped, though arrhythmias remained hard to control."
             }
           ],
           "harms": [],
@@ -18176,7 +18446,8 @@
                   "id": "8beeee8ae7",
                   "t": 1302
                 }
-              ]
+              ],
+              "short": "She associated weak bones with long-term prednisone."
             }
           ],
           "disposition": [
@@ -18282,7 +18553,8 @@
                   "id": "6d1babd0c8",
                   "t": 2521
                 }
-              ]
+              ],
+              "short": "He reported less cardiac inflammation while also receiving other care."
             }
           ],
           "harms": [
@@ -18467,7 +18739,8 @@
                   "id": "ab1becb962",
                   "t": 2533
                 }
-              ]
+              ],
+              "short": "She felt her progress plateaued on a later low dose."
             }
           ],
           "harms": [
@@ -18543,7 +18816,8 @@
                   "id": "ab1becb962",
                   "t": 2480
                 }
-              ]
+              ],
+              "short": "She said her physician judged it unsuccessful for cardiac disease."
             }
           ],
           "harms": [],
@@ -18559,7 +18833,8 @@
                   "id": "ab1becb962",
                   "t": 2507
                 }
-              ]
+              ],
+              "short": "Returned to prednisone after poor response."
             }
           ],
           "stop": "other",
@@ -18592,7 +18867,8 @@
                   "id": "ab1becb962",
                   "t": 2674
                 }
-              ]
+              ],
+              "short": "She felt better overall. Hills and long hikes remained difficult."
             }
           ],
           "harms": [],
@@ -18639,7 +18915,8 @@
                   "id": "ab1becb962",
                   "t": 2367
                 }
-              ]
+              ],
+              "short": "She described taking it for six years. Her reason for stopping was unclear."
             }
           ],
           "stop": "not-reported",
@@ -18729,7 +19006,8 @@
                   "id": "8c09b9f397",
                   "t": 1591
                 }
-              ]
+              ],
+              "short": "Flares recurred and lung function declined despite repeated courses."
             }
           ],
           "harms": [
@@ -18763,7 +19041,8 @@
                   "id": "1b8f2681d9",
                   "t": 1994
                 }
-              ]
+              ],
+              "short": "Paused because anger strained relationships. Restarted after a flare."
             }
           ],
           "stop": "paused-side-effect",
@@ -18815,7 +19094,8 @@
                   "id": "1b8f2681d9",
                   "t": 2004
                 }
-              ]
+              ],
+              "short": "He felt it helped a little. Lung disease remained inadequately controlled."
             }
           ],
           "harms": [],
@@ -18846,7 +19126,8 @@
                   "id": "8c09b9f397",
                   "t": 2568
                 }
-              ]
+              ],
+              "short": "He thought it slowed worsening. He gave no lung-function result."
             }
           ],
           "harms": [],
@@ -18914,7 +19195,8 @@
                   "id": "8c09b9f397",
                   "t": 2695
                 }
-              ]
+              ],
+              "short": "He reported fewer coughing spells."
             }
           ],
           "harms": [],
