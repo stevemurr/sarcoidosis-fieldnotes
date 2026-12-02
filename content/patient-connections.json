@@ -423,5 +423,1398 @@
       }
     ],
     "reading": "dust-exposure-tasks-and-timing"
+  },
+  {
+    "id": "nodes-and-spinal-uncertainty",
+    "title": "What could a lymph node tell two people about symptoms involving the spinal cord?",
+    "ends": [
+      {
+        "patient": "adam-bernardi",
+        "step": "diagnosis-1",
+        "text": "Adam said a neck node that lit up on PET was removed. It showed no sarcoidosis, leaving his doctors with a working diagnosis by exclusion.",
+        "refs": [
+          {
+            "id": "15bcd0c88d",
+            "t": 980
+          },
+          {
+            "id": "15bcd0c88d",
+            "t": 1012
+          },
+          {
+            "id": "15bcd0c88d",
+            "t": 1746
+          },
+          {
+            "id": "15bcd0c88d",
+            "t": 1762
+          }
+        ]
+      },
+      {
+        "patient": "lisa-pflug",
+        "step": "diagnosis-1",
+        "text": "Lisa said a chest-node biopsy confirmed pulmonary sarcoidosis. Her doctors considered the spinal disease probable neurosarcoidosis.",
+        "refs": [
+          {
+            "id": "49d5efceb6",
+            "t": 1131
+          },
+          {
+            "id": "49d5efceb6",
+            "t": 1289
+          },
+          {
+            "id": "49d5efceb6",
+            "t": 1316
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sampling-after-negative-bronchoscopy",
+    "title": "What happened when the first lung samples gave no diagnosis?",
+    "ends": [
+      {
+        "patient": "bob-gross",
+        "step": "diagnosis-1",
+        "text": "Bob recalled four small samples taken during one bronchoscopy. They came back negative. His doctors immediately scheduled a mediastinoscopy, and he said the larger sample established respiratory sarcoidosis.",
+        "refs": [
+          {
+            "id": "a473561b46",
+            "t": 1303
+          },
+          {
+            "id": "a473561b46",
+            "t": 1328
+          }
+        ]
+      },
+      {
+        "patient": "dan-keota",
+        "step": "diagnosis-1",
+        "text": "Dan recalled about a year from hospitalization to diagnosis. His team suspected sarcoidosis after the second lung biopsy and confirmed it on the fourth.",
+        "refs": [
+          {
+            "id": "4eb9f63791",
+            "t": 757
+          },
+          {
+            "id": "4eb9f63791",
+            "t": 792
+          },
+          {
+            "id": "4eb9f63791",
+            "t": 836
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heart-biopsy-different-answers",
+    "title": "What did a heart biopsy settle for each patient?",
+    "ends": [
+      {
+        "patient": "tracy-bawtinheimer",
+        "step": "diagnosis-1",
+        "text": "Tracy said an MRI led her team to biopsy her heart. She recalled that the biopsy confirmed cardiac sarcoidosis.",
+        "refs": [
+          {
+            "id": "ab1becb962",
+            "t": 1739
+          },
+          {
+            "id": "ab1becb962",
+            "t": 1747
+          }
+        ]
+      },
+      {
+        "patient": "susan-smith",
+        "step": "diagnosis-1",
+        "text": "Susan said her heart biopsy did not establish sarcoidosis. She described inflammation and scarring on her heart scan.",
+        "refs": [
+          {
+            "id": "f935df4949",
+            "t": 1627
+          },
+          {
+            "id": "f935df4949",
+            "t": 1682
+          }
+        ]
+      }
+    ],
+    "reading": "heart-symptoms-biopsy-elsewhere"
+  },
+  {
+    "id": "cycling-records-opposite-pulses",
+    "title": "What changed when two cyclists compared their heart rates with their own usual numbers?",
+    "ends": [
+      {
+        "patient": "andy-lacher",
+        "step": "symptoms-1",
+        "text": "Andy noticed a pulse above 200 during a familiar ride at his usual effort. It stayed high after stopping. The emergency department diagnosed atrial flutter.",
+        "refs": [
+          {
+            "id": "f1a01d1799",
+            "t": 736
+          },
+          {
+            "id": "f1a01d1799",
+            "t": 754
+          },
+          {
+            "id": "f1a01d1799",
+            "t": 775
+          }
+        ]
+      },
+      {
+        "patient": "tony-haskel",
+        "step": "symptoms-1",
+        "text": "Tony’s watch flagged a pulse below 40 while resting or sleeping. On training rides, he could see his declining performance in his Strava history and had to stop for fatigue and dizziness.",
+        "refs": [
+          {
+            "id": "a116549ddc",
+            "t": 1050
+          },
+          {
+            "id": "a116549ddc",
+            "t": 1058
+          },
+          {
+            "id": "a116549ddc",
+            "t": 1149
+          },
+          {
+            "id": "a116549ddc",
+            "t": 1158
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lung-cancer-and-granulomas",
+    "title": "What did lung tissue reveal when cancer was suspected?",
+    "ends": [
+      {
+        "patient": "betsy-bennett",
+        "step": "diagnosis-1",
+        "text": "Betsy’s biopsy showed lung cancer. After surgery, she noticed noncaseating granulomas in the pathology report. Her surgeon said they probably indicated sarcoidosis and would complicate future lung surveillance.",
+        "refs": [
+          {
+            "id": "39baf7b374",
+            "t": 725
+          },
+          {
+            "id": "39baf7b374",
+            "t": 749
+          },
+          {
+            "id": "39baf7b374",
+            "t": 774
+          },
+          {
+            "id": "39baf7b374",
+            "t": 782
+          }
+        ]
+      },
+      {
+        "patient": "frank-rivera",
+        "step": "diagnosis-1",
+        "text": "Frank described an earlier lung cancer diagnosis. When imaging for stomach problems again showed lung spots, a 2011 biopsy led his doctor to diagnose sarcoidosis.",
+        "refs": [
+          {
+            "id": "e608f8ec68",
+            "t": 606
+          },
+          {
+            "id": "e608f8ec68",
+            "t": 626
+          },
+          {
+            "id": "e608f8ec68",
+            "t": 658
+          },
+          {
+            "id": "e608f8ec68",
+            "t": 671
+          }
+        ]
+      }
+    ],
+    "note": "Frank recalled the earlier cancer diagnosis retrospectively. The episode supplies his account of the later biopsy."
+  },
+  {
+    "id": "tissue-from-hand-and-larynx",
+    "title": "When the first tissue clue came from a finger or a vocal cord, what happened next?",
+    "ends": [
+      {
+        "patient": "kevin-mcdevitt",
+        "step": "diagnosis-1",
+        "text": "Tissue from Kevin’s ring-finger tendon sheath twice pointed to possible sarcoidosis. He said his pulmonologist then obtained confirmation through bronchoscopy.",
+        "refs": [
+          {
+            "id": "3eaed9c582",
+            "t": 1248
+          },
+          {
+            "id": "3eaed9c582",
+            "t": 1285
+          },
+          {
+            "id": "3eaed9c582",
+            "t": 1299
+          },
+          {
+            "id": "3eaed9c582",
+            "t": 1326
+          }
+        ]
+      },
+      {
+        "patient": "erica-courtenay-mann",
+        "step": "diagnosis-1",
+        "text": "Erica said a specialist found growths on her vocal cord after a referral for neck swelling. The removed tissue brought her sarcoidosis diagnosis.",
+        "refs": [
+          {
+            "id": "ca5e8b0bea",
+            "t": 1131
+          },
+          {
+            "id": "ca5e8b0bea",
+            "t": 1196
+          },
+          {
+            "id": "ca5e8b0bea",
+            "t": 1215
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "incidental-chest-findings-different-symptom-histories",
+    "title": "What did scans ordered for other reasons uncover in the chest?",
+    "ends": [
+      {
+        "patient": "andrea-maione",
+        "step": "diagnosis-1",
+        "text": "Andrea’s breast MRI, obtained because of family cancer history, revealed enlarged chest lymph nodes. Mediastinoscopy led to the diagnosis before she had breathing or joint symptoms.",
+        "refs": [
+          {
+            "id": "509f8ed9f7",
+            "t": 772
+          },
+          {
+            "id": "509f8ed9f7",
+            "t": 788
+          },
+          {
+            "id": "509f8ed9f7",
+            "t": 826
+          }
+        ]
+      },
+      {
+        "patient": "mathew-hall",
+        "step": "diagnosis-1",
+        "text": "Mathew had experienced breathing trouble for years when an emergency abdominal CT caught nodules and scarring at the lung bases. A chest CT and biopsy followed, and he reported granulomas.",
+        "refs": [
+          {
+            "id": "f8ac48aa17",
+            "t": 1073
+          },
+          {
+            "id": "f8ac48aa17",
+            "t": 1285
+          },
+          {
+            "id": "f8ac48aa17",
+            "t": 1341
+          },
+          {
+            "id": "f8ac48aa17",
+            "t": 1383
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "specialists-revisited-earlier-material",
+    "title": "What changed when a specialist revisited material from an earlier workup?",
+    "ends": [
+      {
+        "patient": "ryan-norenberg",
+        "step": "diagnosis-1",
+        "text": "Ryan’s local biopsy was reported negative. He said a referral center obtained the same specimen, reviewed it, and gave him a clinical diagnosis of sarcoidosis.",
+        "refs": [
+          {
+            "id": "e5df6e9caf",
+            "t": 1700
+          },
+          {
+            "id": "e5df6e9caf",
+            "t": 1930
+          },
+          {
+            "id": "e5df6e9caf",
+            "t": 1949
+          }
+        ]
+      },
+      {
+        "patient": "dan-frank",
+        "step": "diagnosis-1",
+        "text": "Dan brought old chest X-ray films to a specialist visit. He recalled the specialist reviewing those films and affirming a diagnosis that had been tentative for years.",
+        "refs": [
+          {
+            "id": "1f7e060f16",
+            "t": 1256
+          },
+          {
+            "id": "1f7e060f16",
+            "t": 1718
+          },
+          {
+            "id": "1f7e060f16",
+            "t": 1737
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bloating-spleen-heart-workups",
+    "title": "Where the workup went after two patients noticed bloating",
+    "ends": [
+      {
+        "patient": "sam-wassel",
+        "step": "symptoms-1",
+        "text": "Sam described bloating, abdominal pressure and nausea that initially coincided with her menstrual cycle. Scans found liver, spleen and lung lesions. She said a spleen biopsy showed a noncaseating granuloma.",
+        "refs": [
+          {
+            "id": "09a257106b",
+            "t": 1568
+          },
+          {
+            "id": "09a257106b",
+            "t": 1572
+          },
+          {
+            "id": "09a257106b",
+            "t": 1650
+          },
+          {
+            "id": "09a257106b",
+            "t": 1685
+          }
+        ]
+      },
+      {
+        "patient": "tracy-bawtinheimer",
+        "step": "symptoms-1",
+        "text": "Tracy recalled feeling unusually bloated and short of breath on vacation. By another trip she needed extra breaks hiking. She said a cardiac MRI prompted a heart biopsy that confirmed cardiac sarcoidosis, her only known site.",
+        "refs": [
+          {
+            "id": "ab1becb962",
+            "t": 878
+          },
+          {
+            "id": "ab1becb962",
+            "t": 899
+          },
+          {
+            "id": "ab1becb962",
+            "t": 916
+          },
+          {
+            "id": "ab1becb962",
+            "t": 1739
+          }
+        ]
+      }
+    ],
+    "note": "The biopsy sites are known. What caused the bloating remains open in both accounts."
+  },
+  {
+    "id": "walking-muscle-spinal-cord",
+    "title": "Leg weakness and falls led to different tissue findings",
+    "ends": [
+      {
+        "patient": "c-ann-scott",
+        "step": "organs-2",
+        "text": "After a pulmonary sarcoidosis diagnosis, C. Ann reported leg weakness that was initially treated as arthritis. She said a thigh-muscle biopsy and other tests later identified muscular sarcoidosis.",
+        "refs": [
+          {
+            "id": "6681329208",
+            "t": 1839
+          },
+          {
+            "id": "6681329208",
+            "t": 1854
+          },
+          {
+            "id": "6681329208",
+            "t": 1861
+          },
+          {
+            "id": "6681329208",
+            "t": 2904
+          }
+        ]
+      },
+      {
+        "patient": "andrena-johnson",
+        "step": "organs-1",
+        "text": "Andrena recalled lower-back pain, a limp and falling on the film set where she was directing. She said a lymph-node biopsy established sarcoidosis and that her team described changes along the length of her spinal cord on imaging.",
+        "refs": [
+          {
+            "id": "5cd7a7f404",
+            "t": 616
+          },
+          {
+            "id": "5cd7a7f404",
+            "t": 634
+          },
+          {
+            "id": "5cd7a7f404",
+            "t": 738
+          },
+          {
+            "id": "5cd7a7f404",
+            "t": 781
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vision-change-eye-neurological-course",
+    "title": "After vision changed, what else did the workup reveal?",
+    "ends": [
+      {
+        "patient": "john-martin",
+        "step": "organs-1",
+        "text": "John saw floaters and bright spots. A retina specialist described a large lesion near the optic nerve. John said it could not be biopsied there, and a subsequent CT showed abnormalities in his lungs.",
+        "refs": [
+          {
+            "id": "27f71189aa",
+            "t": 974
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1147
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1152
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1231
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1244
+          }
+        ]
+      },
+      {
+        "patient": "della-washington",
+        "step": "organs-1",
+        "text": "In a written account read on air, Della said she lost sight in her left eye when she was diagnosed with neurosarcoidosis. Within weeks she lost use of her left limbs, which she attributed to disease in her brain.",
+        "refs": [
+          {
+            "id": "7f3a27fe50",
+            "t": 3898
+          },
+          {
+            "id": "7f3a27fe50",
+            "t": 3900
+          },
+          {
+            "id": "7f3a27fe50",
+            "t": 3914
+          }
+        ]
+      }
+    ],
+    "note": "The anatomical cause of Della’s vision loss is unclear in her account."
+  },
+  {
+    "id": "kidney-biopsy-granulomas-scarring",
+    "title": "What a kidney biopsy added to two patients’ stories",
+    "ends": [
+      {
+        "patient": "amy-cobb",
+        "step": "organs-3",
+        "text": "Amy said her biopsy showed glomerulosclerosis, or kidney scarring. Her nephrologist told her that damage had already occurred and the disease was inactive in her kidneys at that point.",
+        "refs": [
+          {
+            "id": "b3e477a864",
+            "t": 1232
+          },
+          {
+            "id": "b3e477a864",
+            "t": 1244
+          },
+          {
+            "id": "b3e477a864",
+            "t": 1249
+          },
+          {
+            "id": "b3e477a864",
+            "t": 1253
+          }
+        ]
+      },
+      {
+        "patient": "joe-mccorry",
+        "step": "organs-2",
+        "text": "Joe recalled feeling lethargic, followed by abnormal kidney blood tests and an ultrasound. He said a kidney biopsy showed granulomas and he restarted prednisone.",
+        "refs": [
+          {
+            "id": "3e9bdbf28a",
+            "t": 655
+          },
+          {
+            "id": "3e9bdbf28a",
+            "t": 668
+          },
+          {
+            "id": "3e9bdbf28a",
+            "t": 690
+          },
+          {
+            "id": "3e9bdbf28a",
+            "t": 714
+          },
+          {
+            "id": "3e9bdbf28a",
+            "t": 718
+          }
+        ]
+      }
+    ],
+    "note": "Amy’s account leaves the cause of her scarring open."
+  },
+  {
+    "id": "lung-function-noticed-unnoticed",
+    "title": "How a change in lung function showed up in daily life",
+    "ends": [
+      {
+        "patient": "calvin-harris",
+        "step": "organs-1",
+        "text": "Calvin recalled an abnormal chest X-ray while his breathing felt ordinary. Later pulmonary function tests showed a decline between measurements that he said he still could not feel.",
+        "refs": [
+          {
+            "id": "d2b93f7cba",
+            "t": 929
+          },
+          {
+            "id": "d2b93f7cba",
+            "t": 935
+          },
+          {
+            "id": "d2b93f7cba",
+            "t": 948
+          },
+          {
+            "id": "d2b93f7cba",
+            "t": 1189
+          },
+          {
+            "id": "d2b93f7cba",
+            "t": 1207
+          }
+        ]
+      },
+      {
+        "patient": "juliet-coffer",
+        "step": "organs-1",
+        "text": "Juliet described gas transfer falling by half over seven years. She could see her oxygen reading drop on standing. Without supplemental oxygen, walking a few metres to the kitchen left her breathless and lightheaded.",
+        "refs": [
+          {
+            "id": "9272c13fdb",
+            "t": 853
+          },
+          {
+            "id": "9272c13fdb",
+            "t": 860
+          },
+          {
+            "id": "9272c13fdb",
+            "t": 868
+          },
+          {
+            "id": "9272c13fdb",
+            "t": 902
+          },
+          {
+            "id": "9272c13fdb",
+            "t": 910
+          },
+          {
+            "id": "9272c13fdb",
+            "t": 916
+          }
+        ]
+      }
+    ],
+    "note": "The patients described different lung tests. Juliet also reported pulmonary hypertension."
+  },
+  {
+    "id": "salivary-gland-facial-swelling-light-sensitivity",
+    "title": "When the salivary glands supplied a clue",
+    "ends": [
+      {
+        "patient": "perry-montoya",
+        "step": "organs-1",
+        "text": "Perry described sudden, painful swelling on both sides of his face and a fever. His visibly enlarged parotid glands helped raise the question of sarcoidosis. He said chest X-rays also showed numerous lung nodules.",
+        "refs": [
+          {
+            "id": "ccef6aceb7",
+            "t": 975
+          },
+          {
+            "id": "ccef6aceb7",
+            "t": 996
+          },
+          {
+            "id": "ccef6aceb7",
+            "t": 1022
+          },
+          {
+            "id": "ccef6aceb7",
+            "t": 1028
+          }
+        ]
+      },
+      {
+        "patient": "jenise-bermudez",
+        "step": "organs-1",
+        "text": "In her account read on air, Jenise remembered worsening headaches and covering her eyes against the hospital lights. She wrote that finding salivary-gland granulomas helped her clinicians reach a diagnosis of ocular and glandular sarcoidosis.",
+        "refs": [
+          {
+            "id": "7f3a27fe50",
+            "t": 3981
+          },
+          {
+            "id": "7f3a27fe50",
+            "t": 4019
+          },
+          {
+            "id": "7f3a27fe50",
+            "t": 4035
+          },
+          {
+            "id": "7f3a27fe50",
+            "t": 4041
+          },
+          {
+            "id": "7f3a27fe50",
+            "t": 4059
+          }
+        ]
+      }
+    ],
+    "note": "Jenise’s account leaves the gland and the sampling method unspecified. Perry described examination and imaging findings."
+  },
+  {
+    "id": "hair-loss-leflunomide-switch",
+    "title": "How did hair loss lead one person to start leflunomide and another to stop it?",
+    "ends": [
+      {
+        "patient": "leeanne-west",
+        "step": "med-leflunomide",
+        "text": "Leeanne lost most of her hair and felt no better on methotrexate. After switching to leflunomide, she said she needed prednisone only during flares.",
+        "refs": [
+          {
+            "id": "11c9d6d821",
+            "t": 1531
+          },
+          {
+            "id": "11c9d6d821",
+            "t": 1548
+          },
+          {
+            "id": "11c9d6d821",
+            "t": 1622
+          }
+        ]
+      },
+      {
+        "patient": "kimberly-cleary",
+        "step": "med-leflunomide",
+        "text": "Kimberly was still coughing on leflunomide and prednisone. She thought there might have been slight relief, but attributed hair loss to leflunomide and switched to azathioprine alongside Humira.",
+        "refs": [
+          {
+            "id": "d074725ddd",
+            "t": 1625
+          },
+          {
+            "id": "d074725ddd",
+            "t": 1636
+          },
+          {
+            "id": "d074725ddd",
+            "t": 1990
+          },
+          {
+            "id": "d074725ddd",
+            "t": 2010
+          }
+        ]
+      }
+    ],
+    "reading": "leflunomide"
+  },
+  {
+    "id": "coverage-interrupts-an-established-treatment",
+    "title": "What happened when insurance interrupted a treatment already underway?",
+    "ends": [
+      {
+        "patient": "susie-torres",
+        "step": "med-intravenous-immunoglobulin-gamunex-c",
+        "text": "Susie received IVIG for about five months before her insurer declined further coverage. She said liver problems and frequent infections had already limited her other treatment options.",
+        "refs": [
+          {
+            "id": "11fe8f2c38",
+            "t": 1679
+          },
+          {
+            "id": "11fe8f2c38",
+            "t": 1696
+          },
+          {
+            "id": "11fe8f2c38",
+            "t": 1700
+          }
+        ]
+      },
+      {
+        "patient": "john-carlin",
+        "step": "med-adalimumab-humira-and-biosimilar",
+        "text": "John ran out of adalimumab during a coverage dispute and continued azathioprine. In a later episode he reported receiving the approved biosimilar, and later confirmed he was taking it.",
+        "refs": [
+          {
+            "id": "a86f03aad7",
+            "t": 557
+          },
+          {
+            "id": "dc6bb36df8",
+            "t": 1048
+          },
+          {
+            "id": "82ea8c0a75",
+            "t": 871
+          }
+        ]
+      }
+    ],
+    "reading": "ivig",
+    "note": "Susie’s account leaves her response to IVIG open. John continued azathioprine during the coverage gap."
+  },
+  {
+    "id": "blood-sugar-ended-prednisone",
+    "title": "When did blood sugar problems take prednisone off the table?",
+    "ends": [
+      {
+        "patient": "regina-gordon",
+        "step": "med-prednisone",
+        "text": "Regina said diabetic ketoacidosis led to a three-week hospitalization and ended her years of steroid treatment in 2019. She linked the episode to steroids and recalled taking prednisone for painful mouth lesions.",
+        "refs": [
+          {
+            "id": "0da892e059",
+            "t": 1536
+          },
+          {
+            "id": "0da892e059",
+            "t": 1551
+          },
+          {
+            "id": "0da892e059",
+            "t": 1560
+          },
+          {
+            "id": "0da892e059",
+            "t": 1590
+          }
+        ]
+      },
+      {
+        "patient": "bobby-whaley",
+        "step": "med-prednisone-also-received-dexamethasone",
+        "text": "Bobby’s wife, Amy, said his blood sugar meant prednisone was no longer an option. She recalled that his team suspected prolonged exposure to prednisone and dexamethasone had contributed to his ongoing need for insulin.",
+        "refs": [
+          {
+            "id": "b275775a79",
+            "t": 1473
+          },
+          {
+            "id": "b275775a79",
+            "t": 1806
+          },
+          {
+            "id": "b275775a79",
+            "t": 1818
+          }
+        ]
+      }
+    ],
+    "reading": "prednisone",
+    "note": "Regina gave her own attribution. Amy described the team’s suspicion about two steroids Bobby had taken."
+  },
+  {
+    "id": "medication-hold-while-investigating-blood-counts",
+    "title": "What did a medication hold mean when blood counts changed?",
+    "ends": [
+      {
+        "patient": "lisa-pflug",
+        "step": "med-oral-prednisone-with-methotrexate",
+        "text": "Lisa said methotrexate was interrupted when she developed hemolytic anemia. She recalled that her team identified a preventive antibiotic as the cause and that her red blood cell count began to recover after it was stopped.",
+        "refs": [
+          {
+            "id": "49d5efceb6",
+            "t": 1535
+          },
+          {
+            "id": "49d5efceb6",
+            "t": 1543
+          },
+          {
+            "id": "49d5efceb6",
+            "t": 1550
+          },
+          {
+            "id": "49d5efceb6",
+            "t": 1559
+          }
+        ]
+      },
+      {
+        "patient": "lindsay-lawrence",
+        "step": "med-azathioprine",
+        "text": "Lindsay was taking azathioprine. During a hospital stay for cardiac testing, her team found low blood counts and held her medications while they investigated whether treatment explained the abnormal results.",
+        "refs": [
+          {
+            "id": "a86f03aad7",
+            "t": 1436
+          },
+          {
+            "id": "a86f03aad7",
+            "t": 1555
+          },
+          {
+            "id": "a86f03aad7",
+            "t": 1563
+          },
+          {
+            "id": "a86f03aad7",
+            "t": 1589
+          }
+        ]
+      }
+    ],
+    "reading": "preventive-antibiotic"
+  },
+  {
+    "id": "neurological-inflammation-and-everyday-recovery",
+    "title": "How much did daily life change when neurological inflammation improved?",
+    "ends": [
+      {
+        "patient": "robin-goble",
+        "step": "med-systemic-steroids-mycophenolate-and-infliximab",
+        "text": "Robin said her neurologist estimated that more than 95% of the inflammation had cleared after steroids, mycophenolate and infliximab. Fatigue and vertigo persisted, and activities such as cycling remained difficult.",
+        "refs": [
+          {
+            "id": "829d62089a",
+            "t": 1105
+          },
+          {
+            "id": "829d62089a",
+            "t": 1123
+          },
+          {
+            "id": "829d62089a",
+            "t": 1163
+          },
+          {
+            "id": "829d62089a",
+            "t": 1178
+          }
+        ]
+      },
+      {
+        "patient": "laura-runge-gordon",
+        "step": "med-iv-corticosteroids-followed-by-oral-prednisone",
+        "text": "Laura recalled her neurologist saying her scans were at their best. She still felt terrible and saw little change in her symptoms while taking prednisone and other medicines.",
+        "refs": [
+          {
+            "id": "55f558ccd1",
+            "t": 3539
+          },
+          {
+            "id": "55f558ccd1",
+            "t": 3581
+          },
+          {
+            "id": "55f558ccd1",
+            "t": 3590
+          },
+          {
+            "id": "55f558ccd1",
+            "t": 3599
+          }
+        ]
+      }
+    ],
+    "reading": "rehabilitation-and-valued-activities",
+    "note": "Both women took several medicines. Robin reported her neurologist’s estimate of improvement without a specific test result."
+  },
+  {
+    "id": "infliximab-initial-and-later-heart-response",
+    "title": "What happened after infliximab initially helped two people with cardiac sarcoidosis?",
+    "ends": [
+      {
+        "patient": "mark-steier",
+        "step": "med-infliximab",
+        "text": "Mark stopped treatment after his doctors thought his cardiac inflammation had gone into remission. When inflammation returned, he restarted infliximab. Two subsequent sets of scans showed no improvement, and his infusion schedule changed.",
+        "refs": [
+          {
+            "id": "675ca4a4d8",
+            "t": 1044
+          },
+          {
+            "id": "675ca4a4d8",
+            "t": 1146
+          },
+          {
+            "id": "675ca4a4d8",
+            "t": 1165
+          },
+          {
+            "id": "675ca4a4d8",
+            "t": 1183
+          },
+          {
+            "id": "675ca4a4d8",
+            "t": 1197
+          }
+        ]
+      },
+      {
+        "patient": "janet-mockovciak",
+        "step": "med-infliximab-remicade-and-inflectra",
+        "text": "Janet credited infliximab with improving her cardiac sarcoidosis. In a later interview she said the benefit had worn off, she had developed antibodies, and she stopped infliximab and moved to adalimumab.",
+        "refs": [
+          {
+            "id": "131b4e09d3",
+            "t": 3057
+          },
+          {
+            "id": "92e1b016db",
+            "t": 876
+          },
+          {
+            "id": "92e1b016db",
+            "t": 910
+          }
+        ]
+      }
+    ],
+    "reading": "infliximab",
+    "note": "Janet reported developing antibodies. The reason for Mark’s change in response remains open."
+  },
+  {
+    "id": "pulmonary-steroid-pause-and-cough-recurrence",
+    "title": "How did two people decide whether to take more prednisone for lung disease?",
+    "ends": [
+      {
+        "patient": "brett-wittner",
+        "step": "med-prednisone",
+        "text": "Brett said prednisone impaired his concentration at work and caused rapid weight gain. He and his pulmonologist paused treatment and arranged repeat CT scans. He later described taking methotrexate after a scan showed worsening lung findings.",
+        "refs": [
+          {
+            "id": "04f3e81137",
+            "t": 2164
+          },
+          {
+            "id": "04f3e81137",
+            "t": 2180
+          },
+          {
+            "id": "04f3e81137",
+            "t": 2198
+          },
+          {
+            "id": "04f3e81137",
+            "t": 2253
+          },
+          {
+            "id": "04f3e81137",
+            "t": 2263
+          }
+        ]
+      },
+      {
+        "patient": "karen-coleman",
+        "step": "med-prednisone",
+        "text": "Karen’s cough returned during her prednisone taper and again after she came off it. When offered another course, she declined, citing side effects that included tremor and weight gain.",
+        "refs": [
+          {
+            "id": "680209344e",
+            "t": 1673
+          },
+          {
+            "id": "680209344e",
+            "t": 1682
+          },
+          {
+            "id": "680209344e",
+            "t": 1698
+          },
+          {
+            "id": "680209344e",
+            "t": 1724
+          }
+        ]
+      }
+    ],
+    "reading": "after-prednisone-is-reduced"
+  },
+  {
+    "id": "mycophenolate-changing-formulation-or-stopping",
+    "title": "When mycophenolate was hard to tolerate, what changed next?",
+    "ends": [
+      {
+        "patient": "susan-smith",
+        "step": "med-mycophenolate-then-an-alternative-formulation-myfortic",
+        "text": "Susan developed gastrointestinal symptoms on mycophenolate. Her team changed her to Myfortic, a different formulation, in hopes it would be easier on her stomach.",
+        "refs": [
+          {
+            "id": "f935df4949",
+            "t": 1739
+          },
+          {
+            "id": "f935df4949",
+            "t": 1748
+          },
+          {
+            "id": "f935df4949",
+            "t": 1756
+          }
+        ]
+      },
+      {
+        "patient": "john-martin",
+        "step": "med-mycophenolate-mofetil-cellcept",
+        "text": "John described about a year on CellCept and a separate trial of methotrexate. For him, neither delivered enough benefit to justify its side effects, so he returned to prednisone.",
+        "refs": [
+          {
+            "id": "27f71189aa",
+            "t": 1661
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1669
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1671
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1677
+          }
+        ]
+      }
+    ],
+    "reading": "mycophenolate",
+    "note": "John left the side effects unspecified. Susan’s account ends with the change of formulation."
+  },
+  {
+    "id": "yard-spray-and-orchard-visit",
+    "title": "How did pesticides enter two patients’ accounts?",
+    "ends": [
+      {
+        "patient": "rebecca-stanfel",
+        "step": "exposure-1",
+        "text": "Rebecca recalled accidentally spraying herself with insecticide in her yard. After diagnosis, she wondered about that incident and about attending high school near oil refineries. The timing of the spray relative to her first symptoms was unclear.",
+        "refs": [
+          {
+            "id": "5b7ad5a601",
+            "t": 3025
+          },
+          {
+            "id": "5b7ad5a601",
+            "t": 3027
+          },
+          {
+            "id": "5b7ad5a601",
+            "t": 3033
+          },
+          {
+            "id": "5b7ad5a601",
+            "t": 3038
+          }
+        ]
+      },
+      {
+        "patient": "sherron-fantauzzi",
+        "step": "exposure-1",
+        "text": "Sherron recalled feeling tired after she came home from picking apples, followed by breathlessness. She said her doctor suggested a reaction to pesticide. She did not describe seeing any spraying or identifying a product.",
+        "refs": [
+          {
+            "id": "b4592f9245",
+            "t": 1520
+          },
+          {
+            "id": "b4592f9245",
+            "t": 2140
+          },
+          {
+            "id": "b4592f9245",
+            "t": 2168
+          }
+        ]
+      }
+    ],
+    "reading": "farm-exposures-need-specifics",
+    "note": "The pesticide contact is firsthand in Rebecca’s account and a proposed explanation in Sherron’s. The role of either event in the illness is unknown."
+  },
+  {
+    "id": "renovation-work-before-and-during-illness",
+    "title": "Where did home renovation work fall on two patients’ timelines?",
+    "ends": [
+      {
+        "patient": "chris-cermak",
+        "step": "exposure-1",
+        "text": "Chris described 10–12 years remodeling houses and encountering demolition dust he identified as silica. He stopped that work around 2013–14. In a separate part of the interview, he traced the earliest symptoms he remembered to 2019.",
+        "refs": [
+          {
+            "id": "8cb51cf85a",
+            "t": 2648
+          },
+          {
+            "id": "8cb51cf85a",
+            "t": 2657
+          },
+          {
+            "id": "8cb51cf85a",
+            "t": 2666
+          },
+          {
+            "id": "8cb51cf85a",
+            "t": 1123
+          }
+        ]
+      },
+      {
+        "patient": "john-martin",
+        "step": "exposure-1",
+        "text": "John worked in water-damaged properties he described as moldy during years of illness. After leaving that work, he noticed less trouble with breathing and less bone and muscle pain. He did not say when the work began relative to his first symptoms.",
+        "refs": [
+          {
+            "id": "27f71189aa",
+            "t": 1363
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1382
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1401
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1414
+          },
+          {
+            "id": "27f71189aa",
+            "t": 1423
+          }
+        ]
+      }
+    ],
+    "reading": "dust-exposure-tasks-and-timing",
+    "note": "Both descriptions rely on recollection. The level of exposure and the reason for John’s improvement remain unknown."
+  },
+  {
+    "id": "bites-and-the-timing-of-illness",
+    "title": "When did a bite enter the workup or the family’s questions?",
+    "ends": [
+      {
+        "patient": "laura-ward",
+        "step": "exposure-1",
+        "text": "Laura already had cough and breathlessness when she noticed a tick bite on June 30. Leg swelling followed around July 1. Urgent care tested for tick-borne illness, and she said those results came back negative.",
+        "refs": [
+          {
+            "id": "49a3d3b12a",
+            "t": 807
+          },
+          {
+            "id": "49a3d3b12a",
+            "t": 818
+          },
+          {
+            "id": "49a3d3b12a",
+            "t": 852
+          },
+          {
+            "id": "49a3d3b12a",
+            "t": 878
+          },
+          {
+            "id": "49a3d3b12a",
+            "t": 913
+          }
+        ]
+      },
+      {
+        "patient": "scarlette-washlock",
+        "step": "exposure-1",
+        "text": "Scarlette recalled being hospitalized with a strep-infected elbow about a year before diagnosis. She said she had been told it was a spider bite. Her family later wondered about a connection, although her clinicians had never linked the illnesses.",
+        "refs": [
+          {
+            "id": "b2512485e5",
+            "t": 3686
+          },
+          {
+            "id": "b2512485e5",
+            "t": 3692
+          },
+          {
+            "id": "b2512485e5",
+            "t": 3701
+          },
+          {
+            "id": "b2512485e5",
+            "t": 3714
+          },
+          {
+            "id": "b2512485e5",
+            "t": 3720
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lung-biopsy-and-timing-of-heart-workup",
+    "title": "Did the heart workup come before or after the lung biopsy?",
+    "ends": [
+      {
+        "patient": "mark-steier",
+        "step": "diagnosis-1",
+        "text": "Mark said he was in the hospital awaiting a pacemaker when his team ordered a lung biopsy to investigate the cause of his rhythm problems. He recalled that the biopsy confirmed sarcoidosis.",
+        "refs": [
+          {
+            "id": "afaf49d73f",
+            "t": 714
+          },
+          {
+            "id": "afaf49d73f",
+            "t": 1209
+          },
+          {
+            "id": "afaf49d73f",
+            "t": 1223
+          },
+          {
+            "id": "afaf49d73f",
+            "t": 1311
+          }
+        ]
+      },
+      {
+        "patient": "matthew-campbell",
+        "step": "diagnosis-1",
+        "text": "Matthew said a lung biopsy established sarcoidosis. Years later, someone noticed an irregular heartbeat at a visit for pneumonia. He recalled that subsequent heart imaging led to his cardiac sarcoidosis diagnosis.",
+        "refs": [
+          {
+            "id": "fba5db2041",
+            "t": 1007
+          },
+          {
+            "id": "fba5db2041",
+            "t": 1275
+          },
+          {
+            "id": "fba5db2041",
+            "t": 2024
+          },
+          {
+            "id": "fba5db2041",
+            "t": 2088
+          }
+        ]
+      }
+    ],
+    "reading": "heart-symptoms-biopsy-elsewhere"
+  },
+  {
+    "id": "neck-findings-and-timing-of-cough",
+    "title": "When did a lump near the neck become a diagnostic clue?",
+    "ends": [
+      {
+        "patient": "kristi-hedge",
+        "step": "symptoms-1",
+        "text": "Kristi recalled a neck lesion that doctors initially found reassuring. Over about two years it worsened and she developed a cough. A swollen underarm node prompted a chest X-ray, and a lung biopsy showed a granuloma.",
+        "refs": [
+          {
+            "id": "85caf74afa",
+            "t": 743
+          },
+          {
+            "id": "85caf74afa",
+            "t": 766
+          },
+          {
+            "id": "85caf74afa",
+            "t": 776
+          },
+          {
+            "id": "85caf74afa",
+            "t": 805
+          },
+          {
+            "id": "85caf74afa",
+            "t": 821
+          },
+          {
+            "id": "85caf74afa",
+            "t": 1170
+          }
+        ]
+      },
+      {
+        "patient": "leeanne-west",
+        "step": "symptoms-1",
+        "text": "Leeanne said she felt a lump behind her ear while scratching an itch. Her doctor removed it and she received her diagnosis then. She recalled developing a persistent cough about two years later.",
+        "refs": [
+          {
+            "id": "11c9d6d821",
+            "t": 1300
+          },
+          {
+            "id": "11c9d6d821",
+            "t": 1319
+          },
+          {
+            "id": "11c9d6d821",
+            "t": 1333
+          }
+        ]
+      }
+    ]
   }
 ]

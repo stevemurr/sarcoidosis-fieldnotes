@@ -121,6 +121,7 @@ def connection_views(data, pairs, post_titles):
         if pair.get("reading"):
             post = pair["reading"]
             reading = f'<p class="connection-reading">Related reading · <a href="../../posts/{post}/">{escape(post_titles[post])}</a></p>'
+        note = f'<p class="connection-reading">{escape(pair["note"])}</p>' if pair.get("note") else ""
         for i, end in enumerate(ends):
             slug, step = end["patient"], end["step"]
             other = stories[ends[1 - i]["patient"]]
@@ -130,7 +131,7 @@ def connection_views(data, pairs, post_titles):
             cards[slug].append(
                 f'<article class="connection-card" id="{anchor}" tabindex="-1" aria-labelledby="title-{anchor}">'
                 f'<h4 id="title-{anchor}">{escape(pair["title"])}</h4>'
-                f'<div class="connection-sides">{sides[i]}{sides[1 - i]}</div>{reading}</article>'
+                f'<div class="connection-sides">{sides[i]}{sides[1 - i]}</div>{note}{reading}</article>'
             )
     return cards, jumps
 
