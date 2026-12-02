@@ -133,10 +133,21 @@
   .story-checks { flex-direction:column; gap:.45rem }
 }
 
-.pattern-menu-toggle, .pattern-close { display:none; border:0; padding:0; background:none; text-align:start; font:inherit; text-decoration:underline; text-underline-offset:.19em; cursor:pointer }
-.enhanced .pattern-menu-toggle, .enhanced .pattern-close { display:inline-flex; align-items:center }
-.pattern-menu-toggle { color:var(--berry); font-size:.9rem }
-.pattern-menu { display:flex; flex-wrap:wrap; align-items:baseline; gap:.45rem 1.2rem; margin-top:.9rem; padding:.7rem 0; border-block:1px solid var(--rule); font-size:.92rem }
+.pattern-directory { margin:1rem 0; padding:.8rem clamp(.75rem,2vw,1.35rem) 1rem; border-top:3px solid var(--moss); background:#e7ecdf }
+.pattern-directory-head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.2rem 1rem; margin-bottom:.55rem }
+.pattern-directory-head h3 { margin:0; font:400 clamp(1.55rem,2.4vw,2.05rem)/1.15 var(--serif) }
+.pattern-total { font-size:.85rem; color:var(--muted) }
+.pattern-stages { display:flex; flex-wrap:wrap; align-items:flex-start; gap:.45rem .6rem }
+.pattern-stage { min-width:0; max-width:100% }
+.pattern-stage > summary { display:flex; align-items:center; gap:.5rem; width:fit-content; max-width:100%; padding:.32rem .65rem; color:#354b35; border:1px solid #9bab91; border-radius:2px; background:#fffefa; font:.9rem/1.45 var(--sans); cursor:pointer; list-style:none }
+.pattern-stage > summary::-webkit-details-marker { display:none }
+.pattern-stage > summary::after { content:""; width:.42rem; height:.42rem; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:translateY(-.12rem) rotate(45deg); flex:none }
+.pattern-stage[open] > summary { color:white; background:#40553c; border-color:#40553c }
+.pattern-stage[open] > summary::after { transform:translateY(.11rem) rotate(225deg) }
+.pattern-stage-count { padding-inline-start:.5rem; border-inline-start:1px solid currentColor; font-variant-numeric:tabular-nums }
+.pattern-menu { display:grid; gap:.26rem; max-width:24rem; margin:.4rem 0 0; padding-inline-start:.6rem; border-left:2px solid #9bab91; font-size:.9rem }
+.pattern-menu a { padding:.17rem .2rem; width:fit-content }
+.pattern-close { border:0; padding:.2rem 0; background:none; text-align:start; font:inherit; text-decoration:underline; text-underline-offset:.19em; cursor:pointer }
 .pattern-jump, .pattern-peer { color:#315551 }
 .permalink-patterns { font-size:.9rem; color:var(--berry) }
 .pattern-tools { display:flex; align-items:end; gap:1rem 2rem; flex-wrap:wrap; margin:1.4rem 0 .8rem }
@@ -151,20 +162,30 @@
 .pattern-content > .panel-question { margin:.5rem 0 1rem; color:var(--muted) }
 .pattern-content .pattern-member:target { background:#eef1e7 }
 .pattern-card .pattern-content { margin:0 }
+#story-browser:not(.enhanced) .pattern-card:not(:target) { display:none }
+.enhanced .pattern-fallback-name { display:none }
 .pattern-reading { margin:1.5rem 0 }
 .pattern-reading h2 { font:400 1.8rem/1.2 var(--serif) }
 .pattern-reading li { margin:.35rem 0 }
-.pattern-page { display:inline-block; margin:.5rem 0; color:var(--moss); font-size:.9rem }
-.finding-connections .pattern-jump { justify-self:start }
+.pattern-page { display:inline-block; margin:.65rem 0 .15rem; padding:.45rem .75rem; border-radius:2px; color:white; background:#40553c; font:500 .92rem/1.45 var(--sans); text-underline-offset:.19em }
+.pattern-page:hover { color:white; background:#30452e }
+.pattern-entry { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.3rem .8rem; padding:.6rem .75rem; border:1px solid #acbaa2; border-left:3px solid #607552; border-radius:2px; background:#e9eee2; text-decoration:none }
+.pattern-entry:hover, .pattern-entry[aria-expanded=true] { border-color:#53674a; color:#30452e; background:#e2e9d9 }
+.pattern-entry-label { display:block; color:var(--moss); font:600 .7rem/1.45 var(--sans); letter-spacing:.075em; text-transform:uppercase; margin-bottom:.17rem }
+.pattern-entry-name { color:var(--ink); font:400 1.25rem/1.15 var(--serif) }
+.pattern-entry-count { color:#365036; font:550 .85rem/1.45 var(--sans); text-decoration:underline; text-underline-offset:.18em }
 
-.pattern-card { margin-bottom:1.1rem; padding:.85rem clamp(.8rem,2vw,1.3rem) .35rem }
-.course-detail .pattern-card { margin-top:1rem }
+.pattern-card { margin:.65rem 0 .35rem; padding:.75rem clamp(.65rem,1.2vw,1.1rem) .7rem; border:1px solid #acbaa2; border-top:3px solid #53674a; border-radius:2px; background:#fcfcf7; overflow-wrap:anywhere; scroll-margin-top:1rem; container-type:inline-size }
+.course-detail .pattern-card { max-width:62rem }
 .pattern-card .panel-meta { display:flex; flex-wrap:wrap; align-items:baseline; gap:.45rem; margin-bottom:.35rem }
 .pattern-card .panel-meta .label { margin:0; color:var(--moss) }
 .pattern-card .panel-total, .pattern-close { color:var(--muted); font-size:.85rem }
 .pattern-close { margin-inline-start:auto }
-.pattern-card h4 { margin-bottom:.3rem }
+.pattern-card h4 { margin:.25rem 0 .45rem; color:var(--ink); font:400 clamp(1.4rem,2.1vw,1.85rem)/1.15 var(--serif) }
 .pattern-card .panel-question { margin:.12rem 0 .65rem; color:var(--muted); font-size:.92rem }
+.preview-origin { margin:.4rem 0 .6rem; color:var(--muted); font-size:.87rem }
+.preview-heading { margin:.55rem 0 .3rem; color:var(--ink); font:600 .89rem/1.45 var(--sans) }
+.pattern-card .preview-person { width:fit-content; color:#365336; font:400 1.25rem/1.2 var(--serif); text-underline-offset:.15em }
 .pattern-members { margin:0; padding:0; list-style:none }
 .pattern-member { display:grid; grid-template-columns:minmax(7rem,.9fr) minmax(10rem,2.1fr) minmax(8rem,.95fr); align-items:start; gap:.3rem 1rem; padding:.65rem .25rem; border-top:1px solid var(--rule); overflow-wrap:anywhere }
 .pattern-member strong { color:#355246; font-weight:600 }
@@ -173,16 +194,36 @@
 .pattern-member .panel-actions { display:flex; flex-direction:column; align-items:flex-start; gap:.3rem }
 .pattern-member .recordings { margin:0; gap:.2rem .65rem }
 .pattern-peer { font-size:.9rem }
+.pattern-card .pattern-member { grid-template-columns:minmax(0,1fr); grid-template-areas:none; gap:.22rem; padding:.6rem 0 }
+.pattern-card .pattern-member p { font-size:.94rem; line-height:1.48 }
+.pattern-card .pattern-member .panel-actions { grid-column:auto; flex-flow:row wrap; gap:.3rem .9rem }
+.pattern-card .recordings { flex-flow:row wrap; gap:.25rem .65rem; margin:0 }
+@container (min-width:32rem) {
+  .pattern-card .pattern-member { grid-template-columns:minmax(7rem,1fr) minmax(0,2.5fr); column-gap:.9rem }
+  .pattern-card .pattern-member .panel-actions, .pattern-card .pattern-member > .recordings { grid-column:2 }
+}
+/* Give an open comparison reading room while its neighboring stages stay visible. */
+@media(min-width:851px) {
+  .pathway { grid-template-columns:minmax(0,var(--exposure,1fr)) minmax(0,var(--symptoms,1fr)) minmax(0,var(--organs,1fr)) minmax(0,var(--diagnosis,1fr)) }
+  .pathway:has(.exposure .event[open] .pattern-card:not([hidden])) { --exposure:2.7fr }
+  .pathway:has(.symptoms .event[open] .pattern-card:not([hidden])) { --symptoms:2.7fr }
+  .pathway:has(.organs .event[open] .pattern-card:not([hidden])) { --organs:2.7fr }
+  .pathway:has(.diagnosis .event[open] .pattern-card:not([hidden])) { --diagnosis:2.7fr }
+}
 
 @media(max-width:675px) {
   .pattern-member { grid-template-columns:minmax(6rem,.85fr) minmax(0,1.8fr); column-gap:.75rem }
   .pattern-member .panel-actions { grid-column:2; flex-flow:row wrap; gap:.3rem .9rem }
 }
 @media(max-width:480px) {
+  main.wrap:has(#story-browser) { padding-inline:12px }
+  .story-card .story-body { padding:.85rem .6rem }
+  .story-card .stage { padding-inline-start:1.25rem }
+  .event .pattern-collection { margin-inline:-.32rem }
   .pattern-member { grid-template-columns:minmax(0,1fr); gap:.2rem }
   .pattern-member .panel-current { display:inline; margin-inline-start:.5rem }
   .pattern-member .panel-actions { grid-column:1 }
 }
 @media(pointer:coarse) {
-  .enhanced .pattern-menu-toggle, .enhanced .pattern-close, .pattern-jump, .pattern-peer, .pattern-member .recordings a { display:inline-flex; align-items:center; min-height:44px }
+  .pattern-stage > summary, .pattern-jump, .pattern-close, .pattern-peer, .pattern-page, .pattern-member .recordings a { display:inline-flex; align-items:center; min-height:44px }
 }

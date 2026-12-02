@@ -1,5 +1,5 @@
 """Build topic pages and lightweight entry points for shared patient experiences."""
-from collections import Counter, defaultdict
+from collections import defaultdict
 from html import escape
 import re
 
@@ -35,31 +35,52 @@ def index(groups, data, post_titles):
     return by_patient, by_post
 
 
-def chart_parts(slug, memberships):
-    """Each chart carries links and placement only. The group page owns its evidence."""
-    menu_links, jumps, panels = [], defaultdict(list), defaultdict(list)
+def chart_parts(slug, memberships, stage_names):
+    """Keep the evidence on the group page until the reader opens a preview."""
+    stage_links, jumps, panels = defaultdict(list), defaultdict(list), defaultdict(list)
     if not memberships:
-        return '<a class="permalink-patterns" href="../../patterns/">Browse shared patterns</a>', "", jumps, panels
-    step_counts = Counter(m["step"] for _, m in memberships)
+        return '<a class="permalink-patterns" href="../../patterns/">Browse shared patterns</a>', jumps, panels
     for g, m in memberships:
         key, step = g["id"], m["step"]
+        stage = step.split("-", 1)[0]
         anchor = f"pattern-{slug}-{key}"
-        page = f"../../{PATH}/{key}/"
+        page = f"../../{PATH}/{key}/?from={slug}#member-{slug}"
         label = escape(g["short"])
         count = len(g["people"])
-        attrs = f'class="pattern-jump" href="{page}#member-{slug}" aria-controls="{anchor}" data-pattern="{key}"'
-        menu_links.append(f'<a {attrs}>{label} · {count} stories</a>')
-        finding = f'Compare {count} stories' if step_counts[step] == 1 else f'{label} · {count} stories'
-        jumps[step].append(f'<a {attrs} aria-label="Compare {count} stories · {label}">{finding}</a>')
-        panels[step].append(
-            f'<article class="pattern-card connection-card" id="{anchor}" data-pattern="{key}" data-step="{step}" '
-            f'tabindex="-1" aria-label="{escape(g["title"])}">'
-            f'<a class="pattern-page" href="{page}#member-{slug}">Read the shared pattern · {label}</a></article>'
+        attrs = f'href="{page}" aria-controls="{anchor}" data-pattern="{key}"'
+        stage_links[stage].append(
+            f'<a class="pattern-jump" {attrs}>{label}<span class="stage-pattern-size"> · {count} stories</span></a>'
         )
-    menu_id = f"pattern-menu-{slug}"
-    toggle = f'<button type="button" class="pattern-menu-toggle" aria-controls="{menu_id}" aria-expanded="false">Shared patterns ({len(menu_links)})</button>'
-    menu = f'<div class="pattern-menu" id="{menu_id}">{"".join(menu_links)}</div>'
-    return toggle, menu, jumps, panels
+        jumps[step].append(
+            f'<a class="pattern-jump pattern-entry" {attrs}><span><span class="pattern-entry-label">Shared pattern</span>'
+            f'<span class="pattern-entry-name">{label}</span></span><span class="pattern-entry-count">'
+            f'Compare {count} stories <span aria-hidden="true">→</span></span></a>'
+        )
+        panels[step].append(
+            f'<article class="pattern-card connection-card" id="{anchor}" data-pattern="{key}" '
+            f'data-step="{step}" data-stage="{escape(stage_names[stage])}" data-count="{count}" '
+            f'tabindex="-1" aria-label="{escape(g["title"])}"><a class="pattern-page" href="{page}">'
+            f'<span class="pattern-fallback-name">{label} · </span>Read all {count} stories <span aria-hidden="true">→</span></a></article>'
+        )
+    stages = []
+    for stage, name in stage_names.items():
+        if stage not in stage_links:
+            continue
+        links = stage_links[stage]
+        stages.append(
+            f'<details class="pattern-stage" name="pattern-stages-{slug}"><summary>'
+            f'<span class="pattern-stage-name">{escape(name)}</span> <span class="pattern-stage-count">{len(links)}'
+            f'<span class="sr"> {"pattern" if len(links) == 1 else "patterns"}</span></span>'
+            f'</summary><div class="pattern-menu">{"".join(links)}</div></details>'
+        )
+    total = len(memberships)
+    directory = (
+        f'<section class="pattern-directory" id="pattern-menu-{slug}" aria-labelledby="pattern-heading-{slug}">'
+        f'<div class="pattern-directory-head"><h3 id="pattern-heading-{slug}">Shared patterns in this story</h3>'
+        f'<span class="pattern-total">{total} {"pattern" if total == 1 else "patterns"}</span></div>'
+        f'<div class="pattern-stages">{"".join(stages)}</div></section>'
+    )
+    return directory, jumps, panels
 
 
 def collection(cards):
@@ -104,23 +125,40 @@ def directory(groups, stories):
     return intro + ''.join(sections) + '<p class="story-invite"><a href="../methods/#shared-patterns">How the comparisons were selected</a></p><script defer src="../assets/pattern-directory.js"></script>'
 
 
-def detail(g, stories, episodes, post_titles, recording):
+def detail(g, stories, episodes, post_titles, recording, stage_names):
     rows = []
     for m in g["people"]:
         slug, step = m["slug"], m["step"]
-        name = escape(stories[slug]["name"])
+        story = stories[slug]
+        name = escape(story["name"])
+        stage, finding = step.split("-", 1)
+        if stage == "med":
+            finding_name = next(course["drug"] for course in story["medications"] if course["id"] == finding)
+        else:
+            finding_name = story["stages"][stage][int(finding) - 1]["label"]
         refs = ' '.join(recording(r["id"], episodes, r["t"], True) for r in m["refs"])
         chart_url = f'../../charts/patient-stories/?patient={slug}&amp;step={step}#{slug}-{step}'
         rows.append(f'<li class="pattern-member" id="member-{slug}" data-patient="{slug}">'
-                    f'<div><strong>{name}</strong></div><p>{escape(m["summary"])}</p>'
+                    f'<div class="member-heading"><h3><strong>{name}</strong></h3>'
+                    f'<span class="member-stage">{escape(stage_names[stage])}</span>'
+                    f'<span class="member-finding"> · {escape(finding_name)}</span></div>'
+                    f'<p class="member-summary">{escape(m["summary"])}</p>'
                     f'<div class="panel-actions"><div class="recordings">{refs}</div>'
                     f'<a class="pattern-peer" href="{chart_url}">Open {name}’s finding</a></div></li>')
     title, question = escape(g["title"]), escape(g["question"])
-    content = (f'<section class="pattern-content" data-title="{title}"><p class="panel-question">{question}</p>'
-               f'<ul class="pattern-members">{"".join(rows)}</ul></section>')
+    content = (f'<div class="pattern-content reader-layout" data-title="{title}">'
+               f'<aside class="reader-origin" aria-labelledby="reader-origin-label" hidden>'
+               f'<h2 class="label" id="reader-origin-label">Where you came from</h2>'
+               f'<ul class="reader-origin-members"></ul></aside>'
+               f'<section class="reader-stories" aria-labelledby="reader-count">'
+               f'<h2 id="reader-count">{len(rows)} patient stories</h2>'
+               f'<ul class="pattern-members">{"".join(rows)}</ul></section></div>')
     related = ''.join(f'<li><a href="../../posts/{post}/">{escape(post_titles[post])}</a></li>' for post in g["posts"])
     reading = '<section class="pattern-reading"><h2>Related findings</h2><ul>'+related+'</ul></section>' if related else ''
-    return (f'<header class="intro-head"><p class="label"><a href="../">Shared patterns</a> / '
-            f'<a href="../#{topic_anchor(g["topic"])}">{escape(g["topic"])}</a></p><h1 class="page-title">{title}</h1>'
-            f'<p class="deck">{len(rows)} patient stories</p></header>{content}{reading}'
-            f'<p class="story-invite"><a href="../">Browse all shared patterns</a></p>')
+    return (f'<article class="pattern-reader" data-group="{g["id"]}">'
+            f'<header class="reader-head"><p class="label"><a href="../">Shared patterns</a> / '
+            f'<a href="../#{topic_anchor(g["topic"])}">{escape(g["topic"])}</a>'
+            f'<span class="reader-total" hidden> · {len(rows)} stories</span></p><h1 class="page-title">{title}</h1>'
+            f'<p class="reader-question">{question}</p></header>{content}{reading}'
+            f'<p class="story-invite"><a href="../">Browse all shared patterns</a></p></article>'
+            f'<script defer src="../../assets/pattern-reader.js?v=1"></script>')
