@@ -2,6 +2,7 @@
 from collections import defaultdict
 from html import escape
 import re
+import patient_patterns
 
 PATH = "charts/patient-stories"
 TITLE = "Patient story explorer"
@@ -140,7 +141,7 @@ def finding_links(links):
     return '<div class="finding-connections">' + ''.join(links) + '</div>' if links else ''
 
 
-def treatment_path(story, episodes, jumps):
+def treatment_path(story, episodes, jumps, pattern_jumps, panels):
     courses = story["medications"]
     slug = story["slug"]
     parts = [f'<section class="treatment-path" id="treatment-{slug}"><h3>Medication history</h3>']
@@ -167,14 +168,16 @@ def treatment_path(story, episodes, jumps):
                 claims = "".join(treatment_evidence(c, episodes) for c in course[key])
                 content = claims or f'<p class="course-gap">{missing}</p>'
                 parts.append(f'<section><h4>{label}</h4>{content}</section>')
-            parts.append(f'</div>{finding_links(jumps.get((slug, step)))}<a class="course-link" href="?patient={slug}&amp;step={step}#{anchor}">Link to this medication account</a></div></details>')
+            links = [*jumps.get((slug, step), ()), *pattern_jumps.get(step, ())]
+            parts.append(f'</div>{finding_links(links)}<a class="course-link" href="?patient={slug}&amp;step={step}#{anchor}">Link to this medication account</a>{patient_patterns.collection(panels.get(step))}</div></details>')
     parts.append('</section>')
     return "".join(parts)
 
 
-def story_card(story, episodes, comparisons, jumps):
+def story_card(story, episodes, comparisons, jumps, memberships):
     slug = story["slug"]
     name = escape(story["name"])
+    toggle, menu, pattern_jumps, panels = patient_patterns.chart_parts(slug, memberships)
     columns = []
     for stage, heading, missing in STAGES:
         blocks = []
@@ -182,7 +185,7 @@ def story_card(story, episodes, comparisons, jumps):
             refs = " ".join(recording(r["id"], episodes, r["t"], True) for r in node["refs"])
             context = f'<small class="context-type">{escape(node["context"])}</small>' if node.get("context") else ""
             step = f"{stage}-{i}"
-            comparisons_here = finding_links(jumps.get((slug, step)))
+            comparisons_here = finding_links([*jumps.get((slug, step), ()), *pattern_jumps.get(step, ())])
             anchor = f' id="{slug}-{step}"' if comparisons_here else ""
             blocks.append(f'''<details class="event" data-step="{step}">
 <summary>{context}{escape(node["label"])}</summary><div class="evidence"{anchor}><p>{escape(node["detail"])}</p>
@@ -202,29 +205,30 @@ def story_card(story, episodes, comparisons, jumps):
     return f'''<details class="story-card" id="{slug}" data-context="{reported}" data-name="{name}"{' open' if slug == 'dan-frank' else ''}>
 <summary class="person-summary">{name}</summary><div class="story-body">
 <header class="story-head"><div><h2 id="story-{slug}">{name}</h2>{narrator}</div>
-<div class="story-sharing"><a class="treatment-jump" href="#treatment-{slug}">Medication history</a>{count_link}<a class="permalink" href="?patient={slug}#story-{slug}">Link to this story</a></div></header>
-<p class="path-caption">Findings are grouped by topic. Their order in the interview and in the person’s life may differ.</p>
+<div class="story-sharing"><a class="treatment-jump" href="#treatment-{slug}">Medication history</a>{count_link}{toggle}<a class="permalink" href="?patient={slug}#story-{slug}">Link to this story</a></div></header>
+<p class="path-caption">Findings are grouped by topic. Their order in the interview and in the person’s life may differ.</p>{menu}
 <ol class="pathway" aria-label="Findings in {name}’s account">{"".join(columns)}</ol>
-{treatment_path(story, episodes, jumps)}
+{patient_patterns.collection([card for step, cards in panels.items() if not step.startswith("med-") for card in cards])}
+{treatment_path(story, episodes, jumps, pattern_jumps, panels)}
 {connections}
 <div class="recording-foot"><span>Full episodes</span><div class="recordings">{episode_links}</div></div>
 </div></details>'''
 
 
 def callout(back):
-    return f'<p class="story-invite"><a href="{back}{PATH}/">Explore the patient story graph <span aria-hidden="true">→</span></a></p>'
+    return f'<p class="story-invite"><a href="{back}{PATH}/">Explore the patient story graph <span aria-hidden="true">→</span></a> · <a href="{back}patterns/">Browse shared patterns</a></p>'
 
 
-def render(data, pairs, post_titles):
+def render(data, pairs, post_titles, by_patient):
     validate(data)
     stories = data["stories"]
     episodes = data["episodes"]
     people_with_medications = sum(bool(s["medications"]) for s in stories)
     total_courses = sum(len(s["medications"]) for s in stories)
     comparisons, jumps = connection_views(data, pairs, post_titles)
-    cards = "".join(story_card(s, episodes, comparisons.get(s["slug"]), jumps) for s in stories)
+    cards = "".join(story_card(s, episodes, comparisons.get(s["slug"]), jumps, by_patient.get(s["slug"], ())) for s in stories)
     return f'''<header class="story-intro"><div><p class="label"><a href="../">Evidence library</a> / Interactive graph</p>
-<h1 class="page-title">{TITLE}</h1><p class="deck">Follow one person from their first symptoms through diagnosis and treatment. Hear what changed on a medication, or follow a connection to someone who faced a similar question.</p></div>
+<h1 class="page-title">{TITLE}</h1><p class="deck">Follow one person from their first symptoms through diagnosis and treatment, or <a href="../../patterns/">browse shared patterns across patient stories</a>.</p></div>
 <div class="story-stats"><span><b>{len(stories)}</b> patient stories</span><span><b>{len(episodes)}</b> recordings</span></div></header>
 <div id="story-browser">
 <div id="story-controls" class="story-controls" hidden>
@@ -240,4 +244,4 @@ def render(data, pairs, post_titles):
 <section class="graph-method"><h2>Reading the graph</h2><p>The line connects parts of one person’s story. It does not establish a cause or a fixed sequence. Some organ findings came after diagnosis. An incidental test finding may be the first sign someone recalls. A gap means the cited account leaves a question open.</p>
 <p>The explorer includes {total_courses} medication accounts from {people_with_medications} of the {len(stories)} patient stories. Some describe combinations or drugs used to manage symptoms or complications. When drugs changed together, the account explains which effects are uncertain. A missing side-effect report leaves tolerability unknown. These selected stories cannot establish response rates. <a href="../../methods/#medication-histories">How medication histories were traced</a></p>
 <p>Connections pair specific moments from two accounts. Each comparison links to both speakers’ passages. The interviews describe what happened to those people and can leave the reason for a difference open.</p></section>
-<script defer src="../../assets/patient-stories.js?v=3"></script>'''
+<script defer src="../../assets/patient-stories.js?v=4"></script>'''

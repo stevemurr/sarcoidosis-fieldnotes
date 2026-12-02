@@ -12,6 +12,8 @@ The interactive [patient story explorer](https://stevemurr.github.io/sarcoidosis
 
 Each record in `content/patient-connections.json` links two specific findings and cites the episode passages supporting the comparison. The builder checks the patient, finding, episode and related post, then adds the comparison to both charts. Keep comparison IDs stable for shared links.
 
+Each record in `content/patient-patterns.json` groups at least three patients around one question. Give each member a chart step, a brief account and timestamped episode references. The same patient can join multiple groups. The build generates a searchable directory, a shareable page for each group, and links on the relevant charts and posts. Keep group IDs stable. The explorer fetches a group the first time a reader opens it.
+
 Build with Python 3 and no third-party dependencies.
 
 ```sh

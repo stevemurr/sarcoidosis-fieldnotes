@@ -29,11 +29,14 @@
       const drugs = new Set(wordsIn(node.querySelector('.course-drug').textContent));
       return { step: node.dataset.step, stop: node.dataset.stop, drugs, text: normalize(evidence.join(' ')) };
     });
-    return [card, { story: normalize([card.dataset.name, ...passages].join(' ')), courses, connected: !!card.querySelector('.story-connections') }];
+    return [card, { story: normalize([card.dataset.name, ...passages].join(' ')), courses, connected: !!card.querySelector('.story-connections, .pattern-card') }];
   }));
   let matches = cards;
   let suggestedSteps = new Map();
   let active = null;
+  let activePattern = null;
+  let closingPattern = null;
+  const patternPages = new Map();
   const copy = document.createElement('button');
   copy.type = 'button';
   copy.className = 'copy-story';
@@ -60,7 +63,9 @@
     const url = urlFor(active, step);
     if (section) url.hash = section.id;
     const plural = section?.classList.contains('story-connections');
-    const label = plural ? 'connections' : (section ? 'comparison' : (step ? 'finding' : 'story'));
+    let label = step ? 'finding' : 'story';
+    if (plural) label = 'connections';
+    else if (section) label = section.matches('.pattern-card') ? 'shared pattern' : 'comparison';
     permalink.href = url;
     permalink.textContent = 'Link to ' + (plural ? 'these ' : 'this ') + label;
     permalink.hidden = false;
@@ -72,8 +77,98 @@
     }
   }
 
+  function setMenu(card, open) {
+    const toggle = card?.querySelector('.pattern-menu-toggle');
+    if (!toggle) return;
+    document.getElementById(toggle.getAttribute('aria-controls')).hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+
+  async function loadPattern(panel) {
+    if (panel.querySelector('.pattern-content') || panel.getAttribute('aria-busy') === 'true') return;
+    const fallback = panel.querySelector('.pattern-page');
+    const url = new URL(fallback.href);
+    url.hash = '';
+    let meta = panel.querySelector('.panel-meta');
+    if (!meta) {
+      meta = document.createElement('div');
+      meta.className = 'panel-meta';
+      const label = document.createElement('span');
+      label.className = 'label';
+      label.textContent = 'Shared pattern';
+      const close = document.createElement('button');
+      close.type = 'button';
+      close.className = 'panel-close pattern-close';
+      close.textContent = 'Close';
+      meta.append(label, close);
+      panel.prepend(meta);
+    }
+    const notice = panel.querySelector('[role="status"]') || document.createElement('p');
+    notice.setAttribute('role', 'status');
+    notice.textContent = 'Loading patient stories…';
+    meta.after(notice);
+    panel.setAttribute('aria-busy', 'true');
+    // Fetch only an opened group. All patients in that group share a single request.
+    if (!patternPages.has(url.href)) {
+      const request = fetch(url).then(async response => {
+        if (!response.ok) throw new Error('Pattern page unavailable');
+        const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
+        const content = doc.querySelector('.pattern-content');
+        if (!content?.querySelector('.pattern-members')) throw new Error('Missing comparison');
+        return content;
+      }).catch(err => { patternPages.delete(url.href); throw err; });
+      patternPages.set(url.href, request);
+    }
+    try {
+      const content = (await patternPages.get(url.href)).cloneNode(true);
+      const owner = panel.closest('.story-card');
+      const rows = content.querySelectorAll('.pattern-member');
+      for (const row of rows) {
+        row.removeAttribute('id'); // Canonical member anchors belong to the group page.
+        const peer = byId.get(row.dataset.patient);
+        const link = row.querySelector('.pattern-peer');
+        if (peer === owner) {
+          const current = document.createElement('span');
+          current.className = 'panel-current';
+          current.textContent = 'Current chart';
+          row.querySelector('strong').after(current);
+          link.remove();
+          row.parentElement.prepend(row);
+        } else {
+          const step = new URL(link.getAttribute('href'), url).searchParams.get('step');
+          link.href = urlFor(peer, step);
+        }
+      }
+      const count = document.createElement('span');
+      count.className = 'panel-total';
+      count.textContent = rows.length + ' stories';
+      meta.firstElementChild.after(count);
+      const title = document.createElement('h4');
+      title.textContent = content.dataset.title;
+      notice.replaceWith(title, content);
+      fallback.textContent = 'Open the full pattern page';
+    } catch {
+      notice.textContent = 'Use the full pattern page to read these accounts.';
+    } finally {
+      panel.removeAttribute('aria-busy');
+    }
+  }
+
+  function showPattern(pattern, open) {
+    pattern.hidden = !open;
+    pattern.closest('.pattern-collection').hidden = !open;
+    const owner = pattern.closest('.story-card');
+    for (const link of owner.querySelectorAll('.pattern-jump')) {
+      if (link.getAttribute('aria-controls') === pattern.id) link.setAttribute('aria-expanded', String(open));
+    }
+    activePattern = open ? pattern : null;
+    if (open) loadPattern(pattern);
+  }
+
   function showCard(card, step) {
     returnLink.remove();
+    if (activePattern) showPattern(activePattern, false);
+    setMenu(active, false);
     for (const item of cards) {
       item.hidden = item !== card;
       item.open = item === card;
@@ -139,11 +234,22 @@
 
   function fromLocation() {
     const url = new URL(location.href);
-    const requested = byId.get(url.searchParams.get('patient')) || byId.get(url.hash.slice(1)) || byId.get('dan-frank');
-    const step = url.searchParams.get('step');
+    const anchor = document.getElementById(url.hash.slice(1));
+    const requested = byId.get(url.searchParams.get('patient')) || anchor?.closest('.story-card') || byId.get('dan-frank');
+    const step = anchor?.matches('.pattern-card') && requested.contains(anchor) ? anchor.dataset.step : url.searchParams.get('step');
     restoreFilters(history.state);
     filter(requested, step);
     revealTarget(url);
+    if (closingPattern) {
+      const { id, menu } = closingPattern;
+      closingPattern = null;
+      if (active?.contains(document.getElementById(id))) {
+        if (menu) setMenu(active, true);
+        const links = active.querySelectorAll(menu ? '.pattern-menu .pattern-jump' : '.event[open] .pattern-jump');
+        const opener = [...links].find(link => link.getAttribute('aria-controls') === id);
+        opener?.focus();
+      }
+    }
   }
 
   function revealTarget(url) {
@@ -151,13 +257,15 @@
     const event = active.querySelector('.event[open]');
     const anchor = document.getElementById(url.hash.slice(1));
     let target;
-    if (anchor && active.contains(anchor) && anchor.matches('.story-connections, .connection-card')) {
+    if (anchor && active.contains(anchor) && anchor.matches('.story-connections, .connection-card, .pattern-card')) {
+      if (anchor.matches('.pattern-card')) showPattern(anchor, true);
       shareLink(event?.dataset.step, anchor);
       target = anchor;
     } else if (event && (url.searchParams.has('step') && (!url.hash || event.contains(anchor)))) {
       target = event.querySelector('summary');
       if (history.state?.returnFrom) {
-        returnLink.textContent = 'Return to ' + history.state.returnFrom + '’s comparison';
+        const label = history.state.returnToPattern ? 'shared pattern' : 'comparison';
+        returnLink.textContent = 'Return to ' + history.state.returnFrom + '’s ' + label;
         target.after(returnLink);
       }
     }
@@ -170,23 +278,39 @@
   function followConnection(link) {
     const url = new URL(link.href);
     const openStep = active.querySelector('.event[open]')?.dataset.step;
+    if (link.matches('.pattern-jump')) {
+      const pattern = document.getElementById(link.getAttribute('aria-controls'));
+      if (!pattern || !active.contains(pattern)) return;
+      const inChart = urlFor(active, pattern.dataset.step);
+      inChart.hash = pattern.id;
+      if (inChart.href !== location.href) {
+        history.pushState({ ...currentFilters(), patternEntry: link.closest('.pattern-menu') ? 'menu' : 'finding' }, '', inChart);
+      }
+      showCard(active, pattern.dataset.step);
+      revealTarget(inChart);
+      return;
+    }
     if (link.classList.contains('connection-jump')) {
       if (openStep) url.searchParams.set('step', openStep);
       if (url.href !== location.href) history.pushState(currentFilters(), '', url);
+      if (activePattern) showPattern(activePattern, false);
+      setMenu(active, false);
       returnLink.remove();
       revealTarget(url);
       return;
     }
     const origin = urlFor(active, openStep);
-    origin.hash = link.closest('.connection-card').id;
+    const source = link.closest('.pattern-card, .connection-card');
+    origin.hash = source.id;
     const returnFrom = active.dataset.name;
     // A comparison can also be reached by scrolling. Save that exact return point.
-    history.replaceState(currentFilters(), '', origin);
+    const patternEntry = source.matches('.pattern-card') ? history.state?.patternEntry : null;
+    history.replaceState({ ...currentFilters(), patternEntry }, '', origin);
     const peer = byId.get(url.searchParams.get('patient'));
     const step = url.searchParams.get('step');
     if (!matches.includes(peer)) restoreFilters(null);
     filter(peer, step);
-    history.pushState({ ...currentFilters(), returnFrom }, '', url);
+    history.pushState({ ...currentFilters(), returnFrom, returnToPattern: source.matches('.pattern-card') }, '', url);
     revealTarget(url);
   }
 
@@ -220,7 +344,23 @@
   });
 
   browser.addEventListener('click', event => {
-    const connection = event.target.closest('a.connection-jump, a.connection-finding');
+    const menuToggle = event.target.closest('.pattern-menu-toggle');
+    if (menuToggle && active) {
+      setMenu(active, menuToggle.getAttribute('aria-expanded') !== 'true');
+      return;
+    }
+    if (event.target.closest('.pattern-close') && activePattern) {
+      if (history.state?.patternEntry) {
+        closingPattern = { id: activePattern.id, menu: history.state.patternEntry === 'menu' };
+        history.back();
+      } else {
+        const pattern = activePattern;
+        select(active, pattern.dataset.step, 'replace');
+        [...active.querySelectorAll('.event[open] .pattern-jump')].find(link => link.getAttribute('aria-controls') === pattern.id)?.focus();
+      }
+      return;
+    }
+    const connection = event.target.closest('a.connection-jump, a.connection-finding, a.pattern-jump, a.pattern-peer');
     if (connection && active && !event.defaultPrevented && event.button === 0 &&
         !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
       event.preventDefault();
@@ -245,13 +385,16 @@
     select(active, step, 'push');
   });
   window.addEventListener('popstate', fromLocation);
+  browser.querySelectorAll('.pattern-card, .pattern-collection, .pattern-menu').forEach(node => node.hidden = true);
+  browser.querySelectorAll('.pattern-menu-toggle, .pattern-close').forEach(button => button.hidden = false);
+  browser.querySelectorAll('.pattern-jump').forEach(link => link.setAttribute('aria-expanded', 'false'));
   browser.classList.add('enhanced');
   document.querySelector('#story-controls').hidden = false;
   document.querySelector('#results-bar').hidden = false;
   fromLocation();
   // Font swaps can shift a deep-linked comparison below a long medication history.
   const initialTarget = document.activeElement;
-  if (initialTarget?.matches('.connection-card, .story-connections') && document.fonts) {
+  if (initialTarget?.matches('.connection-card, .story-connections, .pattern-card') && document.fonts) {
     document.fonts.ready.then(() => requestAnimationFrame(() => {
       if (document.activeElement === initialTarget && initialTarget.getBoundingClientRect().top < 0) {
         initialTarget.scrollIntoView({block: 'start', behavior: 'instant'});
