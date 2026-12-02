@@ -80,3 +80,32 @@
 .copy-status { color:var(--muted); font-size:.83rem }
 .path-caption { font-size:.87rem; max-width:74ch; color:var(--muted); margin:.65rem 0 0 }
 .context-type { display:block; font-size:.74rem; line-height:1.25; color:var(--moss); font-weight:500; margin-bottom:.25rem }
+.treatment-jump { color:var(--berry); font-size:.9rem; margin-right:.4rem }
+.treatment-path { --node-color:#436462; border-top:1px solid #c0c7b8; padding:1.25rem 0 1.15rem; scroll-margin-top:1rem }
+.treatment-path h3 { font:400 clamp(1.8rem,2.6vw,2.4rem)/1.15 var(--serif); margin:0 0 .9rem }
+.treatment-path > .missing { margin:.6rem 0 0 }
+.course { position:relative; margin:0 0 .55rem 1.25rem }
+.course::before { content:""; position:absolute; width:8px; height:8px; border:2px solid var(--node-color); box-sizing:border-box; border-radius:50%; background:#f3f3ec; left:-1.18rem; top:1.1rem }
+.course::after { content:""; position:absolute; border-left:1px solid #9aab9e; left:-.97rem; top:1.6rem; bottom:-1.7rem }
+.course:last-child::after { display:none }
+.course[open]::before { background:var(--node-color) }
+.course summary { display:flex; gap:.3rem .9rem; flex-wrap:wrap; align-items:baseline; padding:.72rem 2rem .72rem 1rem; scroll-margin-top:1rem }
+.course summary::after { top:.72rem }
+.course-drug { font-size:1.02rem; font-weight:600 }
+.course-status { color:var(--muted); font-size:.84rem; font-weight:400 }
+.course[data-stop="side-effect"] .course-status { color:#813749; font-weight:600 }
+.course-detail { padding:0 1rem 1rem; scroll-margin-top:4rem }
+.course-detail .recordings { margin:.24rem 0 .65rem }
+.course-claim { font-size:1rem; line-height:1.5; max-width:75ch }
+.course-outcomes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin:.95rem 0 .6rem; border-top:1px solid var(--rule); padding-top:.75rem }
+.course-outcomes h4 { font:400 1.4rem/1.2 var(--serif); margin:0 0 .5rem }
+.course-gap { color:var(--muted); font-size:.92rem }
+.course-link { color:var(--berry); font-size:.86rem }
+@media (max-width:850px) {
+  .course-outcomes { grid-template-columns:1fr; gap:.6rem }
+  .course-outcomes section + section { border-top:1px solid #e0e2d8; padding-top:.7rem }
+  .course summary { display:block }
+  .course-status { display:block; margin-top:.2rem }
+}
+.course-person { margin:0 0 .35rem; font-size:.9rem; color:var(--muted) }
+.course[data-stop="paused-side-effect"] .course-status { color:#813749; font-weight:600 }

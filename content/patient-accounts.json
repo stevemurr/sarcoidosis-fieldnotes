@@ -877,6 +877,23 @@
   {
     "kind": "Side effect",
     "drug": "Prednisone",
+    "person": "Mark Steier",
+    "decision": "Ended course",
+    "note": "He described gaining 45 to 50 pounds across two prednisone courses and tapering over much of a year. He did not say the weight gain prompted the taper.",
+    "links": [
+      {
+        "label": "Episode 12 · 37:27",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=afaf49d73f&t=2247"
+      },
+      {
+        "label": "Episode 12 · 36:46",
+        "url": "https://stevemurr.github.io/sarc-fighter/#ep=afaf49d73f&t=2206"
+      }
+    ]
+  },
+  {
+    "kind": "Side effect",
+    "drug": "Prednisone",
     "person": "Royce Robertson",
     "decision": "Change unclear",
     "note": "He singled out irritability and sleeplessness on prednisone and described a different experience on methylprednisolone.",
@@ -1247,7 +1264,7 @@
     "drug": "Systemic steroids, agent unclear",
     "person": "Royce Robertson",
     "decision": "Change unclear",
-    "note": "He attributed osteoporosis to steroid treatment overall. In separate passages he distinguished symptoms on prednisone and methylprednisolone, without assigning the bone loss to either one.",
+    "note": "He attributed osteoporosis to steroid treatment overall. In separate passages he distinguished symptoms on prednisone and methylprednisolone, without assigning the bone loss to either one. In a later interview he described the osteoporosis improving.",
     "links": [
       {
         "label": "Episode 79a · 32:15",
@@ -1256,16 +1273,7 @@
       {
         "label": "Episode 79a · 29:06",
         "url": "https://stevemurr.github.io/sarc-fighter/#ep=54465f551e&t=1746"
-      }
-    ]
-  },
-  {
-    "kind": "Side effect",
-    "drug": "Systemic steroids, agent unclear",
-    "person": "Mark Steier",
-    "decision": "Change unclear",
-    "note": "He described recovering from osteoporosis that he attributed to steroids.",
-    "links": [
+      },
       {
         "label": "Episode 118 · 9:06",
         "url": "https://stevemurr.github.io/sarc-fighter/#ep=675ca4a4d8&t=546"

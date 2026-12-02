@@ -4,7 +4,7 @@ import re
 
 PATH = "charts/patient-stories"
 TITLE = "Patient story explorer"
-DESCRIPTION = "Follow one person’s account from recalled exposures and early symptoms to organ findings and diagnosis. Open any finding to hear the passage in their own story."
+DESCRIPTION = "Follow a Sarc Fighter patient’s story from early symptoms through diagnosis and treatment. Hear which medications they tried, what changed and why they continued or stopped."
 STAGES = (
     ("exposure", "Exposures & prior events", "No exposure or prior event described here."),
     ("symptoms", "First signs", "The first sign is unclear in this account."),
@@ -12,6 +12,19 @@ STAGES = (
     ("diagnosis", "Path to diagnosis", "The diagnostic workup is unspecified here."),
 )
 ARCHIVE = "https://stevemurr.github.io/sarc-fighter/"
+TREATMENT_STATUS = {
+    "side-effect": "Stopped because of side effects",
+    "other": "Stopped or switched",
+    "unclear": "Decision or reason unclear",
+    "continued": "Continued at the time described",
+    "dose-change": "Dose or schedule changed",
+    "paused": "Treatment interrupted",
+    "paused-side-effect": "Interrupted because of side effects",
+    "declined-restart": "Declined another course",
+    "regimen-change": "Regimen changed",
+    "course-ended": "Course ended",
+    "not-reported": "",
+}
 
 
 def episode_label(episode):
@@ -41,13 +54,69 @@ def validate(data):
         slugs.add(slug)
         assert story["name"] and story["episodes"] and set(story["stages"]) == {s[0] for s in STAGES}, slug
         assert all(key in data["episodes"] for key in story["episodes"]), slug
+        claims = []
         for nodes in story["stages"].values():
             for node in nodes:
-                assert node["label"] and node["detail"] and node["refs"], slug
-                for ref in node["refs"]:
-                    assert ref["id"] in story["episodes"], (slug, ref)
-                    assert isinstance(ref["t"], int) and 0 <= ref["t"] <= data["episodes"][ref["id"]]["duration"], (slug, ref)
+                assert node["label"] and node["detail"], slug
+                claims.append(node)
+        courses = story["medications"]
+        if story.get("medication_note"):
+            assert not courses and story["medication_note"]["text"], slug
+            claims.append(story["medication_note"])
+        assert len({c["id"] for c in courses}) == len(courses), slug
+        for course in courses:
+            assert re.fullmatch(r"[a-z0-9-]+", course["id"]) and course["drug"], slug
+            assert course["stop"] in TREATMENT_STATUS, (slug, course["drug"])
+            evidence = [course["trial"], *course["benefits"], *course["harms"], *course["disposition"]]
+            assert all(e["text"].strip() for e in evidence), (slug, course["drug"])
+            if course["stop"] in {"side-effect", "paused-side-effect"}:
+                assert course["disposition"] and course["harms"], (slug, course["drug"])
+            if course["stop"] not in ("not-reported", "unclear"):
+                assert course["disposition"], (slug, course["drug"])
+            claims.extend(evidence)
+        for claim in claims:
+            assert claim["refs"], slug
+            for ref in claim["refs"]:
+                assert ref["id"] in story["episodes"], (slug, ref)
+                assert isinstance(ref["t"], int) and 0 <= ref["t"] <= data["episodes"][ref["id"]]["duration"], (slug, ref)
     assert "dan-frank" in slugs
+
+
+def treatment_evidence(claim, episodes):
+    links = " ".join(recording(r["id"], episodes, r["t"], True) for r in claim["refs"])
+    return f'<p class="course-claim">{escape(claim["text"])}</p><div class="recordings">{links}</div>'
+
+
+def treatment_path(story, episodes):
+    courses = story["medications"]
+    slug = story["slug"]
+    parts = [f'<section class="treatment-path" id="treatment-{slug}"><h3>Medication history</h3>']
+    if not courses:
+        if story.get("medication_note"):
+            parts.append(treatment_evidence(story["medication_note"], episodes))
+        else:
+            parts.append('<p class="missing">The reviewed passages do not identify a medication this person tried for sarcoidosis or a related complication.</p>')
+    else:
+        for course in courses:
+            step = "med-" + course["id"]
+            anchor = f'{slug}-{step}'
+            status = course["stop"]
+            badge = f'<span class="course-status">{TREATMENT_STATUS[status]}</span>' if TREATMENT_STATUS[status] else ""
+            parts.append(f'<details class="event course" data-step="{step}" data-stop="{status}"><summary><span class="course-drug">{escape(course["drug"])}</span>{badge}</summary><div class="course-detail" id="{anchor}">')
+            parts.append(f'<p class="course-person"><a href="#story-{slug}">{escape(story["name"])}</a></p>')
+            parts.append(treatment_evidence(course["trial"], episodes))
+            parts.append('<div class="course-outcomes">')
+            for key, label, missing in (
+                ("benefits", "What changed", "Response was not described for this medication."),
+                ("harms", "Side effects", "No side effect was described for this medication."),
+                ("disposition", "What happened next", "The account leaves the treatment decision open."),
+            ):
+                claims = "".join(treatment_evidence(c, episodes) for c in course[key])
+                content = claims or f'<p class="course-gap">{missing}</p>'
+                parts.append(f'<section><h4>{label}</h4>{content}</section>')
+            parts.append(f'</div><a class="course-link" href="?patient={slug}&amp;step={step}#{anchor}">Link to this medication account</a></div></details>')
+    parts.append('</section>')
+    return "".join(parts)
 
 
 def story_card(story, episodes):
@@ -71,9 +140,10 @@ def story_card(story, episodes):
     return f'''<details class="story-card" id="{slug}" data-context="{reported}" data-name="{name}"{' open' if slug == 'dan-frank' else ''}>
 <summary class="person-summary">{name}</summary><div class="story-body">
 <header class="story-head"><div><h2 id="story-{slug}">{name}</h2>{narrator}</div>
-<div class="story-sharing"><a class="permalink" href="?patient={slug}#story-{slug}">Link to this story</a></div></header>
+<div class="story-sharing"><a class="treatment-jump" href="#treatment-{slug}">Medication history</a><a class="permalink" href="?patient={slug}#story-{slug}">Link to this story</a></div></header>
 <p class="path-caption">Findings are grouped by topic. Their order in the interview and in the person’s life may differ.</p>
 <ol class="pathway" aria-label="Findings in {name}’s account">{"".join(columns)}</ol>
+{treatment_path(story, episodes)}
 <div class="recording-foot"><span>Full episodes</span><div class="recordings">{episode_links}</div></div>
 </div></details>'''
 
@@ -86,19 +156,22 @@ def render(data):
     validate(data)
     stories = data["stories"]
     episodes = data["episodes"]
+    people_with_medications = sum(bool(s["medications"]) for s in stories)
+    total_courses = sum(len(s["medications"]) for s in stories)
     cards = "".join(story_card(s, episodes) for s in stories)
     return f'''<header class="story-intro"><div><p class="label"><a href="../">Evidence library</a> / Interactive graph</p>
-<h1 class="page-title">{TITLE}</h1><p class="deck">Follow a person’s account from their first clues to a diagnosis. Select any finding to read what they recalled and hear the passage on <i>Sarc Fighter</i>.</p></div>
+<h1 class="page-title">{TITLE}</h1><p class="deck">Follow one person from their first symptoms through diagnosis and treatment. Open a medication to hear what changed, which side effects they described and why they continued or stopped.</p></div>
 <div class="story-stats"><span><b>{len(stories)}</b> patient stories</span><span><b>{len(episodes)}</b> recordings</span></div></header>
 <div id="story-browser">
 <div id="story-controls" class="story-controls" hidden>
-<label class="find-story">Find a story<input type="search" id="story-search" placeholder="Search a name, symptom, exposure or test"></label>
+<label class="find-story">Find a story<input type="search" id="story-search" placeholder="Name, medication, organ or symptom"></label>
 <label class="pick-story">Choose a person<select id="story-picker"></select></label>
+<label class="pick-story">Treatment filter<select id="treatment-filter"><option value="all">All stories</option><option value="tried">Medication tried</option><option value="side-effect">Stopped because of side effects</option><option value="paused-side-effect">Interrupted because of side effects</option><option value="paused">Any treatment interruption</option></select></label>
 <label class="context-only"><input type="checkbox" id="context-only"> With an exposure or prior event</label></div>
 <div id="results-bar" class="results-bar" hidden><span id="story-count" role="status"></span><span class="story-paging"><button id="story-prev" type="button">← Previous</button><button id="story-next" type="button">Next →</button></span></div>
 <p id="no-stories" hidden>No stories match these filters. <button type="button" id="reset-stories">Show all stories</button></p>
 <noscript><p>Open a name to explore that person’s story. Each finding expands to show the account and its sources.</p></noscript>
 <div id="story-cards">{cards}</div></div>
 <section class="graph-method"><h2>Reading the graph</h2><p>The line connects parts of one person’s story. It does not establish a cause or a fixed sequence. Some organ findings came after diagnosis. An incidental test finding may be the first sign someone recalls. A gap means the cited account leaves a question open.</p>
-<p>These selected public interviews and family accounts describe individual experiences. The number of stories that mention an exposure, organ or test cannot tell us how common it is. <a href="../../methods/#story-graph">How the stories were assembled</a></p></section>
-<script defer src="../../assets/patient-stories.js"></script>'''
+<p>The explorer includes {total_courses} medication accounts from {people_with_medications} of the {len(stories)} patient stories. Some describe combinations or drugs used to manage symptoms or complications. When drugs changed together, the account explains which effects are uncertain. A missing side-effect report leaves tolerability unknown. These selected stories cannot establish response rates. <a href="../../methods/#medication-histories">How medication histories were traced</a></p></section>
+<script defer src="../../assets/patient-stories.js?v=2"></script>'''
