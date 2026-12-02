@@ -291,8 +291,6 @@
     const selector = menu ? '.pattern-menu .pattern-jump' : '.event[open] .pattern-jump';
     const opener = [...(active?.querySelectorAll(selector) || [])].find(link => link.getAttribute('aria-controls') === id);
     if (!opener) return;
-    const stage = opener.closest('details.pattern-stage');
-    if (stage) stage.open = true;
     opener.focus();
   }
 

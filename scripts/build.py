@@ -55,7 +55,7 @@ def layout(path, title, desc, body, script=False):
            link(back + "?view=hypotheses#findings", "Hypotheses") + link(back + patient_stories.PATH + "/", "Patient stories") +
            link(back + "patterns/", "Shared patterns") + link(back + "charts/", "Charts"))
     graph_page = path == patient_stories.PATH or path.split("/")[0] == patient_patterns.PATH
-    graph_css = f'<link rel="stylesheet" href="{back}assets/patient-stories.css?v=5">' if graph_page else ""
+    graph_css = f'<link rel="stylesheet" href="{back}assets/patient-stories.css?v=6">' if graph_page else ""
     if path.startswith(patient_patterns.PATH + "/"):
         graph_css += f'<link rel="stylesheet" href="{back}assets/pattern-reader.css?v=1">'
     title = title + " | Sarcoidosis Fieldnotes" if path else "Sarcoidosis Fieldnotes"

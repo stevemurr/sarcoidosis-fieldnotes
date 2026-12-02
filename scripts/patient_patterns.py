@@ -49,7 +49,11 @@ def chart_parts(slug, memberships, stage_names):
         count = len(g["people"])
         attrs = f'href="{page}" aria-controls="{anchor}" data-pattern="{key}"'
         stage_links[stage].append(
-            f'<a class="pattern-jump" {attrs}>{label}<span class="stage-pattern-size"> · {count} stories</span></a>'
+            f'<li><a class="pattern-jump pattern-group" {attrs}>'
+            f'<span class="pattern-group-name">{escape(g["title"])}</span>'
+            f'<span class="pattern-group-meta"><span class="pattern-group-stage">{escape(stage_names[stage])}</span>'
+            f' · <span class="pattern-group-count">{count} stories</span></span>'
+            f'<span class="pattern-group-arrow" aria-hidden="true">→</span></a></li>'
         )
         jumps[step].append(
             f'<a class="pattern-jump pattern-entry" {attrs}><span><span class="pattern-entry-label">Shared pattern</span>'
@@ -62,23 +66,13 @@ def chart_parts(slug, memberships, stage_names):
             f'tabindex="-1" aria-label="{escape(g["title"])}"><a class="pattern-page" href="{page}">'
             f'<span class="pattern-fallback-name">{label} · </span>Read all {count} stories <span aria-hidden="true">→</span></a></article>'
         )
-    stages = []
-    for stage, name in stage_names.items():
-        if stage not in stage_links:
-            continue
-        links = stage_links[stage]
-        stages.append(
-            f'<details class="pattern-stage" name="pattern-stages-{slug}"><summary>'
-            f'<span class="pattern-stage-name">{escape(name)}</span> <span class="pattern-stage-count">{len(links)}'
-            f'<span class="sr"> {"pattern" if len(links) == 1 else "patterns"}</span></span>'
-            f'</summary><div class="pattern-menu">{"".join(links)}</div></details>'
-        )
+    group_links = ''.join(link for stage in stage_names for link in stage_links[stage])
     total = len(memberships)
     directory = (
         f'<section class="pattern-directory" id="pattern-menu-{slug}" aria-labelledby="pattern-heading-{slug}">'
         f'<div class="pattern-directory-head"><h3 id="pattern-heading-{slug}">Shared patterns in this story</h3>'
         f'<span class="pattern-total">{total} {"pattern" if total == 1 else "patterns"}</span></div>'
-        f'<div class="pattern-stages">{"".join(stages)}</div></section>'
+        f'<ul class="pattern-menu">{group_links}</ul></section>'
     )
     return directory, jumps, panels
 
