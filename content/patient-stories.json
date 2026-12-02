@@ -4557,21 +4557,7 @@
           "stop": "other",
           "id": "albuterol-ventolin-and-possibly-another-inhaler"
         }
-      ],
-      "overview": {
-        "text": "Dan described a lingering cough after leaving the Navy. He said a specialist later recognized sarcoidosis on his earlier chest films.",
-        "refs": [
-          {
-            "id": "1f7e060f16",
-            "t": 1169
-          },
-          {
-            "id": "1f7e060f16",
-            "t": 1718
-          }
-        ],
-        "step": "symptoms-1"
-      }
+      ]
     },
     {
       "name": "Dan Keota",
@@ -7072,24 +7058,7 @@
           "id": "alendronate-fosamax"
         }
       ],
-      "overview": {
-        "text": "Janet recalled struggling to keep up on an uphill hike. After a prolonged workup, she said a bronchoscopy established her diagnosis.",
-        "refs": [
-          {
-            "id": "131b4e09d3",
-            "t": 1044
-          },
-          {
-            "id": "131b4e09d3",
-            "t": 1537
-          },
-          {
-            "id": "131b4e09d3",
-            "t": 1565
-          }
-        ],
-        "step": "symptoms-2"
-      }
+      "default_step": "symptoms-2"
     },
     {
       "name": "Jeanne Parson",
@@ -7346,25 +7315,7 @@
           "stop": "paused",
           "id": "adalimumab-biosimilar"
         }
-      ],
-      "overview": {
-        "text": "Jeanne recalled feeling unusually tired after walking familiar hills. An X-ray for back trouble prompted a chest CT, and she said bronchoscopy established her diagnosis.",
-        "refs": [
-          {
-            "id": "fd021fce1b",
-            "t": 1286
-          },
-          {
-            "id": "fd021fce1b",
-            "t": 1332
-          },
-          {
-            "id": "fd021fce1b",
-            "t": 2014
-          }
-        ],
-        "step": "symptoms-1"
-      }
+      ]
     },
     {
       "name": "Jeff (Louise Perkins’s husband)",

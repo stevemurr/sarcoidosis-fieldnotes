@@ -2,6 +2,48 @@
   const browser = document.querySelector('#story-browser');
   const cards = [...browser.querySelectorAll('.story-card')];
   const byId = new Map(cards.map(card => [card.id, card]));
+  let trackedMenu = null;
+  let positionFrame = 0;
+  const menuSize = window.ResizeObserver && new ResizeObserver(schedulePatternPosition);
+
+  function observePatternMenu(card) {
+    const menu = card?.querySelector('.pattern-menu') || null;
+    if (menu !== trackedMenu) {
+      trackedMenu?.removeEventListener('scroll', schedulePatternPosition);
+      menuSize?.disconnect();
+      trackedMenu = menu;
+      if (menu) {
+        menu.addEventListener('scroll', schedulePatternPosition, {passive:true});
+        menuSize?.observe(menu);
+        for (const row of menu.children) menuSize?.observe(row);
+      }
+    }
+    schedulePatternPosition();
+  }
+
+  function schedulePatternPosition() {
+    if (positionFrame || !trackedMenu) return;
+    positionFrame = requestAnimationFrame(() => {
+      positionFrame = 0;
+      const menu = trackedMenu;
+      if (!menu) return;
+      const viewport = menu.getBoundingClientRect();
+      const rows = [...menu.children];
+      const overflowing = menu.scrollHeight > menu.clientHeight + 1;
+      menu.parentElement.classList.toggle('pattern-overflow', overflowing);
+      const selected = rows.findIndex(row => row.classList.contains('pattern-open'));
+      let index = selected;
+      if (overflowing) {
+        const visible = rows.map(row => row.getBoundingClientRect());
+        if (selected < 0 || visible[selected].bottom <= viewport.top || visible[selected].top >= viewport.bottom) {
+          index = menu.scrollTop + menu.clientHeight >= menu.scrollHeight - 1
+            ? rows.length - 1 : visible.findIndex(rect => rect.bottom > viewport.top + 1);
+        }
+      }
+      const marks = menu.previousElementSibling.children;
+      for (let i = 0; i < marks.length; i++) marks[i].classList.toggle('at-position', i === index);
+    });
+  }
   const picker = document.querySelector('#story-picker');
   const search = document.querySelector('#story-search');
   const contextOnly = document.querySelector('#context-only');
@@ -40,6 +82,9 @@
   let suggestedSteps = new Map();
   let active = null;
   let activePattern = null;
+  let activeOpener = null;
+  let activePatternOrigin = null;
+  let homeMarker = null;
   const reading = new WeakMap();
   const patternPages = new Map();
   const copy = document.createElement('button');
@@ -85,9 +130,19 @@
     return url;
   }
 
+  function patternUrl(panel, opener) {
+    const url = urlFor(active, panel.dataset.step);
+    url.hash = panel.id;
+    if (opener.matches('.pattern-group')) {
+      url.searchParams.set('patternView', 'menu');
+      if (reading.get(active).view === 'meds') url.searchParams.set('view', 'meds');
+    }
+    return url;
+  }
+
   function shareLink(step, section) {
     const permalink = active.querySelector('.permalink');
-    const url = readingUrl(active, step);
+    const url = section?.matches('.pattern-card') ? patternUrl(section, activeOpener) : readingUrl(active, step);
     if (section) url.hash = section.id;
     const plural = section?.classList.contains('story-connections');
     let label = step ? 'finding' : 'story';
@@ -167,9 +222,14 @@
       meta.append(element('span', 'label', 'Shared pattern · ' + panel.dataset.count + ' stories'));
       panel.prepend(meta, heading,
         element('p', 'preview-origin', 'From ' + owner.dataset.name + '’s story · ' + panel.dataset.stage));
-      page.after(close);
+      const source = element('a', 'pattern-source-link', 'Show in ' +
+        (panel.dataset.step.startsWith('med-') ? 'Medications' : 'Story details'));
+      source.href = urlFor(owner, panel.dataset.step);
+      page.after(source, close);
     }
-    close.textContent = history.state?.patternEntry === 'menu' ? 'Back to pattern list' : 'Back to finding';
+    const inMenu = activeOpener.matches('.pattern-group');
+    panel.querySelector('.pattern-source-link').hidden = !inMenu;
+    close.textContent = inMenu ? 'Back to pattern list' : 'Back to finding';
     if (panel.querySelector('.pattern-content') || panel.getAttribute('aria-busy') === 'true') return;
     const notice = panel.querySelector('[role="status"]') || element('p', 'preview-status');
     notice.setAttribute('role', 'status');
@@ -187,7 +247,8 @@
       content.append(element('h5', 'preview-heading', label), list);
       notice.replaceWith(content);
       if (activePattern === panel && document.activeElement === panel.querySelector('.preview-title')) {
-        restorePreviewFocus(panel)?.scrollIntoView({block: 'nearest', behavior: 'instant'});
+        const restored = restorePreviewFocus(panel);
+        if (restored) keepInsideMenu(restored);
       }
     } catch {
       notice.textContent = 'The excerpts could not load. Read the accounts on the full pattern page.';
@@ -200,6 +261,7 @@
     const saved = history.state?.previewFocus;
     let target;
     if (saved === 'full') target = panel.querySelector('.pattern-page');
+    else if (saved === 'source') target = panel.querySelector('.pattern-source-link');
     else if (saved) {
       const row = [...panel.querySelectorAll('.pattern-member')].find(item => item.dataset.patient === saved);
       target = row?.querySelector('.pattern-peer');
@@ -208,16 +270,90 @@
     return target;
   }
 
-  function showPattern(pattern, open) {
-    pattern.hidden = !open;
-    pattern.closest('.pattern-collection').hidden = !open;
-    pattern.closest('.event').classList.toggle('pattern-current', open);
-    const owner = pattern.closest('.story-card');
-    for (const link of owner.querySelectorAll('.pattern-jump')) {
-      if (link.getAttribute('aria-controls') === pattern.id) link.setAttribute('aria-expanded', String(open));
+  function keepInsideMenu(target) {
+    const menu = target.closest('.pattern-menu');
+    if (!menu) return;
+    const bounds = menu.getBoundingClientRect();
+    const item = target.getBoundingClientRect();
+    if (item.top < bounds.top) menu.scrollTop += item.top - bounds.top;
+    else if (item.bottom > bounds.bottom) menu.scrollTop += item.bottom - bounds.bottom;
+  }
+
+  function menuPosition() {
+    return {y: window.scrollY, top: active.querySelector('.pattern-menu')?.scrollTop || 0};
+  }
+
+  function restorePosition(position) {
+    if (!position) return;
+    const menu = active.querySelector('.pattern-menu');
+    if (menu) menu.scrollTop = position.top;
+    if (window.scrollY !== position.y) window.scrollTo({top: position.y, behavior: 'instant'});
+  }
+
+  function patternLinks(panel) {
+    return [...active.querySelectorAll('.pattern-jump')].filter(link => link.getAttribute('aria-controls') === panel.id);
+  }
+
+  function closePreview() {
+    if (!activePattern) return;
+    const panel = activePattern;
+    panel.hidden = true;
+    homeMarker.replaceWith(panel);
+    for (const link of patternLinks(panel)) {
+      link.setAttribute('aria-expanded', 'false');
+      link.removeAttribute('aria-current');
     }
-    activePattern = open ? pattern : null;
-    if (open) loadPattern(pattern);
+    panel.closest('.event').classList.remove('pattern-current');
+    activeOpener.closest('li')?.classList.remove('pattern-open');
+    const position = active.querySelector('.pattern-position');
+    if (position) position.hidden = true;
+    activePattern = activeOpener = homeMarker = null;
+    schedulePatternPosition();
+  }
+
+  function openPreview(panel, opener, fromClick = false) {
+    if (panel !== activePattern || opener !== activeOpener) {
+      closePreview();
+      homeMarker = document.createComment('pattern source');
+      panel.before(homeMarker);
+      panel.closest('.event').classList.add('pattern-current');
+      opener.after(panel);
+      panel.hidden = false;
+      activePattern = panel;
+      activeOpener = opener;
+      const links = patternLinks(panel);
+      const menuLink = links.find(link => link.matches('.pattern-group'));
+      for (const link of links) link.setAttribute('aria-expanded', String(link === opener));
+      menuLink.setAttribute('aria-current', 'true');
+      if (opener === menuLink) opener.parentElement.classList.add('pattern-open');
+      const position = active.querySelector('.pattern-position');
+      if (position) {
+        const items = [...menuLink.closest('.pattern-menu').querySelectorAll('.pattern-group')];
+        position.textContent = (items.indexOf(menuLink) + 1) + ' of ' + items.length;
+        position.hidden = false;
+      }
+      schedulePatternPosition();
+    }
+    const loaded = loadPattern(panel);
+    shareLink(panel.dataset.step, panel);
+    const target = restorePreviewFocus(panel) || panel.querySelector('.preview-title');
+    target.focus({preventScroll: true});
+    keepInsideMenu(target);
+    const menu = opener.closest('.pattern-menu');
+    if (fromClick && menu && target.getBoundingClientRect().bottom > menu.getBoundingClientRect().top + menu.clientHeight / 2) {
+      // Keep the selected name above its excerpts. A short loading notice can
+      // initially limit how far the last row is able to scroll.
+      const align = () => {
+        const offset = opener.getBoundingClientRect().top - menu.getBoundingClientRect().top - menu.clientTop;
+        if (offset > 0) menu.scrollTop += offset;
+      };
+      align();
+      const top = menu.scrollTop;
+      loaded.then(() => {
+        if (activeOpener === opener && document.activeElement === target && menu.scrollTop === top) align();
+      });
+    }
+    return target;
   }
 
   function showView(card, view, step) {
@@ -247,7 +383,7 @@
   function showCard(card, step, saved, requestedView) {
     returnLink.remove();
     readerReturn.remove();
-    if (activePattern) showPattern(activePattern, false);
+    closePreview();
     if (active !== card) {
       if (active) { active.hidden = true; active.open = false; }
       if (card) { card.hidden = false; card.open = true; }
@@ -274,6 +410,7 @@
     document.querySelector('#no-stories').hidden = matches.length > 0;
     document.querySelector('#story-count').textContent =
       matches.length ? 'Story ' + (position + 1) + ' of ' + matches.length : '0 stories';
+    observePatternMenu(card);
   }
 
   function currentFilters() {
@@ -320,7 +457,7 @@
     picker.replaceChildren(...matches.map(card => new Option(card.dataset.name, card.id)));
     picker.disabled = !matches.length;
     const selected = matches.includes(requested) ? requested : matches[0];
-    select(selected, step || suggestedSteps.get(selected), mode, saved, view);
+    select(selected, step || (!saved && !view ? suggestedSteps.get(selected) : null), mode, saved, view);
   }
 
   function fromLocation() {
@@ -328,30 +465,40 @@
     const anchor = document.getElementById(url.hash.slice(1));
     const requested = byId.get(url.searchParams.get('patient')) || anchor?.closest('.story-card') || byId.get('dan-frank');
     const local = requested.contains(anchor) ? anchor : null;
-    const step = local?.closest('.event')?.dataset.step || url.searchParams.get('step');
-    const view = local?.closest('.story-panel')?.dataset.view || (url.searchParams.get('view') === 'meds' ? 'meds' : undefined);
+    const inMenu = local?.matches('.pattern-card') && url.searchParams.get('patternView') === 'menu';
+    const step = inMenu ? null : local?.closest('.event')?.dataset.step || url.searchParams.get('step');
+    const view = inMenu ? (url.searchParams.get('view') === 'meds' ? 'meds' : 'story') :
+      local?.closest('.story-panel')?.dataset.view || (url.searchParams.get('view') === 'meds' ? 'meds' : undefined);
+    // A sequence of choices inside one directory is one history visit. Back returns
+    // to the latest row the reader chose, even if they switched comparisons.
+    const opener = history.state?.patternOpener && requested === active && activePattern ?
+      activePatternOrigin : history.state?.patternOpener;
     restoreFilters(history.state);
     filter(requested, step, null, history.state?.chart, view);
-    revealTarget(url);
-    const opener = history.state?.patternOpener;
-    if (opener) focusOpener(opener.id, opener.menu);
+    if (opener && !local?.matches('.pattern-card')) restoreOpener(opener);
+    else revealTarget(url);
     if (!history.state?.chart && active) history.replaceState({...history.state, ...currentFilters()}, '', url);
   }
 
-  function focusOpener(id, menu) {
-    const selector = menu ? '.pattern-menu .pattern-jump' : '.event[open] .pattern-jump';
-    const opener = [...(active?.querySelectorAll(selector) || [])].find(link => link.getAttribute('aria-controls') === id);
-    if (!opener) return;
-    opener.focus();
+  function restoreOpener(origin) {
+    if (!active) return;
+    const selector = origin.menu ? '.pattern-group' : '.pattern-entry';
+    const link = [...active.querySelectorAll(selector)].find(item => item.getAttribute('aria-controls') === origin.id);
+    if (!link) return;
+    restorePosition(origin.position);
+    link.focus({preventScroll: true});
+    keepInsideMenu(link);
   }
 
   function closePattern() {
     if (history.state?.patternEntry) {
       history.back();
     } else {
-      const pattern = activePattern;
-      select(active, pattern.dataset.step, 'replace');
-      focusOpener(pattern.id, false);
+      const origin = activePatternOrigin;
+      const step = origin.menu ? null : activePattern.dataset.step;
+      closePreview();
+      select(active, step, 'replace');
+      restoreOpener(origin);
     }
   }
 
@@ -372,17 +519,27 @@
     summary.after(readerReturn);
   }
 
-  function revealTarget(url) {
+  function revealTarget(url, explicitSource = false) {
     if (!active) return;
     const anchor = document.getElementById(url.hash.slice(1));
     const state = reading.get(active);
     const step = anchor?.closest('.event')?.dataset.step || url.searchParams.get('step') || state.last[state.view];
     const event = [...active.querySelectorAll('.event[open]')].find(row => row.dataset.step === step);
     let target;
-    if (anchor && active.contains(anchor) && anchor.matches('.story-connections, .connection-card, .pattern-card')) {
-      if (anchor.matches('.pattern-card')) showPattern(anchor, true);
+    if (anchor?.matches('.pattern-card') && active.contains(anchor)) {
+      const menu = url.searchParams.get('patternView') === 'menu';
+      const opener = patternLinks(anchor).find(link => link.matches(menu ? '.pattern-group' : '.pattern-entry'));
+      activePatternOrigin = history.state?.patternOrigin || {id: anchor.id, menu};
+      target = openPreview(anchor, opener);
+      const position = history.state?.previewPosition || activePatternOrigin.position;
+      if (position) {
+        restorePosition(position);
+        keepInsideMenu(target);
+        return;
+      }
+    } else if (anchor && active.contains(anchor) && anchor.matches('.story-connections, .connection-card')) {
       shareLink(event?.dataset.step, anchor);
-      target = anchor.matches('.pattern-card') ? restorePreviewFocus(anchor) || anchor.querySelector('.preview-title') : anchor;
+      target = anchor;
     } else if (anchor && active.contains(anchor) && anchor.matches('.treatment-path, .story-panel')) {
       target = anchor.closest('.story-panel');
     } else if (event && (!anchor || event.contains(anchor)) && (url.searchParams.has('step') || anchor)) {
@@ -397,7 +554,8 @@
     }
     if (target) {
       target.focus({preventScroll: true});
-      target.scrollIntoView({block: 'start', behavior: 'instant'});
+      const smooth = explicitSource && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      target.scrollIntoView({block: 'start', behavior: smooth ? 'smooth' : 'instant'});
     }
   }
 
@@ -408,39 +566,46 @@
     if (link.matches('.pattern-jump')) {
       const pattern = document.getElementById(link.getAttribute('aria-controls'));
       if (!pattern || !active.contains(pattern)) return;
-      const inChart = urlFor(active, pattern.dataset.step);
-      inChart.hash = pattern.id;
-      if (pattern === activePattern && inChart.href === location.href) {
+      if (pattern === activePattern && link === activeOpener) {
         closePattern();
         return;
       }
-      if (inChart.href !== location.href) {
-        const menu = Boolean(link.closest('.pattern-menu'));
-        history.replaceState({ ...history.state, ...currentFilters(), patternOpener: { id: pattern.id, menu } }, '', location.href);
-        history.pushState({ ...currentFilters(), patternEntry: menu ? 'menu' : 'finding' }, '', inChart);
-      }
-      showCard(active, pattern.dataset.step);
-      revealTarget(inChart);
+      const switching = Boolean(activePattern);
+      const replace = switching && history.state?.patternEntry;
+      const menu = link.closest('.pattern-menu');
+      const top = link.getBoundingClientRect().top;
+      closePreview();
+      // Closing an earlier row changes this row's offset inside the list.
+      const offset = link.getBoundingClientRect().top - top;
+      if (menu) menu.scrollTop += offset;
+      else if (switching && offset) window.scrollBy({top: offset, behavior: 'instant'});
+      activePatternOrigin = {id: pattern.id, menu: Boolean(menu), position: menuPosition()};
+      const inChart = patternUrl(pattern, link);
+      if (!replace) history.replaceState({...history.state, ...currentFilters(), patternOpener: activePatternOrigin}, '', location.href);
+      const entry = {...currentFilters(), patternEntry: menu ? 'menu' : 'finding', patternOrigin: activePatternOrigin};
+      history[replace ? 'replaceState' : 'pushState'](entry, '', inChart);
+      openPreview(pattern, link, true);
       return;
     }
     if (link.classList.contains('connection-jump')) {
       if (openStep) url.searchParams.set('step', openStep);
       if (url.href !== location.href) history.pushState(currentFilters(), '', url);
-      if (activePattern) showPattern(activePattern, false);
+      closePreview();
       returnLink.remove();
       readerReturn.remove();
       revealTarget(url);
       return;
     }
-    const origin = readingUrl(active, openStep);
     const source = link.closest('.pattern-card, .connection-card');
+    const origin = source.matches('.pattern-card') ? patternUrl(source, activeOpener) : readingUrl(active, openStep);
     origin.hash = source.id;
     const returnFrom = active.dataset.name;
     // A comparison can also be reached by scrolling. Save that exact return point.
     const isPattern = source.matches('.pattern-card');
     const patternEntry = isPattern ? history.state?.patternEntry : null;
     const peer = byId.get(url.searchParams.get('patient'));
-    history.replaceState({ ...currentFilters(), patternEntry, previewFocus: isPattern ? peer.id : null }, '', origin);
+    history.replaceState({ ...currentFilters(), patternEntry, patternOrigin: isPattern ? activePatternOrigin : null,
+      previewPosition: isPattern ? menuPosition() : null, previewFocus: isPattern ? peer.id : null }, '', origin);
     const step = url.searchParams.get('step');
     if (!matches.includes(peer)) restoreFilters(null);
     filter(peer, step);
@@ -480,7 +645,7 @@
   function activateTab(tab) {
     const view = tab.dataset.view;
     if (reading.get(active).view !== view) {
-      if (activePattern) showPattern(activePattern, false);
+      closePreview();
       returnLink.remove();
       readerReturn.remove();
       showView(active, view);
@@ -488,11 +653,6 @@
       history.pushState(currentFilters(), '', readingUrl(active));
     }
     tab.focus({preventScroll: true});
-    const bar = tab.closest('.story-tabs');
-    const bounds = bar.getBoundingClientRect();
-    if (bounds.top < 0 || bounds.bottom > window.innerHeight / 2) {
-      bar.scrollIntoView({block: 'start', behavior: 'instant'});
-    }
   }
 
   browser.addEventListener('keydown', event => {
@@ -520,7 +680,7 @@
     const summary = target?.closest?.('.event > summary');
     if ((!jump && !summary) || !active?.contains(target)) return;
     const panelId = jump?.getAttribute('aria-controls');
-    const row = summary?.parentElement || document.getElementById(panelId)?.closest('.event');
+    const row = summary?.parentElement || (jump && active.querySelector('.event[data-step="' + jump.dataset.step + '"]'));
     if (!row) return;
     const links = [...active.querySelectorAll('.pattern-jump')].filter(link => panelId
       ? link.getAttribute('aria-controls') === panelId
@@ -549,7 +709,16 @@
     }
     if (event.target.closest('.pattern-page') && activePattern && event.button === 0 &&
         !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
-      history.replaceState({ ...history.state, ...currentFilters(), previewFocus: 'full' }, '', location.href);
+      history.replaceState({ ...history.state, ...currentFilters(), previewPosition: menuPosition(), previewFocus: 'full' }, '', location.href);
+    }
+    const source = event.target.closest('.pattern-source-link');
+    if (source && activePattern && event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      event.preventDefault();
+      history.replaceState({...history.state, previewPosition: menuPosition(), previewFocus: 'source'}, '', location.href);
+      const step = activePattern.dataset.step;
+      select(active, step, 'push');
+      revealTarget(new URL(location.href), true);
+      return;
     }
     const connection = event.target.closest('a.connection-jump, a.connection-finding, a.pattern-jump, a.pattern-peer');
     if (connection && active && !event.defaultPrevented && event.button === 0 &&
@@ -561,7 +730,7 @@
     const summary = event.target.closest('.event > summary');
     if (!summary || !active) return;
     event.preventDefault();
-    if (activePattern) showPattern(activePattern, false);
+    closePreview();
     returnLink.remove();
     readerReturn.remove();
     const node = summary.parentElement;

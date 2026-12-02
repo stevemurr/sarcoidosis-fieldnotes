@@ -63,11 +63,9 @@ def validate(data):
             for node in nodes:
                 assert node["label"] and node["detail"], slug
                 claims.append(node)
-        if overview := story.get("overview"):
+        if "default_step" in story:
             steps = {f"{stage}-{i}" for stage, nodes in story["stages"].items() for i in range(1, len(nodes) + 1)}
-            assert overview["step"] in steps and overview["text"].strip(), slug
-            assert all(overview["text"] != node["detail"] for node in claims), slug
-            claims.append(overview)
+            assert story["default_step"] in steps, slug
         courses = story["medications"]
         if story.get("medication_note"):
             assert not courses and story["medication_note"]["text"], slug
@@ -208,12 +206,7 @@ def story_card(story, episodes, comparisons, jumps, memberships):
                    for stage, nodes in story["stages"].items() for i, node in enumerate(nodes, 1)}
     step_labels.update({"med-" + course["id"]: course["drug"] for course in story["medications"]})
     directory, pattern_jumps, panels = patient_patterns.chart_parts(slug, memberships, PATTERN_STAGE_NAMES, step_labels)
-    overview = story.get("overview")
-    synopsis = ""
-    if overview:
-        synopsis = (f'<div class="story-overview"><p>{escape(overview["text"])}</p><div class="recordings">'
-                    + " ".join(recording(r["id"], episodes, r["t"], True) for r in overview["refs"]) + '</div></div>')
-    default_step = overview["step"] if overview else next(
+    default_step = story.get("default_step") or next(
         (stage + "-1" for stage, _, _ in STAGES if story["stages"][stage]), "")
     columns = []
     for stage, heading, missing in STAGES:
@@ -244,7 +237,7 @@ def story_card(story, episodes, comparisons, jumps, memberships):
 <summary class="person-summary">{name}</summary><div class="story-body">
 <header class="story-head"><div><h2 id="story-{slug}">{name}</h2>{narrator}</div>
 <div class="story-sharing"><noscript><a class="treatment-jump" href="#treatment-{slug}">Medication history</a></noscript>{count_link}<a class="permalink" href="?patient={slug}#story-{slug}">Link to this story</a></div></header>
-{directory}{synopsis}
+{directory}
 <div class="chart-tabs story-tabs" role="tablist" aria-label="Sections of {name}’s story" hidden>
 <button type="button" id="story-tab-{slug}" class="story-tab" role="tab" data-view="story" aria-selected="true" aria-controls="story-details-{slug}" tabindex="0">Story details</button>
 <button type="button" id="meds-tab-{slug}" class="story-tab" role="tab" data-view="meds" aria-selected="false" aria-controls="medications-{slug}" tabindex="-1">Medications ({len(story["medications"])})</button></div>
@@ -287,4 +280,4 @@ def render(data, pairs, post_titles, by_patient):
 <section class="graph-method"><h2>Reading the chart</h2><p>Details are grouped by topic. Their order in the interview and in the person’s life may differ. Some organ findings came after diagnosis. An incidental test finding may be the first sign someone recalls. A gap means the cited account leaves a question open.</p>
 <p>The explorer includes {total_courses} medication accounts from {people_with_medications} of the {len(stories)} patient stories. Some describe combinations or drugs used to manage symptoms or complications. When drugs changed together, the account explains which effects are uncertain. A missing side-effect report leaves tolerability unknown. These selected stories cannot establish response rates. <a href="../../methods/#medication-histories">How medication histories were traced</a></p>
 <p>Connections pair specific moments from two accounts. Each comparison links to both speakers’ passages. The interviews describe what happened to those people and can leave the reason for a difference open.</p></section>
-<script defer src="../../assets/patient-stories.js?v=7"></script>'''
+<script defer src="../../assets/patient-stories.js?v=8"></script>'''

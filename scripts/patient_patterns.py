@@ -71,8 +71,10 @@ def chart_parts(slug, memberships, stage_names, step_labels):
     directory = (
         f'<section class="pattern-directory" id="pattern-menu-{slug}" aria-labelledby="pattern-heading-{slug}">'
         f'<div class="pattern-directory-head"><h3 id="pattern-heading-{slug}">Shared patterns in this story</h3>'
-        f'<span class="pattern-total">{total} {"pattern" if total == 1 else "patterns"}</span></div>'
-        f'<ul class="pattern-menu">{group_links}</ul></section>'
+        f'<span class="pattern-total">{total} {"pattern" if total == 1 else "patterns"}</span>'
+        f'<span class="pattern-position" hidden></span></div>'
+        f'<div class="pattern-workspace"><div class="pattern-rail" aria-hidden="true">'
+        + '<i></i>' * total + f'</div><ul class="pattern-menu">{group_links}</ul></div></section>'
     )
     return directory, jumps, panels
 
